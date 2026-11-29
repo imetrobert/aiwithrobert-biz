@@ -502,6 +502,7 @@ PAGES = [
     h1="What not to paste into AI: a Quebec small-business guide to Law 25",
     intro="Quebec's private-sector privacy law, known as Law 25, applies to businesses of any size that collect, use or keep personal information. Staff using ChatGPT, Gemini or Copilot touch that information every day. This is general guidance, not legal advice.",
     body="""
+<p><a href="/downloads/law-25-overview-en.pdf"><strong>Download the one-page overview (PDF)</strong></a>: Law 25 in plain words, for small businesses. Également disponible en français.</p>
 <h2>Why this matters for AI tools</h2>
 <p>Personal information is anything that identifies a real person, such as a client, a patient, a supplier contact or an employee. When someone pastes an email, a spreadsheet or a file note into an AI assistant, that information leaves your computer and goes to a service that may store or process it, sometimes outside Quebec.</p>
 [[FLOW]]
@@ -542,6 +543,7 @@ PAGES = [
     h1="Quoi ne pas coller dans l’IA : guide de la Loi 25 pour les petites entreprises",
     intro="La loi québécoise sur la protection des renseignements personnels dans le secteur privé, la Loi 25, s’applique aux entreprises de toute taille qui recueillent, utilisent ou conservent des renseignements personnels. Le personnel qui utilise ChatGPT, Gemini ou Copilot en manipule tous les jours. Il s’agit d’information générale, et non de conseils juridiques.",
     body="""
+<p><a href="/downloads/law-25-apercu-fr.pdf"><strong>Télécharger l’aperçu d’une page (PDF)</strong></a> : la Loi 25 en mots simples, pour les petites entreprises. Also available in English.</p>
 <h2>Pourquoi c’est important avec les outils d’IA</h2>
 <p>Un renseignement personnel est tout ce qui permet d’identifier une personne réelle : un client, un patient, un contact chez un fournisseur ou un employé. Quand quelqu’un colle un courriel, un tableau ou une note de dossier dans un assistant d’IA, cette information quitte votre ordinateur pour un service qui peut la conserver ou la traiter, parfois à l’extérieur du Québec.</p>
 [[FLOW]]
