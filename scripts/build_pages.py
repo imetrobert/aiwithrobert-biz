@@ -11,6 +11,7 @@ import html, json, re, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from pages_data import PAGES
+from page_visuals import VISUALS, UI as VUI
 
 ROOT = Path(__file__).resolve().parent.parent
 BASE = "https://biz.aiwithrobert.com"
@@ -43,6 +44,25 @@ h1{font-size:1.9rem;line-height:1.25;margin:.2rem 0 .8rem}h2{font-size:1.3rem;ma
 .lead{font-size:1.15rem}li{margin:.3rem 0}.cta{background:#fbf6e3;border:1px solid #eadfae;border-radius:12px;padding:1.1rem 1.2rem;margin:2rem 0}
 .cta p{margin:0 0 .7rem;font-weight:600}.btn{display:inline-block;background:#c9a227;color:#11304c;text-decoration:none;font-weight:700;padding:.65rem 1.1rem;border-radius:8px;margin:.2rem .4rem .2rem 0}
 .btn.alt{background:#fff;color:#11304c;border:2px solid #c9a227}.rel ul{padding-left:1.1rem}footer{border-top:1px solid #eadfae;background:#fdfaf0;padding:1.2rem 1.1rem;text-align:center;font-size:.85rem;color:#5b6b7b}footer p{max-width:40rem;margin:.3rem auto}
+.flow{list-style:none;margin:1rem 0 .4rem;padding:0;display:grid;gap:.7rem;counter-reset:s}
+.flow li{position:relative;margin:0;padding:.75rem .9rem .8rem 3.1rem;background:#fff;border:1.5px solid #d9cf9f;border-radius:12px;counter-increment:s}
+.flow li:before{content:counter(s);position:absolute;left:.8rem;top:.7rem;width:1.7rem;height:1.7rem;border-radius:50%;background:#11304c;color:#fff;font-weight:700;font-size:.95rem;line-height:1.7rem;text-align:center}
+.flow li.hi{background:#fbf6e3;border-color:#c9a227;border-width:2px}.flow li.hi:before{background:#c9a227;color:#11304c}
+.flow b{display:block;font-size:1rem;line-height:1.3}.flow span{display:block;font-size:.92rem;line-height:1.4;color:#33485d;margin-top:.15rem}
+.flow li+li:after{content:"";position:absolute;left:1.4rem;top:-.72rem;width:2px;height:.72rem;background:#c9a227}
+.vnote{font-size:.8rem;color:#5b6b7b;margin:.2rem 0 1.2rem}
+.keep{display:grid;gap:.8rem;margin:1rem 0 1.4rem}.keep>div{border-radius:12px;padding:.8rem 1rem .5rem;border:1.5px solid #d9cf9f;background:#fff}
+.keep .no{border-color:#b9674a;background:#fdf5f2}.keep h3,.pairs h3{font-size:1rem;margin:0 0 .4rem}
+.keep ul{list-style:none;margin:0;padding:0}.keep li{position:relative;padding-left:1.7rem;margin:.35rem 0;font-size:.98rem;line-height:1.45}
+.keep li:before{content:"";position:absolute;left:0;top:.28rem;width:1.05rem;height:1.05rem;background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Ccircle cx='10' cy='10' r='10' fill='%2311304c'/%3E%3Cpath d='M5.5 10.5l3 3 6-6.5' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.keep .no li:before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Ccircle cx='10' cy='10' r='10' fill='%23b9674a'/%3E%3Cpath d='M6.5 6.5l7 7M13.5 6.5l-7 7' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E")}
+.pairs{margin:1rem 0 1.4rem;border:1.5px solid #d9cf9f;border-radius:12px;overflow:hidden}.pairs h3{padding:.7rem 1rem 0;margin:0}
+.pairs dl{margin:0;padding:.3rem 1rem .8rem}.pairs dt{font-weight:700;margin-top:.6rem;font-size:.95rem}.pairs dd{margin:.1rem 0 0;color:#33485d;font-size:.95rem}.pairs .lab{font-size:.8rem;color:#8a6d0b;font-weight:700;text-transform:uppercase;letter-spacing:.03em;margin:.3rem 0 0}
+.prompt{margin:1rem 0 1.4rem;border:1.5px solid #c9a227;border-radius:12px;background:#fbf6e3;padding:.9rem 1rem}.prompt h3{font-size:1rem;margin:0 0 .3rem}.prompt .hint{font-size:.88rem;color:#5b6b7b;margin:0 0 .6rem}
+.prompt pre{white-space:pre-wrap;word-wrap:break-word;margin:0 0 .7rem;padding:.7rem .8rem;background:#fff;border:1px solid #eadfae;border-radius:8px;font:.92rem/1.5 ui-monospace,Menlo,Consolas,monospace;color:#11304c}
+.prompt button{font:inherit;font-weight:700;font-size:.95rem;background:#c9a227;color:#11304c;border:0;border-radius:8px;padding:.55rem 1rem;cursor:pointer}
+@media(min-width:640px){.flow{grid-template-columns:repeat(4,1fr)}.flow li{padding:2.9rem .8rem .8rem}.flow li:before{left:.8rem;top:.75rem}
+.flow li+li:after{left:-.72rem;top:1.45rem;width:.72rem;height:2px}.keep{grid-template-columns:1fr 1fr}}
 @media(max-width:480px){body{font-size:17px}h1{font-size:1.6rem}}"""
 
 def folder(p, lang):   # services/<slug>/ or articles/<slug>/
@@ -52,8 +72,45 @@ def url(lang, p):
     d = p[lang]
     return f"{BASE}/{folder(p, lang)}/{d['slug']}/" if lang == "en" else f"{BASE}/fr/{folder(p, lang)}/{d['slug']}/"
 
+COPY_JS = ("<script>document.querySelectorAll('.prompt button').forEach(function(b){b.addEventListener('click',function(){"
+  "var t=b.parentNode.querySelector('pre').textContent,d=b.getAttribute('data-done'),o=b.textContent;"
+  "function ok(){b.textContent=d;setTimeout(function(){b.textContent=o},1800)}"
+  "try{navigator.clipboard.writeText(t).then(ok,function(){})}catch(e){var r=document.createRange();"
+  "r.selectNodeContents(b.parentNode.querySelector('pre'));var s=getSelection();s.removeAllRanges();s.addRange(r)}})});</script>")
+
+def visual_blocks(lang, pid):
+    """Return ({token: html}, needs_copy_script) for one page and language."""
+    v = VISUALS.get(pid, {}).get(lang)
+    if not v:
+        return {}, False
+    u = VUI[lang]
+    out = {}
+    if "steps" in v:
+        hi = v.get("hi", 2)
+        cls = lambda i: ' class="hi"' if i == hi else ""
+        li = "".join(f'<li{cls(i)}><b>{E(a)}</b><span>{E(b)}</span></li>' for i, (a, b) in enumerate(v["steps"]))
+        out["[[FLOW]]"] = f'<h2>{E(v["flow_title"])}</h2>\n<ol class="flow">{li}</ol>\n<p class="vnote">{E(u["note"])}</p>'
+    if "fine" in v:
+        fl, ol = v.get("fine_label", u["fine"]), v.get("out_label", u["out"])
+        f = "".join(f"<li>{E(x)}</li>" for x in v["fine"])
+        o = "".join(f"<li>{E(x)}</li>" for x in v["out"])
+        out["[[KEEP]]"] = (f'<h2>{E(v["keep_title"])}</h2>\n<div class="keep"><div class="yes"><h3>{E(fl)}</h3><ul>{f}</ul></div>'
+                           f'<div class="no"><h3>{E(ol)}</h3><ul>{o}</ul></div></div>')
+    if "rows" in v:
+        rows = "".join(f'<dt>{E(a)}</dt><dd>{E(b)}</dd>' for a, b in v["rows"])
+        out["[[PAIRS]]"] = f'<div class="pairs"><h3>{E(v["pairs_title"])}</h3><p class="lab" style="padding:0 1rem">{E(v["left"])} → {E(v["right"])}</p><dl>{rows}</dl></div>'
+    if "prompt" in v:
+        out["[[PROMPT]]"] = (f'<div class="prompt"><h3>{E(v["prompt_title"])}</h3><p class="hint">{E(v["prompt_hint"])}</p>'
+                             f'<pre>{E(v["prompt"])}</pre><button type="button" data-done="{E(u["copied"])}">{E(u["copy"])}</button></div>')
+    return out, "[[PROMPT]]" in out
+
+
 def render(lang, p):
     d, u = p[lang], UI[lang]
+    vis, copy_js = visual_blocks(lang, p['id'])
+    body = d['body']
+    for tok in ('[[FLOW]]', '[[KEEP]]', '[[PAIRS]]', '[[PROMPT]]'):
+        body = body.replace(tok, vis.get(tok, ''))
     other = "fr" if lang == "en" else "en"
     here, there = url(lang, p), url(other, p)
     by_id = {x["id"]: x for x in PAGES}
@@ -113,7 +170,7 @@ def render(lang, p):
 <p class="meta">{u['byline']}</p>
 <h1>{E(d['h1'])}</h1>
 <p class="lead">{d['intro']}</p>
-{d['body']}
+{body}
 <div class="cta" data-cap="swap"><p>{u['cta']}</p>
 <a class="btn" href="{u['contact']}">{u['book']}</a><a class="btn alt" href="mailto:{EMAIL}">{u['write']} {EMAIL}</a></div>
 <nav class="rel" aria-label="{u['related']}"><h2>{u['related']}</h2><ul>{rel}</ul></nav>
@@ -122,6 +179,7 @@ def render(lang, p):
 <footer><p>{u['indep']}</p><p data-cap="hide"><a href="mailto:{EMAIL}">{EMAIL}</a></p></footer>
 <script defer src="/js/capacity.js?v=c11c001a"></script>
 <script defer src="/js/hits.js?v=f5526bc8"></script>
+{COPY_JS if copy_js else ''}
 </body>
 </html>
 """
