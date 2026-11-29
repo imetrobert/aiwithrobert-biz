@@ -302,6 +302,7 @@ PAGES = [
     h1="ChatGPT vs Gemini vs Copilot for a small business",
     intro="There is no single winner. For a team of about 5 to 20 people, the better question is which tool fits the way you already work. Here are the questions that decide it.",
     body="""
+[[GLANCE]]
 [[FLOW]]
 <h2>1. Where does your team already work?</h2>
 <p>If your documents, email and calendar live in Microsoft 365, Copilot is built to work alongside them. If you live in Google Workspace, Gemini is the natural neighbour. If your work is mostly in a browser and a mix of tools, a general assistant such as ChatGPT or Claude may fit better. What is available to you depends on your plan.</p>
@@ -327,6 +328,7 @@ PAGES = [
     h1="ChatGPT, Gemini ou Copilot pour une petite entreprise?",
     intro="Il n’y a pas de gagnant unique. Pour une équipe d’environ 5 à 20 personnes, la bonne question est plutôt : quel outil convient à votre façon de travailler? Voici les questions qui tranchent.",
     body="""
+[[GLANCE]]
 [[FLOW]]
 <h2>1. Où votre équipe travaille-t-elle déjà?</h2>
 <p>Si vos documents, vos courriels et votre calendrier sont dans Microsoft 365, Copilot est conçu pour travailler à leurs côtés. Si vous êtes dans Google Workspace, Gemini est le voisin naturel. Si votre travail se fait surtout dans un navigateur et avec un mélange d’outils, un assistant généraliste comme ChatGPT ou Claude peut mieux convenir. Ce qui vous est offert dépend de votre forfait.</p>
@@ -355,6 +357,7 @@ PAGES = [
     h1="Getting more from the AI subscriptions you already pay for",
     intro="Many small businesses pay for an AI assistant and use it for a few occasional questions. Before buying another tool, it is worth checking how much of the one you have is actually working for you.",
     body="""
+[[GLANCE]]
 [[FLOW]]
 <h2>1. List what you pay for</h2>
 <p>Write down every AI subscription across the team, who uses it and how often. Overlap is common, and so are licences that nobody opens.</p>
@@ -380,6 +383,7 @@ PAGES = [
     h1="Tirer plus des abonnements d’IA que vous payez déjà",
     intro="Beaucoup de petites entreprises paient pour un assistant d’IA et s’en servent pour quelques questions occasionnelles. Avant d’acheter un autre outil, il vaut la peine de vérifier ce que celui que vous avez fait réellement pour vous.",
     body="""
+[[GLANCE]]
 [[FLOW]]
 <h2>1. Dressez la liste de ce que vous payez</h2>
 <p>Notez chaque abonnement d’IA de l’équipe, qui l’utilise et à quelle fréquence. Les chevauchements sont courants, tout comme les licences que personne n’ouvre.</p>
@@ -409,6 +413,7 @@ PAGES = [
     h1="Free AI feasibility check for a small business",
     intro="Before buying another AI tool or booking any work, it helps to know whether the plan you already pay for can do the job. A feasibility check answers that question for each task you name, quickly and at no cost.",
     body="""
+[[GLANCE]]
 [[FLOW]]
 <h2>What a feasibility check is</h2>
 <p>It is a short check, not a sales call. You say which AI tools your team already uses, how large the team is, whether personal information is involved, and up to three jobs you would like AI to do. You get a verdict for each job.</p>
@@ -436,6 +441,7 @@ PAGES = [
     h1="Vérification de faisabilité IA gratuite pour une petite entreprise",
     intro="Avant d’acheter un autre outil d’IA ou de réserver du travail, il est utile de savoir si le forfait que vous payez déjà peut faire le travail. Une vérification de faisabilité répond à cette question pour chaque tâche que vous nommez, rapidement et sans frais.",
     body="""
+[[GLANCE]]
 [[FLOW]]
 <h2>En quoi consiste une vérification de faisabilité</h2>
 <p>C’est une courte vérification, et non un appel de vente. Vous indiquez quels outils d’IA votre équipe utilise déjà, la taille de l’équipe, si des renseignements personnels sont en jeu et jusqu’à trois tâches que l’IA pourrait faire. Vous obtenez un verdict pour chacune.</p>
@@ -466,6 +472,7 @@ PAGES = [
     h1="A monthly AI briefing for small Canadian businesses",
     intro="AI plans and features change every month, and most small business owners do not have time to follow them. The Briefing is a monthly issue written for owners and managers of small Canadian businesses, focused on what the low-cost AI plans can actually do.",
     body="""
+[[GLANCE]]
 [[FLOW]]
 <h2>What each issue covers</h2>
 <ul>
@@ -490,6 +497,7 @@ PAGES = [
     h1="Une revue mensuelle de l’IA pour les petites entreprises canadiennes",
     intro="Les forfaits et les fonctions d’IA changent chaque mois, et la plupart des propriétaires de petites entreprises n’ont pas le temps de suivre. The Briefing est un numéro mensuel écrit pour les propriétaires et gestionnaires de petites entreprises canadiennes, centré sur ce que les forfaits d’IA à faible coût peuvent réellement faire.",
     body="""
+[[GLANCE]]
 [[FLOW]]
 <h2>Ce que couvre chaque numéro</h2>
 <ul>
@@ -518,6 +526,7 @@ PAGES = [
     h1="What not to paste into AI: a Quebec small-business guide to Law 25",
     intro="Quebec's private-sector privacy law, known as Law 25, applies to businesses of any size that collect, use or keep personal information. Staff using ChatGPT, Gemini or Copilot touch that information every day. This is general guidance, not legal advice.",
     body="""
+[[GLANCE]]
 <p><a href="/downloads/law-25-overview-en.pdf"><strong>Download the one-page overview (PDF)</strong></a>: Law 25 in plain words, for small businesses. Également disponible en français.</p>
 <h2>Why this matters for AI tools</h2>
 <p>Personal information is anything that identifies a real person, such as a client, a patient, a supplier contact or an employee. When someone pastes an email, a spreadsheet or a file note into an AI assistant, that information leaves your computer and goes to a service that may store or process it, sometimes outside Quebec.</p>
@@ -559,6 +568,7 @@ PAGES = [
     h1="Quoi ne pas coller dans l’IA : guide de la Loi 25 pour les petites entreprises",
     intro="La loi québécoise sur la protection des renseignements personnels dans le secteur privé, la Loi 25, s’applique aux entreprises de toute taille qui recueillent, utilisent ou conservent des renseignements personnels. Le personnel qui utilise ChatGPT, Gemini ou Copilot en manipule tous les jours. Il s’agit d’information générale, et non de conseils juridiques.",
     body="""
+[[GLANCE]]
 <p><a href="/downloads/law-25-apercu-fr.pdf"><strong>Télécharger l’aperçu d’une page (PDF)</strong></a> : la Loi 25 en mots simples, pour les petites entreprises. Also available in English.</p>
 <h2>Pourquoi c’est important avec les outils d’IA</h2>
 <p>Un renseignement personnel est tout ce qui permet d’identifier une personne réelle : un client, un patient, un contact chez un fournisseur ou un employé. Quand quelqu’un colle un courriel, un tableau ou une note de dossier dans un assistant d’IA, cette information quitte votre ordinateur pour un service qui peut la conserver ou la traiter, parfois à l’extérieur du Québec.</p>
@@ -603,6 +613,7 @@ PAGES = [
     h1="AI for small Montréal clinics: dental, physio, optometry and wellness",
     intro="A small clinic is often run by a few people who answer the phone, confirm appointments, chase insurance paperwork and still look after patients. This guide shows where a $20 to $30 AI plan can take some of that writing off the front desk, and where patient information must stay out. It is general guidance, not legal advice.",
     body="""
+[[GLANCE]]
 <h2>Who this is for</h2>
 <p>Independent dental, physiotherapy, optometry, chiropractic, psychology and wellness practices across Montréal, from Côte Saint-Luc, Hampstead and Notre-Dame-de-Grâce to Montréal-Ouest and Saint-Laurent. These practices usually serve patients in both English and French, and many patients are older and prefer clear, plain wording.</p>
 <h2>Where the time goes</h2>
@@ -635,6 +646,7 @@ PAGES = [
     h1="L’IA pour les petites cliniques de Montréal : dentisterie, physio, optométrie et bien-être",
     intro="Une petite clinique est souvent tenue par quelques personnes qui répondent au téléphone, confirment les rendez-vous, courent après les formulaires d’assurance et soignent encore les patients. Ce guide montre où un forfait d’IA de 20 à 30 $ peut retirer une partie de cette rédaction du comptoir d’accueil, et où les renseignements des patients doivent rester dehors. Il s’agit d’information générale, et non de conseils juridiques.",
     body="""
+[[GLANCE]]
 <h2>À qui s’adresse ce guide</h2>
 <p>Aux cabinets indépendants de dentisterie, de physiothérapie, d’optométrie, de chiropratique, de psychologie et de bien-être partout à Montréal, de Côte-Saint-Luc, Hampstead et Notre-Dame-de-Grâce jusqu’à Montréal-Ouest et Saint-Laurent. Ces cabinets servent généralement des patients en français et en anglais, et beaucoup de patients sont âgés et préfèrent des textes clairs et simples.</p>
 <h2>Où va le temps</h2>
@@ -670,6 +682,7 @@ PAGES = [
     h1="AI for small Montréal professional offices: accountants, notaries, lawyers and advisors",
     intro="Small professional offices live by deadlines: tax season, year-end, renewals and closings. Much of the pressure is writing to clients, in two languages, and chasing what is missing. This guide shows where a low-cost AI plan can help with that writing and where your professional judgment and your clients' confidentiality come first. It is general guidance, not legal or tax advice.",
     body="""
+[[GLANCE]]
 <h2>Who this is for</h2>
 <p>Independent accountants and bookkeepers, notaries, small law practices, insurance and financial advisors and similar offices of one to ten people across Montréal. Many serve loyal, longtime clients, including older clients who value a clear letter and a person they can call.</p>
 <h2>Where the time goes</h2>
@@ -702,6 +715,7 @@ PAGES = [
     h1="L’IA pour les petits bureaux professionnels de Montréal : comptables, notaires, avocats et conseillers",
     intro="Les petits bureaux professionnels vivent au rythme des échéances : période d’impôt, fin d’année, renouvellements et signatures. Une grande partie de la pression vient de la rédaction aux clients, en deux langues, et des relances pour ce qui manque. Ce guide montre où un forfait d’IA abordable peut aider avec cette rédaction, et où votre jugement professionnel et la confidentialité de vos clients passent d’abord. Il s’agit d’information générale, et non de conseils juridiques ou fiscaux.",
     body="""
+[[GLANCE]]
 <h2>À qui s’adresse ce guide</h2>
 <p>Aux comptables et teneurs de livres indépendants, aux notaires, aux petits cabinets d’avocats, aux conseillers en assurance et en finance et aux bureaux semblables de une à dix personnes partout à Montréal. Plusieurs servent des clients fidèles de longue date, dont des clients âgés qui apprécient une lettre claire et une personne qu’ils peuvent appeler.</p>
 <h2>Où va le temps</h2>
@@ -737,6 +751,7 @@ PAGES = [
     h1="AI for Montréal real estate brokers and condo managers",
     intro="Montréal is a city of condos, duplexes and apartment buildings, and a lot of the daily work in real estate and property management is writing: listings, owner and tenant notices, maintenance requests and meeting minutes, often in two languages. This guide shows where a low-cost AI plan can speed up that writing and what you still check yourself. It is general guidance, not legal advice.",
     body="""
+[[GLANCE]]
 <h2>Who this is for</h2>
 <p>Independent real estate brokers, small property management companies, condominium managers and building administrators across Montréal, including neighbourhoods with many condos and rental buildings such as Côte Saint-Luc, Notre-Dame-de-Grâce, Westmount and Hampstead. Your clients may read English, French or both, and the notice that goes on the lobby board is often needed in two languages.</p>
 <h2>Where the time goes</h2>
@@ -769,6 +784,7 @@ PAGES = [
     h1="L’IA pour les courtiers immobiliers et gestionnaires de condos de Montréal",
     intro="Montréal est une ville de condos, de duplex et d’immeubles locatifs, et une bonne partie du travail quotidien en immobilier et en gestion d’immeubles est de la rédaction : annonces, avis aux copropriétaires et aux locataires, demandes d’entretien et procès-verbaux, souvent en deux langues. Ce guide montre où un forfait d’IA abordable peut accélérer cette rédaction et ce que vous vérifiez toujours vous-même. Il s’agit d’information générale, et non de conseils juridiques.",
     body="""
+[[GLANCE]]
 <h2>À qui s’adresse ce guide</h2>
 <p>Aux courtiers immobiliers indépendants, aux petites sociétés de gestion immobilière, aux gestionnaires de copropriétés et aux administrateurs d’immeubles partout à Montréal, y compris les quartiers qui comptent beaucoup de condos et d’immeubles locatifs comme Côte-Saint-Luc, Notre-Dame-de-Grâce, Westmount et Hampstead. Vos clients lisent l’anglais, le français ou les deux, et l’avis affiché dans le hall est souvent nécessaire dans les deux langues.</p>
 <h2>Où va le temps</h2>
@@ -804,6 +820,7 @@ PAGES = [
     h1="AI for small business in Montréal: where to start",
     intro="Most small businesses in Montréal already pay for an AI tool such as ChatGPT, Gemini or Copilot and use it mainly to polish emails. This page gathers the guides on this site so you can find the one that matches your business, in English or French.",
     body="""
+[[GLANCE]]
 [[FLOW]]
 <h2>Start here</h2>
 <ul>
@@ -840,6 +857,7 @@ PAGES = [
     h1="L’IA pour les petites entreprises de Montréal : par où commencer",
     intro="La plupart des petites entreprises de Montréal paient déjà pour un outil d’IA comme ChatGPT, Gemini ou Copilot et s’en servent surtout pour peaufiner des courriels. Cette page rassemble les guides de ce site pour que vous trouviez celui qui correspond à votre entreprise, en français ou en anglais.",
     body="""
+[[GLANCE]]
 [[FLOW]]
 <h2>Pour commencer</h2>
 <ul>
