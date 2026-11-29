@@ -18,12 +18,12 @@
     phone: "514-250-8491", scrub: ".faq-qa, aside",
     en: {
       title: "I'm fully booked right now",
-      body: "Thank you for your interest in AI with Robert for Business. I'm at full capacity and am not taking new projects or calls at the moment. The free feasibility check still works: you get your result right away and are added to the waitlist, and I'll contact you personally as soon as I have availability.",
+      body: "Thank you for your interest in AI With Robert for Business. I'm at full capacity and am not taking new projects or calls at the moment. The free feasibility check still works: you get your result right away and are added to the waitlist, and I'll contact you personally as soon as I have availability.",
       services: ["AI Opportunity Assessment", "ChatGPT, Gemini and Copilot consulting", "AI Workflow Setup", "Team Training Session", "Talk for my group or event", "Monthly support", "AI agents", "Not sure yet"]
     },
     fr: {
       title: "Mon horaire est complet pour le moment",
-      body: "Merci de votre intérêt pour AI with Robert pour entreprises. Je suis à pleine capacité et je ne prends pas de nouveaux projets ni d'appels pour le moment. L’évaluation gratuite de faisabilité fonctionne toujours : vous obtenez votre résultat tout de suite et vous êtes ajouté à la liste d'attente, et je vous contacterai personnellement dès que j'aurai de la disponibilité.",
+      body: "Merci de votre intérêt pour AI With Robert pour entreprises. Je suis à pleine capacité et je ne prends pas de nouveaux projets ni d'appels pour le moment. L’évaluation gratuite de faisabilité fonctionne toujours : vous obtenez votre résultat tout de suite et vous êtes ajouté à la liste d'attente, et je vous contacterai personnellement dès que j'aurai de la disponibilité.",
       services: ["Évaluation des occasions d'IA", "Conseil sur ChatGPT, Gemini et Copilot", "Mise en place de flux de travail IA", "Séance de formation d'équipe", "Conférence pour mon groupe ou événement", "Soutien mensuel", "Agents IA", "Je ne suis pas certain"]
     }
   };

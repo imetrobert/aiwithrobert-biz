@@ -56,10 +56,10 @@ ENTRY_RE = re.compile(
 # lived only in js/language.js, where no crawler ever saw them because /fr/ was
 # a redirect stub. Making /fr/ a real page exposed them. check_metadata_agrees()
 # keeps these byte-identical to the copies in js/language.js.
-FR_TITLE = "AI with Robert pour entreprises — IA pour PME, Montréal"
+FR_TITLE = "AI With Robert pour entreprises — IA pour PME, Montréal"
 FR_DESC = ("L’IA concrète pour professionnels indépendants et petites entreprises de Montréal. Commencez par une évaluation gratuite de faisabilité.")
 FR_KEYWORDS = ("consultant en intelligence artificielle pour PME, automatisation IA petites entreprises Montréal, intelligence artificielle PME, automatisation des processus d'affaires, formation IA entreprises, optimisation ChatGPT Gemini Copilot Claude, Loi 25 IA")
-FR_OG_TITLE = ("AI with Robert pour entreprises — Rentabilisez l’IA")
+FR_OG_TITLE = ("AI With Robert pour entreprises — Rentabilisez l’IA")
 FR_OG_DESC = ("Consultation en IA et automatisation des flux de travail pour les professionnels indépendants et les petites entreprises de Montréal. Des flux de travail documentés, bâtis autour de votre travail. Commencez par une évaluation gratuite de faisabilité.")
 
 # Strings that live outside data-i18n elements (alt text, aria-labels, skip link,
@@ -67,20 +67,20 @@ FR_OG_DESC = ("Consultation en IA et automatisation des flux de travail pour les
 # exactly once or more — the build fails loudly if index.html drifts.
 FR_SUBS = [
     ('<a href="#home" class="skip-link">Skip to main content</a>', '<a href="#home" class="skip-link">Passer au contenu principal</a>'),
-    ('aria-label="AI with Robert for Business — back to top"', 'aria-label="AI with Robert pour entreprises — retour en haut de la page"'),
+    ('aria-label="AI With Robert for Business — back to top"', 'aria-label="AI With Robert pour entreprises — retour en haut de la page"'),
     ('aria-label="Language"', 'aria-label="Langue"'),
-    ('alt="AI with Robert for Business logo"', 'alt="Logo d’AI with Robert pour entreprises"'),
-    ('aria-label="Quick facts — AI with Robert for Business"', 'aria-label="En bref — AI with Robert pour entreprises"'),
-    ('aria-label="About AI with Robert for Business — full summary"', 'aria-label="À propos d’AI with Robert pour entreprises — résumé complet"'),
+    ('alt="AI With Robert for Business logo"', 'alt="Logo d’AI With Robert pour entreprises"'),
+    ('aria-label="Quick facts — AI With Robert for Business"', 'aria-label="En bref — AI With Robert pour entreprises"'),
+    ('aria-label="About AI With Robert for Business — full summary"', 'aria-label="À propos d’AI With Robert pour entreprises — résumé complet"'),
     ('aria-label="Robert Simon quick facts"', 'aria-label="Robert Simon en bref"'),
     ('alt="Robert Simon — AI consultant and trainer for businesses in Montréal"', 'alt="Robert Simon — consultant et formateur en IA pour les entreprises de Montréal"'),
-    ('>AI with Robert for Business — Robert Simon</p>', '>AI with Robert pour entreprises — Robert Simon</p>'),
+    ('>AI With Robert for Business — Robert Simon</p>', '>AI With Robert pour entreprises — Robert Simon</p>'),
     # JSON-LD
-    ('"description": "AI with Robert for Business is an independent AI consulting and automation practice for small businesses and professional practices in Montréal. It helps beginners choose AI tools that fit their needs and budget, and helps owners who already pay for AI subscriptions get more value from them, through opportunity assessments, workflow automation, AI agents and practical training. Bilingual English/French, in person or online."',
-     '"description": "AI with Robert pour entreprises est un cabinet indépendant de consultation et d’automatisation en IA pour les petites entreprises et les cabinets professionnels de Montréal. Il aide les débutants à choisir des outils d’IA adaptés à leurs besoins et à leur budget, et aide les dirigeants qui paient déjà des abonnements d’IA à en tirer plus de valeur, grâce à l’évaluation des occasions, à l’automatisation des flux de travail, aux agents IA et à la formation pratique. Bilingue français/anglais, en personne ou en ligne."'),
-    ('"disambiguatingDescription": "The business-services branch of AI with Robert, founded by Robert Simon in Côte-Saint-Luc, Quebec. Separate from AI with Robert for Seniors. Unaffiliated with any similarly named AI newsletter or online community."',
-     '"disambiguatingDescription": "La branche de services aux entreprises d’AI with Robert, fondée par Robert Simon à Côte-Saint-Luc (Québec). Distincte d’AI with Robert pour aînés. Sans lien avec une infolettre ou une communauté en ligne portant un nom semblable."'),
-    ('"name": "AI with Robert for Business — AI Consulting and Automation for Small Businesses in Montréal"', '"name": "AI with Robert pour entreprises — Consultation et automatisation en IA pour petites entreprises à Montréal"'),
+    ('"description": "AI With Robert for Business is an independent AI consulting and automation practice for small businesses and professional practices in Montréal. It helps beginners choose AI tools that fit their needs and budget, and helps owners who already pay for AI subscriptions get more value from them, through opportunity assessments, workflow automation, AI agents and practical training. Bilingual English/French, in person or online."',
+     '"description": "AI With Robert pour entreprises est un cabinet indépendant de consultation et d’automatisation en IA pour les petites entreprises et les cabinets professionnels de Montréal. Il aide les débutants à choisir des outils d’IA adaptés à leurs besoins et à leur budget, et aide les dirigeants qui paient déjà des abonnements d’IA à en tirer plus de valeur, grâce à l’évaluation des occasions, à l’automatisation des flux de travail, aux agents IA et à la formation pratique. Bilingue français/anglais, en personne ou en ligne."'),
+    ('"disambiguatingDescription": "The business-services branch of AI With Robert, founded by Robert Simon in Côte-Saint-Luc, Quebec. Separate from AI with Robert for Seniors. Unaffiliated with any similarly named AI newsletter or online community."',
+     '"disambiguatingDescription": "La branche de services aux entreprises d’AI With Robert, fondée par Robert Simon à Côte-Saint-Luc (Québec). Distincte d’AI with Robert pour aînés. Sans lien avec une infolettre ou une communauté en ligne portant un nom semblable."'),
+    ('"name": "AI With Robert for Business — AI Consulting and Automation for Small Businesses in Montréal"', '"name": "AI With Robert pour entreprises — Consultation et automatisation en IA pour petites entreprises à Montréal"'),
     ('"description": "AI consulting and workflow automation for independent professionals and small businesses in Montréal: documented workflows built around your work. Start with a free feasibility check. 514-250-8491."',
      '"description": "Consultation en IA et automatisation des flux de travail pour les professionnels indépendants et les petites entreprises de Montréal : des flux de travail documentés, bâtis autour de votre travail. Commencez par une évaluation gratuite de faisabilité. 514-250-8491."'),
     ('"description": "Review of the AI subscriptions and processes a business already has, to find and prioritize repetitive tasks, estimate time savings and outline a practical roadmap."',
@@ -111,7 +111,7 @@ FR_SUBS = [
     ('"description": "Get more value from the affordable AI subscriptions you already pay for, and find out which tool fits which task."', '"description": "Tirez plus de valeur des abonnements d’IA abordables que vous payez déjà et découvrez quel outil convient à quelle tâche."'),
     ('"description": "Practical, hands-on AI sessions for networking groups, chambers and associations.",\n            "url": "https://biz.aiwithrobert.com/"', '"description": "Séances d’IA pratiques pour réseaux d’affaires, chambres de commerce et associations.",\n            "url": "https://biz.aiwithrobert.com/fr/"'),
     ('"name": "Speaking for Business Groups"', '"name": "Conférences pour groupes d’affaires"'),
-    ('"jobTitle": "Founder, AI with Robert; AI and digital transformation consultant"', '"jobTitle": "Fondateur, AI with Robert; consultant en IA et en transformation numérique"'),
+    ('"jobTitle": "Founder, AI With Robert; AI and digital transformation consultant"', '"jobTitle": "Fondateur, AI With Robert; consultant en IA et en transformation numérique"'),
 ]
 
 
@@ -275,7 +275,7 @@ def rewrite_head(doc: str) -> str:
             raise ValueError(f"FR_SUBS entry not found in index.html (update FR_SUBS or index.html): {en_s[:80]!r}")
         doc = doc.replace(en_s, fr_s)
     doc = sub1(r'<meta property="og:site_name" content="[^"]*">',
-               '<meta property="og:site_name" content="AI with Robert pour entreprises">',
+               '<meta property="og:site_name" content="AI With Robert pour entreprises">',
                doc, "og:site_name")
     doc = sub1(r'<meta property="twitter:title" content="[^"]*">',
                f'<meta property="twitter:title" content="{FR_OG_TITLE}">',
