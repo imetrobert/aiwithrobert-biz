@@ -31,7 +31,7 @@ UI = {
             area="Greater Montréal", audience="Small businesses and professional practices of about 5 to 20 people", kinds={"service": "Service", "article": "Article"}),
  "fr": dict(lang="fr", home="/fr/", tag="pour entreprises", back="← Retour à la page principale", related="À lire aussi",
             switch="English", sitename="AI with Robert pour entreprises", contact="/fr/#contact",
-            cta="Envie de savoir si votre forfait d’IA actuel peut le faire? Commencez par une vérification de faisabilité gratuite.", book="Obtenir une vérification de faisabilité gratuite", write="Écrire",
+            cta="Envie de savoir si votre forfait d’IA actuel peut le faire? Commencez par une évaluation gratuite de faisabilité.", book="Obtenir une évaluation gratuite de faisabilité", write="Écrire",
             indep="AI with Robert pour entreprises est une pratique indépendante de Robert Simon. Elle n’est affiliée à aucun employeur, ni commanditée ou approuvée par aucun d’eux, y compris Bell Canada.",
             byline="Par Robert Simon · Grand Montréal", home_label="AI with Robert pour entreprises — accueil", bc_home="Accueil",
             area="Grand Montréal", audience="Petites entreprises et pratiques professionnelles d’environ 5 à 20 personnes", kinds={"service": "Service", "article": "Article"}),
@@ -79,6 +79,10 @@ COPY_JS = ("<script>document.querySelectorAll('.prompt button').forEach(function
   "try{navigator.clipboard.writeText(t).then(ok,function(){})}catch(e){var r=document.createRange();"
   "r.selectNodeContents(b.parentNode.querySelector('pre'));var s=getSelection();s.removeAllRanges();s.addRange(r)}})});</script>")
 
+FLOW3_CSS = "@media(min-width:720px){.flow3{grid-template-columns:repeat(3,1fr);gap:1.2rem}.flow3 li{padding:2.8rem .9rem .9rem}.flow3 li:before{left:.9rem;top:.75rem}.flow3 li+li:after{left:-1.2rem;top:1.6rem;width:1.2rem;height:2px}}"  # only emitted on pages that use the three-stage diagram
+
+LABEL_CSS = ".svc-label{color:#8a6d0b;font-size:.9rem;font-weight:700;letter-spacing:.02em;margin:0 0 .2rem}"  # only emitted on pages that set the optional `label` field
+
 def visual_blocks(lang, pid):
     """Return ({token: html}, needs_copy_script) for one page and language."""
     v = VISUALS.get(pid, {}).get(lang)
@@ -94,7 +98,9 @@ def visual_blocks(lang, pid):
         hi = v.get("hi", 2)
         cls = lambda i: ' class="hi"' if i == hi else ""
         li = "".join(f'<li{cls(i)}><b>{E(a)}</b><span>{E(b)}</span></li>' for i, (a, b) in enumerate(v["steps"]))
-        out["[[FLOW]]"] = f'<h2>{E(v["flow_title"])}</h2>\n<ol class="flow">{li}</ol>' + (f'\n<p class="vnote">{E(v.get("note", u["note"]))}</p>' if v.get("note", u["note"]) else '')
+        ft = f'<h2>{E(v["flow_title"])}</h2>\n' if v.get("flow_title") else ""
+        fa = f' aria-label="{E(v["flow_label"])}"' if v.get("flow_label") else ""
+        out["[[FLOW]]"] = ft + f'<ol class="{"flow " + v["flow_cls"] if v.get("flow_cls") else "flow"}"{fa}>{li}</ol>' + (f'\n<p class="vnote">{E(v.get("note", u["note"]))}</p>' if v.get("note", u["note"]) else '')
     if "fine" in v:
         fl, ol = v.get("fine_label", u["fine"]), v.get("out_label", u["out"])
         f = "".join(f"<li>{E(x)}</li>" for x in v["fine"])
@@ -119,10 +125,11 @@ def render(lang, p):
     other = "fr" if lang == "en" else "en"
     here, there = url(lang, p), url(other, p)
     by_id = {x["id"]: x for x in PAGES}
-    rel = "".join(f'<li><a href="{url(lang, by_id[i])}">{E(by_id[i][lang]["h1"])}</a></li>' for i in p["related"])
+    rel = "".join(f'<li><a href="{url(lang, by_id[i])}">{E(by_id[i][lang].get("name", by_id[i][lang]["h1"]))}</a></li>' for i in p["related"])
+    label_html = f'<p class="svc-label">{E(d["label"])}</p>\n' if d.get("label") else ""
     faq = [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": t}} for q, t in d["faq"]]
     if p["kind"] == "service":
-        main = {"@type": "Service", "@id": here + "#service", "name": d["h1"], "description": d["desc"], "url": here,
+        main = {"@type": "Service", "@id": here + "#service", "name": d.get("name", d["h1"]), "description": d["desc"], "url": here,
                 "provider": {"@id": BIZ}, "areaServed": {"@type": "AdministrativeArea", "name": u["area"]},
                 "audience": {"@type": "Audience", "audienceType": u["audience"]}, "inLanguage": "en-CA" if lang == "en" else "fr-CA"}
     else:
@@ -132,7 +139,7 @@ def render(lang, p):
     graph = [main,
       {"@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": u["bc_home"], "item": BASE + u["home"]},
-        {"@type": "ListItem", "position": 2, "name": d["h1"], "item": here}]},
+        {"@type": "ListItem", "position": 2, "name": d.get("name", d["h1"]), "item": here}]},
       {"@type": "FAQPage", "mainEntity": faq}]
     ld = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, indent=1)
     og_type = "article" if p["kind"] == "article" else "website"
@@ -164,7 +171,7 @@ def render(lang, p):
 <script type="application/ld+json">
 {ld}
 </script>
-<style>{CSS}</style>
+<style>{CSS}{FLOW3_CSS if 'flow flow3' in body else ''}{LABEL_CSS if d.get('label') else ''}</style>
 </head>
 <body>
 <header><div class="bar">
@@ -173,7 +180,7 @@ def render(lang, p):
 </div></header>
 <main>
 <p class="meta">{u['byline']}</p>
-<h1>{E(d['h1'])}</h1>
+{label_html}<h1>{E(d['h1'])}</h1>
 <p class="lead">{d['intro']}</p>
 {body}
 <div class="cta" data-cap="swap"><p>{u['cta']}</p>
@@ -224,7 +231,7 @@ def llms():
     s = re.sub(r"\n{3,}", "\n\n", s)  # keep reruns idempotent (no blank-line creep)
     lines = ["\n## More pages", "Dedicated pages for each service and common question, each in English and in French:"]
     for p in PAGES:
-        lines.append(f"- {p['en']['h1']}: {url('en', p)} (French: {url('fr', p)})")
+        lines.append(f"- {p['en'].get('name', p['en']['h1'])}: {url('en', p)} (French: {url('fr', p)})")
     lines.append("<!-- PAGES:END -->")
     marker = "\n## Independence"
     assert marker in s
