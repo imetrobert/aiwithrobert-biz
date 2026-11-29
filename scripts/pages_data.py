@@ -13,6 +13,7 @@ PAGES = [
     h1="AI consulting for small businesses in Montréal",
     intro="AI with Robert for Business helps small businesses and professional practices of about 5 to 20 people find where AI can genuinely save time, and put it to work with the subscriptions they already have.",
     body="""
+[[FLOW]]
 <h2>What the work looks like</h2>
 <p>It starts with an AI Opportunity Assessment. We review the AI subscriptions you already pay for and how they are used, map your processes, and spot the repetitive tasks that cost the most time.</p>
 <h2>What you get</h2>
@@ -38,6 +39,7 @@ PAGES = [
     h1="Conseil en IA pour petites entreprises à Montréal",
     intro="AI with Robert pour entreprises aide les petites entreprises et pratiques professionnelles d’environ 5 à 20 personnes à repérer où l’IA peut réellement faire gagner du temps, puis à la mettre au travail avec les abonnements qu’elles ont déjà.",
     body="""
+[[FLOW]]
 <h2>En quoi consiste le travail</h2>
 <p>Tout commence par une évaluation des occasions d’IA. Nous passons en revue les abonnements d’IA que vous payez déjà et la façon dont ils sont utilisés, nous cartographions vos processus et nous repérons les tâches répétitives qui coûtent le plus de temps.</p>
 <h2>Ce que vous obtenez</h2>
@@ -66,12 +68,14 @@ PAGES = [
     h1="ChatGPT, Gemini and Copilot consulting",
     intro="Most small businesses already have access to an AI assistant, or are about to. The harder part is knowing which one fits, and using it well. I help with both, without selling any platform.",
     body="""
+[[FLOW]]
 <h2>Choosing the right tool</h2>
 <p>ChatGPT, Google Gemini, Microsoft Copilot and Claude overlap a lot, but they differ in how they connect to the software you use every day. A business that lives in Microsoft 365 may be served differently from one that lives in Google Workspace. I look at your real tools and tasks first.</p>
 <h2>Getting more from what you already pay for</h2>
 <p>Many teams use a small fraction of their subscription. We look at how it is used today and where it could take on recurring work, using tailored prompts and simple workflows.</p>
 <h2>Confirming what is possible</h2>
 <p>What an assistant can do varies by plan, connectors, API access and third-party services. I confirm what your subscriptions can actually do, and I explain up front when something would need an extra service or a paid API.</p>
+[[PAIRS]]
 <h2>What you keep</h2>
 <ul>
 <li>Documentation in plain language, with prompts written for your specific tasks</li>
@@ -90,12 +94,14 @@ PAGES = [
     h1="Conseil ChatGPT, Gemini et Copilot",
     intro="La plupart des petites entreprises ont déjà accès à un assistant d’IA, ou sont sur le point de l’avoir. Le plus difficile est de savoir lequel convient et de bien s’en servir. J’aide pour les deux, sans vendre aucune plateforme.",
     body="""
+[[FLOW]]
 <h2>Choisir le bon outil</h2>
 <p>ChatGPT, Google Gemini, Microsoft Copilot et Claude se recoupent beaucoup, mais ils diffèrent par leur façon de se connecter aux logiciels que vous utilisez chaque jour. Une entreprise qui vit dans Microsoft 365 n’est pas forcément bien servie comme une entreprise qui vit dans Google Workspace. Je regarde d’abord vos vrais outils et vos vraies tâches.</p>
 <h2>Tirer plus de ce que vous payez déjà</h2>
 <p>Beaucoup d’équipes n’utilisent qu’une petite fraction de leur abonnement. Nous regardons comment il est utilisé aujourd’hui et où il pourrait prendre en charge du travail récurrent, à l’aide de requêtes adaptées et de flux simples.</p>
 <h2>Confirmer ce qui est possible</h2>
 <p>Ce qu’un assistant peut faire varie selon le forfait, les connecteurs, l’accès aux API et les services tiers. Je confirme ce que vos abonnements permettent réellement et j’explique dès le départ lorsqu’un service additionnel ou une API payante serait nécessaire.</p>
+[[PAIRS]]
 <h2>Ce que vous conservez</h2>
 <ul>
 <li>De la documentation en langage clair, avec des requêtes rédigées pour vos tâches précises</li>
@@ -117,6 +123,7 @@ PAGES = [
     h1="AI workflow automation for small businesses",
     intro="Workflow automation turns what AI can do into processes that run the same way every week. The goal is simple: less time on repetitive tasks, with a human still in charge.",
     body="""
+[[FLOW]]
 <h2>Examples of what can be automated</h2>
 <ul>
 <li>Processing incoming documents, forms and emails</li>
@@ -144,6 +151,7 @@ PAGES = [
     h1="Automatisation des flux de travail par l’IA",
     intro="L’automatisation des flux de travail transforme ce que l’IA peut faire en processus qui se déroulent de la même façon chaque semaine. L’objectif est simple : moins de temps sur les tâches répétitives, avec un humain toujours aux commandes.",
     body="""
+[[FLOW]]
 <h2>Exemples de tâches automatisables</h2>
 <ul>
 <li>Traiter les documents, formulaires et courriels entrants</li>
@@ -174,6 +182,7 @@ PAGES = [
     h1="AI agents for small teams",
     intro="An AI agent is an assistant set up inside your AI plan to carry out a defined job, such as research or first-line customer replies. It is only offered where your plan supports it, and not every business needs one.",
     body="""
+[[FLOW]]
 <h2>What an agent can do</h2>
 <ul>
 <li>Handle a defined job, such as research or first-line customer replies</li>
@@ -182,6 +191,7 @@ PAGES = [
 </ul>
 <h2>When it makes sense</h2>
 <p>Agents earn their place when a task is frequent, well defined and tedious. I only recommend one when it pays off. For many businesses, a good prompt or a simple workflow is the better answer, and I will say so.</p>
+[[KEEP]]
 <h2>You stay in control</h2>
 <p>Human approval is built in where it matters, so nothing important happens without you. Limits and access to your data are decided up front.</p>
 <h2>Scope and cost, explained first</h2>
@@ -199,6 +209,7 @@ PAGES = [
     h1="Agents IA pour petites équipes",
     intro="Un agent IA est un assistant configuré dans votre forfait d’IA pour accomplir une tâche précise, comme la recherche ou les premières réponses aux clients. Il n’est offert que si votre forfait le permet; toutes les entreprises n’en ont pas besoin.",
     body="""
+[[FLOW]]
 <h2>Ce qu’un agent peut faire</h2>
 <ul>
 <li>Accomplir une tâche précise, comme la recherche ou les premières réponses aux clients</li>
@@ -207,6 +218,7 @@ PAGES = [
 </ul>
 <h2>Quand cela a du sens</h2>
 <p>Un agent mérite sa place quand une tâche est fréquente, bien définie et fastidieuse. Je n’en recommande un que lorsque c’est rentable. Pour bien des entreprises, une bonne requête ou un flux simple est la meilleure réponse, et je vous le dirai.</p>
+[[KEEP]]
 <h2>Vous gardez le contrôle</h2>
 <p>Une approbation humaine est intégrée là où c’est important : rien d’important ne se produit sans vous. Les limites et l’accès à vos données sont décidés dès le départ.</p>
 <h2>Ampleur et coût, expliqués d’abord</h2>
@@ -227,6 +239,7 @@ PAGES = [
     h1="Practical AI staff training",
     intro="For larger teams that need more than a single working session, practical training gets your employees confident with the AI tools and workflows you already use, and keeps the results going.",
     body="""
+[[FLOW]]
 <h2>What the training covers</h2>
 <ul>
 <li>Getting more from the subscriptions you already have</li>
@@ -242,6 +255,7 @@ PAGES = [
 <p>Training can be given in English, in French, or in both, to suit your team.</p>
 <h2>Where it fits</h2>
 <p>For a small team, the core offer is a scoped working session that produces documentation and configured workflows. Employee training is a separate, optional service for teams that want to go further.</p>
+[[PAIRS]]
 <h2>Start with a discovery call</h2>
 <p>We talk about your team and your tools, and I suggest a format that fits. No obligation. Starting prices are on the home page.</p>
 """,
@@ -255,6 +269,7 @@ PAGES = [
     h1="Formation pratique en IA pour les employés",
     intro="Pour les équipes plus grandes qui ont besoin de plus qu’une seule séance de travail, une formation pratique met vos employés à l’aise avec les outils d’IA et les flux de travail que vous utilisez déjà, et maintient les résultats.",
     body="""
+[[FLOW]]
 <h2>Ce que couvre la formation</h2>
 <ul>
 <li>Tirer plus des abonnements que vous avez déjà</li>
@@ -270,6 +285,7 @@ PAGES = [
 <p>La formation peut être donnée en français, en anglais ou dans les deux langues, selon votre équipe.</p>
 <h2>Où elle s’inscrit</h2>
 <p>Pour une petite équipe, l’offre de base est une séance de travail définie qui produit de la documentation et des flux configurés. La formation des employés est un service distinct et facultatif, pour les équipes qui veulent aller plus loin.</p>
+[[PAIRS]]
 <h2>Commencer par un appel découverte</h2>
 <p>Nous parlons de votre équipe et de vos outils, et je propose un format qui convient. Aucun engagement. Les prix de départ sont sur la page d’accueil.</p>
 """,
