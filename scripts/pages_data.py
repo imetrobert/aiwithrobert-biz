@@ -219,7 +219,7 @@ PAGES = [
   ),
  },
  {
-  "id": "training", "kind": "service", "related": ["subs", "consulting", "law25"],
+  "id": "training", "kind": "service", "related": ["subs", "consulting", "law25", "clinics", "offices"],
   "en": dict(
     slug="practical-ai-staff-training",
     title="Practical AI Staff Training for Small Businesses in Montréal",
@@ -480,7 +480,7 @@ PAGES = [
  },
 
  {
-  "id": "law25", "kind": "article", "related": ["training", "subs"],
+  "id": "law25", "kind": "article", "related": ["training", "subs", "clinics", "offices", "realestate"],
   "en": dict(
     slug="what-not-to-paste-into-ai-quebec-law-25",
     title="What Not to Paste into AI: A Quebec Small-Business Guide to Law 25",
@@ -556,6 +556,177 @@ PAGES = [
 """,
     faq=[("Les employés peuvent-ils coller des renseignements de clients dans ChatGPT au Québec?", "Cela dépend de l’information et de l’outil. La Loi 25 vise les renseignements personnels sur des personnes identifiables; la bonne habitude est donc de retirer d’abord les noms et les détails identifiants, et de consulter un conseiller qualifié pour tout ce qui est sensible. Il s’agit d’information générale, et non de conseils juridiques."),
          ("La Loi 25 s’applique-t-elle aux petites entreprises?", "Oui. Elle s’applique aux entreprises du secteur privé au Québec qui recueillent, utilisent ou conservent des renseignements personnels, quelle que soit leur taille.")],
+  ),
+ },
+ {
+  "id": "clinics", "kind": "article", "related": ["law25", "training", "subs"],
+  "en": dict(
+    slug="ai-for-dental-physio-and-wellness-clinics-montreal",
+    title="AI for Montréal Clinics: Practical Uses for Dental, Physio and Wellness Offices",
+    desc="Where a low-cost AI plan can lighten front-desk work in a small Montréal clinic, in English and French, and what to keep out of it. General guidance, not legal advice.",
+    h1="AI for small Montréal clinics: dental, physio, optometry and wellness",
+    intro="A small clinic is often run by a few people who answer the phone, confirm appointments, chase insurance paperwork and still look after patients. This guide shows where a $20 to $30 AI plan can take some of that writing off the front desk, and where patient information must stay out. It is general guidance, not legal advice.",
+    body="""
+<h2>Who this is for</h2>
+<p>Independent dental, physiotherapy, optometry, chiropractic, psychology and wellness practices across Montréal, from Côte Saint-Luc, Hampstead and Notre-Dame-de-Grâce to Montréal-Ouest and Saint-Laurent. These practices usually serve patients in both English and French, and many patients are older and prefer clear, plain wording.</p>
+<h2>Where the time goes</h2>
+<p>Most of a clinic's AI-friendly work is not clinical. It is repeated writing: reminders, recall messages, preparation instructions, replies to the same ten questions and notices when the clinic is closed. A clinician still makes every clinical decision, and a person still reads every message before it goes out.</p>
+<h2>Four illustrations</h2>
+<p>These are labelled illustrations of what a low-cost plan can do, not results from clients.</p>
+<ul>
+<li><strong>Recall and reminder messages.</strong> You give the AI your own approved wording once. It produces the same message in English and French, in a warm and plain tone, ready for you to copy into your booking system.</li>
+<li><strong>A &ldquo;what to expect&rdquo; sheet for new patients.</strong> You paste your own notes on what to bring, how long a first visit takes, parking and access. It turns them into a one-page sheet in both languages that you can print or send.</li>
+<li><strong>Holiday and closure notices.</strong> Winter hours, statutory holidays and community holidays that change your schedule: one short notice, in two languages, in a few minutes.</li>
+<li><strong>Draft replies to common questions.</strong> You keep a short document with your hours, services, what insurers usually ask for and your cancellation policy. The AI drafts replies from that document only, and your staff check each one.</li>
+</ul>
+<h2>What to keep out</h2>
+<p>Patient names together with health details, charts, test results and anything about a diagnosis should not be pasted into a general AI tool. Use placeholders such as &ldquo;Patient A&rdquo; and leave out anything the task does not need. Your professional order may also have its own rules about patient records and communication, so check them. Our <a href="/articles/what-not-to-paste-into-ai-quebec-law-25/">Law 25 guide</a> explains the habits in plain words.</p>
+<h2>Start with one task</h2>
+<p>Pick the message your front desk writes most often. Write it down once, test it for a week and see whether it really saves time. If it does, add a second task. If you are not sure where to start, the free feasibility check tells you whether a task is worth doing and which plan fits.</p>
+""",
+    faq=[("Can a clinic use AI without putting patient information in it?", "Yes. Reminders, new-patient sheets, closure notices and replies to general questions can all be written from your own wording and policies, with no patient names or health details. Staff should read every message before it is sent."),
+         ("Does this need to connect to my booking software?", "No. A low-cost plan works on text you paste in and copy out. Connecting to booking or billing software is a separate question and usually costs more, so test the simple version first.")],
+  ),
+  "fr": dict(
+    slug="ia-pour-cliniques-dentaires-physio-et-bien-etre-montreal",
+    title="L’IA pour les cliniques de Montréal : usages concrets en dentisterie, physio et bien-être",
+    desc="Comment un forfait d’IA abordable peut alléger le travail de secrétariat d’une petite clinique montréalaise, en français et en anglais, et ce qu’il faut garder à l’écart.",
+    h1="L’IA pour les petites cliniques de Montréal : dentisterie, physio, optométrie et bien-être",
+    intro="Une petite clinique est souvent tenue par quelques personnes qui répondent au téléphone, confirment les rendez-vous, courent après les formulaires d’assurance et soignent encore les patients. Ce guide montre où un forfait d’IA de 20 à 30 $ peut retirer une partie de cette rédaction du comptoir d’accueil, et où les renseignements des patients doivent rester dehors. Il s’agit d’information générale, et non de conseils juridiques.",
+    body="""
+<h2>À qui s’adresse ce guide</h2>
+<p>Aux cabinets indépendants de dentisterie, de physiothérapie, d’optométrie, de chiropratique, de psychologie et de bien-être partout à Montréal, de Côte-Saint-Luc, Hampstead et Notre-Dame-de-Grâce jusqu’à Montréal-Ouest et Saint-Laurent. Ces cabinets servent généralement des patients en français et en anglais, et beaucoup de patients sont âgés et préfèrent des textes clairs et simples.</p>
+<h2>Où va le temps</h2>
+<p>La plus grande partie du travail d’une clinique qui se prête à l’IA n’est pas clinique. C’est de la rédaction répétée : rappels, messages de relance, consignes de préparation, réponses aux mêmes dix questions et avis de fermeture. Un clinicien prend toujours chaque décision clinique, et une personne relit toujours chaque message avant l’envoi.</p>
+<h2>Quatre illustrations</h2>
+<p>Ce sont des illustrations de ce qu’un forfait abordable peut faire, et non des résultats de clients.</p>
+<ul>
+<li><strong>Messages de rappel et de relance.</strong> Vous donnez une fois à l’IA votre texte approuvé. Elle produit le même message en français et en anglais, sur un ton chaleureux et simple, prêt à copier dans votre système de rendez-vous.</li>
+<li><strong>Une fiche « à quoi s’attendre » pour les nouveaux patients.</strong> Vous collez vos propres notes sur quoi apporter, la durée d’une première visite, le stationnement et l’accès. L’IA en fait une fiche d’une page dans les deux langues, à imprimer ou à envoyer.</li>
+<li><strong>Avis de congés et de fermeture.</strong> Horaire d’hiver, jours fériés et congés communautaires qui changent votre horaire : un court avis, dans deux langues, en quelques minutes.</li>
+<li><strong>Brouillons de réponses aux questions courantes.</strong> Vous gardez un court document avec vos heures, vos services, ce que les assureurs demandent d’habitude et votre politique d’annulation. L’IA rédige des réponses à partir de ce seul document, et votre personnel vérifie chacune d’elles.</li>
+</ul>
+<h2>Ce qu’il faut garder à l’écart</h2>
+<p>Les noms de patients accompagnés de détails de santé, les dossiers, les résultats d’examens et tout ce qui touche un diagnostic ne devraient pas être collés dans un outil d’IA général. Utilisez des substituts comme « Patient A » et retirez tout ce dont la tâche n’a pas besoin. Votre ordre professionnel peut aussi avoir ses propres règles sur les dossiers et les communications avec les patients; vérifiez-les. Notre <a href="/fr/articles/quoi-ne-pas-coller-dans-ia-loi-25-quebec/">guide de la Loi 25</a> explique ces habitudes en mots simples.</p>
+<h2>Commencez par une seule tâche</h2>
+<p>Choisissez le message que votre accueil écrit le plus souvent. Rédigez-le une fois, mettez-le à l’essai pendant une semaine et voyez s’il fait vraiment gagner du temps. Si oui, ajoutez une deuxième tâche. Si vous ne savez pas par où commencer, l’analyse de faisabilité gratuite vous dit si une tâche en vaut la peine et quel forfait convient.</p>
+""",
+    faq=[("Une clinique peut-elle utiliser l’IA sans y mettre de renseignements sur les patients?", "Oui. Les rappels, les fiches pour nouveaux patients, les avis de fermeture et les réponses aux questions générales peuvent tous être rédigés à partir de vos propres textes et politiques, sans nom de patient ni détail de santé. Le personnel doit relire chaque message avant l’envoi."),
+         ("Faut-il la relier à mon logiciel de rendez-vous?", "Non. Un forfait abordable travaille sur du texte que vous collez et que vous copiez ensuite. Relier un logiciel de rendez-vous ou de facturation est une autre question, et cela coûte généralement plus cher; essayez d’abord la version simple.")],
+  ),
+ },
+ {
+  "id": "offices", "kind": "article", "related": ["law25", "training", "subs"],
+  "en": dict(
+    slug="ai-for-accountants-notaries-and-professional-offices-montreal",
+    title="AI for Montréal Accountants, Notaries and Professional Offices: Practical Uses",
+    desc="How small Montréal accounting, notary, legal and advisory offices can use a low-cost AI plan for client emails, document chasing and recaps, in English and French.",
+    h1="AI for small Montréal professional offices: accountants, notaries, lawyers and advisors",
+    intro="Small professional offices live by deadlines: tax season, year-end, renewals and closings. Much of the pressure is writing to clients, in two languages, and chasing what is missing. This guide shows where a low-cost AI plan can help with that writing and where your professional judgment and your clients' confidentiality come first. It is general guidance, not legal or tax advice.",
+    body="""
+<h2>Who this is for</h2>
+<p>Independent accountants and bookkeepers, notaries, small law practices, insurance and financial advisors and similar offices of one to ten people across Montréal. Many serve loyal, longtime clients, including older clients who value a clear letter and a person they can call.</p>
+<h2>Where the time goes</h2>
+<p>Outside the work only you can do, there is a long tail of repeated writing: requests for missing documents, reminders before a deadline, recap emails after a meeting, plain explanations of a letter the client received and the same questions every spring. This is where a low-cost plan helps, as a drafting assistant, never as the decision maker.</p>
+<h2>Four illustrations</h2>
+<p>These are labelled illustrations of what a low-cost plan can do, not results from clients.</p>
+<ul>
+<li><strong>Missing-documents requests.</strong> You give the AI your year-end checklist and a list of what each client has sent, with initials instead of names. It drafts a request for each client naming exactly what is still missing, in English or French.</li>
+<li><strong>Meeting recaps.</strong> You paste your own notes. Saved instructions turn them into a plain-language recap for the client, action items for each side and a note for the file.</li>
+<li><strong>Plain-language explanations.</strong> You paste the general wording of a public letter or form with the personal details removed, and ask for a short explanation a client without a tax or legal background can follow. You check it against the official source before sending.</li>
+<li><strong>First drafts from your own templates.</strong> Engagement letters, deadline reminders and renewal notices start from your approved template, adapted to the client, and you review the result line by line.</li>
+</ul>
+<h2>What to keep out, and what to check</h2>
+<p>Client names with account numbers, social insurance numbers, financial statements and anything covered by professional secrecy should not be pasted into a general AI tool. Use placeholders and leave out what the task does not need. AI can make mistakes with figures and rules, so confirm every rate, date and threshold against Revenu Québec, the Canada Revenue Agency or your professional order. Our <a href="/articles/what-not-to-paste-into-ai-quebec-law-25/">Law 25 guide</a> covers the paste-safe habits.</p>
+<h2>Start with one task</h2>
+<p>Choose the message you send most often in your busiest month. Build it once, test it on a few real cases with the names removed and keep it only if it saves time. The free feasibility check can tell you whether it is worth building and which plan fits.</p>
+""",
+    faq=[("Can AI prepare tax returns or legal documents for my clients?", "This guide is about drafting and admin, not about preparing returns or legal documents. The professional stays responsible for the work, and every figure, rule and date should be checked against official sources."),
+         ("Can I paste client emails into an AI tool?", "Not as they are. Remove names, account numbers and identifying details first, or write from a template. Confidentiality and Law 25 apply to small offices, so ask your professional order or a qualified advisor about anything sensitive.")],
+  ),
+  "fr": dict(
+    slug="ia-pour-comptables-notaires-et-bureaux-professionnels-montreal",
+    title="L’IA pour les comptables, notaires et bureaux professionnels de Montréal : usages concrets",
+    desc="Comment les petits bureaux montréalais de comptabilité, de notariat, de droit et de conseil peuvent utiliser un forfait d’IA abordable pour les courriels, relances et résumés.",
+    h1="L’IA pour les petits bureaux professionnels de Montréal : comptables, notaires, avocats et conseillers",
+    intro="Les petits bureaux professionnels vivent au rythme des échéances : période d’impôt, fin d’année, renouvellements et signatures. Une grande partie de la pression vient de la rédaction aux clients, en deux langues, et des relances pour ce qui manque. Ce guide montre où un forfait d’IA abordable peut aider avec cette rédaction, et où votre jugement professionnel et la confidentialité de vos clients passent d’abord. Il s’agit d’information générale, et non de conseils juridiques ou fiscaux.",
+    body="""
+<h2>À qui s’adresse ce guide</h2>
+<p>Aux comptables et teneurs de livres indépendants, aux notaires, aux petits cabinets d’avocats, aux conseillers en assurance et en finance et aux bureaux semblables de une à dix personnes partout à Montréal. Plusieurs servent des clients fidèles de longue date, dont des clients âgés qui apprécient une lettre claire et une personne qu’ils peuvent appeler.</p>
+<h2>Où va le temps</h2>
+<p>En dehors du travail que vous seul pouvez faire, il reste une longue traîne de rédaction répétée : demandes de documents manquants, rappels avant une échéance, courriels de suivi après une rencontre, explications simples d’une lettre reçue par le client et les mêmes questions chaque printemps. C’est là qu’un forfait abordable aide, comme assistant de rédaction, jamais comme décideur.</p>
+<h2>Quatre illustrations</h2>
+<p>Ce sont des illustrations de ce qu’un forfait abordable peut faire, et non des résultats de clients.</p>
+<ul>
+<li><strong>Demandes de documents manquants.</strong> Vous donnez à l’IA votre liste de fin d’année et la liste de ce que chaque client a envoyé, avec des initiales plutôt que des noms. Elle rédige une demande par client qui nomme exactement ce qui manque encore, en français ou en anglais.</li>
+<li><strong>Résumés de rencontre.</strong> Vous collez vos notes. Des instructions enregistrées les transforment en un résumé simple pour le client, en actions à faire de chaque côté et en une note pour le dossier.</li>
+<li><strong>Explications en langage simple.</strong> Vous collez le texte général d’une lettre ou d’un formulaire public, sans détails personnels, et demandez une courte explication qu’un client sans formation fiscale ou juridique peut suivre. Vous la vérifiez à la source officielle avant de l’envoyer.</li>
+<li><strong>Premières versions à partir de vos modèles.</strong> Lettres de mandat, rappels d’échéance et avis de renouvellement partent de votre modèle approuvé, adapté au client, et vous relisez le résultat ligne par ligne.</li>
+</ul>
+<h2>Ce qu’il faut garder à l’écart, et ce qu’il faut vérifier</h2>
+<p>Les noms de clients avec des numéros de compte, les numéros d’assurance sociale, les états financiers et tout ce qui est couvert par le secret professionnel ne devraient pas être collés dans un outil d’IA général. Utilisez des substituts et retirez ce dont la tâche n’a pas besoin. L’IA peut se tromper sur les chiffres et les règles; confirmez donc chaque taux, date et seuil auprès de Revenu Québec, de l’Agence du revenu du Canada ou de votre ordre professionnel. Notre <a href="/fr/articles/quoi-ne-pas-coller-dans-ia-loi-25-quebec/">guide de la Loi 25</a> présente les habitudes à suivre.</p>
+<h2>Commencez par une seule tâche</h2>
+<p>Choisissez le message que vous envoyez le plus souvent pendant votre mois le plus chargé. Montez-le une fois, mettez-le à l’essai sur quelques cas réels sans les noms et ne le gardez que s’il fait gagner du temps. L’analyse de faisabilité gratuite peut vous dire si cela en vaut la peine et quel forfait convient.</p>
+""",
+    faq=[("L’IA peut-elle préparer les déclarations de revenus ou les documents juridiques de mes clients?", "Ce guide porte sur la rédaction et l’administration, et non sur la préparation de déclarations ou de documents juridiques. Le professionnel reste responsable du travail, et chaque chiffre, règle et date doit être vérifié à des sources officielles."),
+         ("Puis-je coller des courriels de clients dans un outil d’IA?", "Pas tels quels. Retirez d’abord les noms, les numéros de compte et les détails identifiants, ou rédigez à partir d’un modèle. La confidentialité et la Loi 25 s’appliquent aux petits bureaux; demandez donc à votre ordre professionnel ou à un conseiller qualifié pour tout ce qui est sensible.")],
+  ),
+ },
+ {
+  "id": "realestate", "kind": "article", "related": ["law25", "training", "subs"],
+  "en": dict(
+    slug="ai-for-real-estate-brokers-and-condo-managers-montreal",
+    title="AI for Montréal Real Estate Brokers and Condo Managers: Practical Uses",
+    desc="How independent Montréal brokers and small property or condo managers can use a low-cost AI plan for bilingual listings, owner notices and meeting minutes.",
+    h1="AI for Montréal real estate brokers and condo managers",
+    intro="Montréal is a city of condos, duplexes and apartment buildings, and a lot of the daily work in real estate and property management is writing: listings, owner and tenant notices, maintenance requests and meeting minutes, often in two languages. This guide shows where a low-cost AI plan can speed up that writing and what you still check yourself. It is general guidance, not legal advice.",
+    body="""
+<h2>Who this is for</h2>
+<p>Independent real estate brokers, small property management companies, condominium managers and building administrators across Montréal, including neighbourhoods with many condos and rental buildings such as Côte Saint-Luc, Notre-Dame-de-Grâce, Westmount and Hampstead. Your clients may read English, French or both, and the notice that goes on the lobby board is often needed in two languages.</p>
+<h2>Where the time goes</h2>
+<p>A listing description, a water shut-off notice, a reply to a tenant and the minutes of a board meeting all start as a blank page, even though you have written something very similar many times. A low-cost plan is good at starting from your own notes and producing a clean first draft that you correct.</p>
+<h2>Four illustrations</h2>
+<p>These are labelled illustrations of what a low-cost plan can do, not results from clients.</p>
+<ul>
+<li><strong>Bilingual listing descriptions.</strong> You give the AI your own facts: size, floor, renovations, location details and what the seller wants to highlight. It writes the description in English and French. You remove anything that is not true and keep only what you can stand behind.</li>
+<li><strong>Owner and tenant notices.</strong> Elevator work, a water shut-off, a parking change or a reminder about moving rules: one clear notice in both languages, based on your building's own rules.</li>
+<li><strong>Maintenance requests.</strong> You paste a tenant or owner message, with the personal details removed. Saved instructions turn it into a work order for the contractor, a short reply and a line for the monthly report.</li>
+<li><strong>Draft meeting minutes.</strong> You paste your notes from a co-ownership board meeting. The AI drafts minutes in your usual format, with decisions and who does what, for the board to review and correct.</li>
+</ul>
+<h2>What you still check</h2>
+<p>Listing wording must follow your brokerage's and your regulator's rules, so check every claim before it is published. Formal notices to tenants and co-owners have legal requirements for content and delivery, and AI can draft the plain message but cannot replace the required form or a qualified advisor. Keep names, phone numbers and unit numbers out of a general AI tool unless they are needed. Our <a href="/articles/what-not-to-paste-into-ai-quebec-law-25/">Law 25 guide</a> explains the habits.</p>
+<h2>Start with one task</h2>
+<p>Pick the notice or description you write most often. Build it once, test it on a real example and keep it if it saves you time. The free feasibility check can confirm whether it is worth setting up and which plan fits.</p>
+""",
+    faq=[("Can AI write my listing descriptions in English and French?", "Yes, as a first draft from the facts you give it. You must check every statement, because AI can add details that are not true, and a listing has to follow your brokerage's and regulator's rules."),
+         ("Can AI replace the formal notices that tenants and co-owners must receive?", "No. It can help draft the plain message, but formal notices have legal requirements for content and delivery. Check those with a qualified advisor or the relevant authority.")],
+  ),
+  "fr": dict(
+    slug="ia-pour-courtiers-immobiliers-et-gestionnaires-de-condos-montreal",
+    title="L’IA pour les courtiers immobiliers et gestionnaires de condos de Montréal : usages concrets",
+    desc="Comment les courtiers indépendants et les petits gestionnaires d’immeubles ou de condos de Montréal peuvent utiliser un forfait d’IA abordable pour leurs textes bilingues.",
+    h1="L’IA pour les courtiers immobiliers et gestionnaires de condos de Montréal",
+    intro="Montréal est une ville de condos, de duplex et d’immeubles locatifs, et une bonne partie du travail quotidien en immobilier et en gestion d’immeubles est de la rédaction : annonces, avis aux copropriétaires et aux locataires, demandes d’entretien et procès-verbaux, souvent en deux langues. Ce guide montre où un forfait d’IA abordable peut accélérer cette rédaction et ce que vous vérifiez toujours vous-même. Il s’agit d’information générale, et non de conseils juridiques.",
+    body="""
+<h2>À qui s’adresse ce guide</h2>
+<p>Aux courtiers immobiliers indépendants, aux petites sociétés de gestion immobilière, aux gestionnaires de copropriétés et aux administrateurs d’immeubles partout à Montréal, y compris les quartiers qui comptent beaucoup de condos et d’immeubles locatifs comme Côte-Saint-Luc, Notre-Dame-de-Grâce, Westmount et Hampstead. Vos clients lisent l’anglais, le français ou les deux, et l’avis affiché dans le hall est souvent nécessaire dans les deux langues.</p>
+<h2>Où va le temps</h2>
+<p>Une description d’annonce, un avis de fermeture d’eau, une réponse à un locataire et le procès-verbal d’une réunion du conseil commencent tous par une page blanche, même si vous avez déjà écrit quelque chose de très semblable bien des fois. Un forfait abordable est bon pour partir de vos notes et produire une première version propre que vous corrigez.</p>
+<h2>Quatre illustrations</h2>
+<p>Ce sont des illustrations de ce qu’un forfait abordable peut faire, et non des résultats de clients.</p>
+<ul>
+<li><strong>Descriptions d’annonces bilingues.</strong> Vous donnez à l’IA vos propres faits : superficie, étage, rénovations, détails du quartier et ce que le vendeur veut mettre en valeur. Elle rédige la description en français et en anglais. Vous retirez tout ce qui n’est pas vrai et ne gardez que ce que vous pouvez défendre.</li>
+<li><strong>Avis aux copropriétaires et aux locataires.</strong> Travaux d’ascenseur, fermeture d’eau, changement de stationnement ou rappel des règles de déménagement : un avis clair dans les deux langues, fondé sur les règles propres à votre immeuble.</li>
+<li><strong>Demandes d’entretien.</strong> Vous collez le message d’un locataire ou d’un copropriétaire, sans les détails personnels. Des instructions enregistrées en font un bon de travail pour l’entrepreneur, une courte réponse et une ligne pour le rapport mensuel.</li>
+<li><strong>Ébauches de procès-verbaux.</strong> Vous collez vos notes d’une réunion du conseil d’administration de la copropriété. L’IA rédige un procès-verbal dans votre format habituel, avec les décisions et qui fait quoi, que le conseil révise et corrige.</li>
+</ul>
+<h2>Ce que vous vérifiez toujours</h2>
+<p>La formulation d’une annonce doit respecter les règles de votre agence et de votre organisme de réglementation; vérifiez donc chaque affirmation avant la publication. Les avis formels aux locataires et aux copropriétaires ont des exigences légales de contenu et de remise, et l’IA peut rédiger le message simple mais ne remplace ni le formulaire requis ni un conseiller qualifié. Gardez les noms, numéros de téléphone et numéros d’unité hors d’un outil d’IA général, sauf si c’est nécessaire. Notre <a href="/fr/articles/quoi-ne-pas-coller-dans-ia-loi-25-quebec/">guide de la Loi 25</a> explique ces habitudes.</p>
+<h2>Commencez par une seule tâche</h2>
+<p>Choisissez l’avis ou la description que vous écrivez le plus souvent. Montez-le une fois, mettez-le à l’essai sur un exemple réel et gardez-le s’il vous fait gagner du temps. L’analyse de faisabilité gratuite peut confirmer si cela vaut la peine et quel forfait convient.</p>
+""",
+    faq=[("L’IA peut-elle rédiger mes descriptions d’annonces en français et en anglais?", "Oui, comme première version à partir des faits que vous lui donnez. Vous devez vérifier chaque énoncé, car l’IA peut ajouter des détails qui ne sont pas vrais, et une annonce doit respecter les règles de votre agence et de votre organisme de réglementation."),
+         ("L’IA peut-elle remplacer les avis formels que les locataires et les copropriétaires doivent recevoir?", "Non. Elle peut aider à rédiger le message simple, mais les avis formels ont des exigences légales de contenu et de remise. Vérifiez-les auprès d’un conseiller qualifié ou de l’autorité concernée.")],
   ),
  },
 ]

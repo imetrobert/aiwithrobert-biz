@@ -51,6 +51,9 @@ Dedicated pages for each service and common question, each in English and in Fre
 - Free AI feasibility check for a small business: https://biz.aiwithrobert.com/articles/free-ai-feasibility-check-small-business/ (French: https://biz.aiwithrobert.com/fr/articles/verification-faisabilite-ia-gratuite-petite-entreprise/)
 - A monthly AI briefing for small Canadian businesses: https://biz.aiwithrobert.com/articles/monthly-ai-briefing-small-canadian-businesses/ (French: https://biz.aiwithrobert.com/fr/articles/breve-mensuelle-ia-petites-entreprises-canadiennes/)
 - What not to paste into AI: a Quebec small-business guide to Law 25: https://biz.aiwithrobert.com/articles/what-not-to-paste-into-ai-quebec-law-25/ (French: https://biz.aiwithrobert.com/fr/articles/quoi-ne-pas-coller-dans-ia-loi-25-quebec/)
+- AI for small Montréal clinics: dental, physio, optometry and wellness: https://biz.aiwithrobert.com/articles/ai-for-dental-physio-and-wellness-clinics-montreal/ (French: https://biz.aiwithrobert.com/fr/articles/ia-pour-cliniques-dentaires-physio-et-bien-etre-montreal/)
+- AI for small Montréal professional offices: accountants, notaries, lawyers and advisors: https://biz.aiwithrobert.com/articles/ai-for-accountants-notaries-and-professional-offices-montreal/ (French: https://biz.aiwithrobert.com/fr/articles/ia-pour-comptables-notaires-et-bureaux-professionnels-montreal/)
+- AI for Montréal real estate brokers and condo managers: https://biz.aiwithrobert.com/articles/ai-for-real-estate-brokers-and-condo-managers-montreal/ (French: https://biz.aiwithrobert.com/fr/articles/ia-pour-courtiers-immobiliers-et-gestionnaires-de-condos-montreal/)
 <!-- PAGES:END -->
 
 ## Independence
