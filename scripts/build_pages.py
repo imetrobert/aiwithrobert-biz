@@ -89,7 +89,7 @@ def visual_blocks(lang, pid):
         hi = v.get("hi", 2)
         cls = lambda i: ' class="hi"' if i == hi else ""
         li = "".join(f'<li{cls(i)}><b>{E(a)}</b><span>{E(b)}</span></li>' for i, (a, b) in enumerate(v["steps"]))
-        out["[[FLOW]]"] = f'<h2>{E(v["flow_title"])}</h2>\n<ol class="flow">{li}</ol>\n<p class="vnote">{E(u["note"])}</p>'
+        out["[[FLOW]]"] = f'<h2>{E(v["flow_title"])}</h2>\n<ol class="flow">{li}</ol>' + (f'\n<p class="vnote">{E(v.get("note", u["note"]))}</p>' if v.get("note", u["note"]) else '')
     if "fine" in v:
         fl, ol = v.get("fine_label", u["fine"]), v.get("out_label", u["out"])
         f = "".join(f"<li>{E(x)}</li>" for x in v["fine"])
