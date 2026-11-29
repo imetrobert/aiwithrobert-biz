@@ -53,7 +53,7 @@ VISUALS = {
            ("You send", "From your own email.")],
     keep_title="What goes in, what stays out",
     fine=["Your year-end checklist", "Your template letters and reminders",
-          "Public wording of a form, with personal details removed", "Your meeting notes, with initials instead of names"],
+          "Public wording of a form, with personal details removed", "Your meeting notes, once client and matter-specific details are removed"],
     out=["Social insurance numbers", "Account numbers and financial statements",
          "Client names together with figures", "Anything covered by professional secrecy"],
     prompt_title="Starter prompt: a missing-documents request",
@@ -67,7 +67,7 @@ VISUALS = {
            ("Vous envoyez", "Depuis votre propre courriel.")],
     keep_title="Ce qui entre, ce qui reste dehors",
     fine=["Votre liste de fin d’année", "Vos lettres et rappels modèles",
-          "Le texte public d’un formulaire, sans détails personnels", "Vos notes de rencontre, avec des initiales au lieu des noms"],
+          "Le texte public d’un formulaire, sans détails personnels", "Vos notes de rencontre, une fois retirés les renseignements propres au client et au dossier"],
     out=["Les numéros d’assurance sociale", "Les numéros de compte et les états financiers",
          "Un nom de client avec des chiffres", "Tout ce qui est couvert par le secret professionnel"],
     prompt_title="Texte de départ : une demande de documents manquants",
@@ -254,6 +254,6 @@ VISUALS["clinics"]["fr"]["glance"] = ('En bref', [('Pour qui', 'Cliniques indép
 VISUALS["offices"]["en"]["glance"] = ('At a glance', [("Who it's for", 'Accountants, notaries, lawyers and advisors in offices of one to ten people.'), ("What's inside", 'Client emails, document chasing and recaps, in English and French.'), ('Next step', 'Check what your plan can do with the free feasibility check.')])
 VISUALS["offices"]["fr"]["glance"] = ('En bref', [('Pour qui', 'Comptables, notaires, avocats et conseillers dans des bureaux de une à dix personnes.'), ('Au menu', 'Courriels aux clients, relance de documents et comptes rendus, en français et en anglais.'), ('Prochaine étape', 'Vérifiez ce que votre forfait permet avec la vérification de faisabilité gratuite.')])
 VISUALS["realestate"]["en"]["glance"] = ('At a glance', [("Who it's for", 'Independent brokers and small property or condo managers in Montréal.'), ("What's inside", 'Bilingual listings, owner notices and meeting minutes.'), ('Next step', 'Check what your plan can do with the free feasibility check.')])
-VISUALS["realestate"]["fr"]["glance"] = ('En bref', [('Pour qui', 'Courtiers indépendants et petits gestionnaires d’immeubles ou de copropriétés à Montréal.'), ('Au menu', 'Annonces bilingues, avis aux propriétaires et procès-verbaux d’assemblée.'), ('Prochaine étape', 'Vérifiez ce que votre forfait permet avec la vérification de faisabilité gratuite.')])
+VISUALS["realestate"]["fr"]["glance"] = ('En bref', [('Pour qui', 'Courtiers indépendants et petits gestionnaires d’immeubles ou de copropriétés à Montréal.'), ('Au menu', 'Annonces bilingues, avis aux propriétaires et procès-verbaux de réunions du conseil d’administration.'), ('Prochaine étape', 'Vérifiez ce que votre forfait permet avec la vérification de faisabilité gratuite.')])
 VISUALS["montreal"]["en"]["glance"] = ('At a glance', [("Who it's for", 'Montréal small businesses wondering where to start with AI.'), ("What's inside", 'A map of the guides: the feasibility check, Law 25 and three industries.'), ('Next step', 'Start with the free feasibility check.')])
 VISUALS["montreal"]["fr"]["glance"] = ('En bref', [('Pour qui', 'Petites entreprises montréalaises qui se demandent par où commencer avec l’IA.'), ('Au menu', 'Une carte des guides : la vérification de faisabilité, la Loi 25 et trois secteurs.'), ('Prochaine étape', 'Commencez par la vérification de faisabilité gratuite.')])
