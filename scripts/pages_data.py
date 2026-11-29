@@ -219,7 +219,7 @@ PAGES = [
   ),
  },
  {
-  "id": "training", "kind": "service", "related": ["subs", "consulting"],
+  "id": "training", "kind": "service", "related": ["subs", "consulting", "law25"],
   "en": dict(
     slug="practical-ai-staff-training",
     title="Practical AI Staff Training for Small Businesses in Montréal",
@@ -327,7 +327,7 @@ PAGES = [
   ),
  },
  {
-  "id": "subs", "kind": "article", "related": ["platforms", "consulting"],
+  "id": "subs", "kind": "article", "related": ["platforms", "consulting", "law25"],
   "en": dict(
     slug="get-more-from-your-ai-subscriptions",
     title="Getting More From the AI Subscriptions You Already Pay For",
@@ -476,6 +476,86 @@ PAGES = [
 """,
     faq=[("Qu’est-ce que The Briefing?", "Un numéro mensuel pour les petites entreprises canadiennes sur ce que les forfaits d’IA à faible coût peuvent faire, qui se termine par une étape pratique."),
          ("Qui rédige The Briefing?", "Robert Simon, consultant indépendant en IA à Montréal. Il est indépendant et n’est commandité par aucun fournisseur ni employeur.")],
+  ),
+ },
+
+ {
+  "id": "law25", "kind": "article", "related": ["training", "subs"],
+  "en": dict(
+    slug="what-not-to-paste-into-ai-quebec-law-25",
+    title="What Not to Paste into AI: A Quebec Small-Business Guide to Law 25",
+    desc="A plain-language guide for Quebec small businesses: what staff should and should not paste into ChatGPT, Gemini or Copilot, and four habits that respect Law 25.",
+    h1="What not to paste into AI: a Quebec small-business guide to Law 25",
+    intro="Quebec's private-sector privacy law, known as Law 25, applies to businesses of any size that collect, use or keep personal information. Staff using ChatGPT, Gemini or Copilot touch that information every day. This is general guidance, not legal advice.",
+    body="""
+<h2>Why this matters for AI tools</h2>
+<p>Personal information is anything that identifies a real person, such as a client, a patient, a supplier contact or an employee. When someone pastes an email, a spreadsheet or a file note into an AI assistant, that information leaves your computer and goes to a service that may store or process it, sometimes outside Quebec.</p>
+<h2>Generally safe to paste</h2>
+<ul>
+<li>Your own price list, service descriptions and policies</li>
+<li>Generic templates and public information</li>
+<li>Text where names, contact details and identifying details have been removed or replaced</li>
+</ul>
+<h2>Stop and think first</h2>
+<ul>
+<li>Names with contact details, addresses or account numbers of clients or patients</li>
+<li>Health, financial or other sensitive details about a person</li>
+<li>Employee files, performance notes and HR matters</li>
+<li>Material covered by a confidentiality agreement</li>
+<li>Passwords and access codes: never</li>
+</ul>
+<h2>Four habits that help</h2>
+<ol>
+<li><strong>Write a one-page rule.</strong> Say what staff may and may not enter into an AI tool, in plain words, and share it.</li>
+<li><strong>Anonymize first.</strong> Replace names with &ldquo;Client A&rdquo; and remove details that are not needed for the task.</li>
+<li><strong>Check the plan's privacy settings.</strong> Look at whether chats can be used to improve the service, and whether a business plan offers more control than a personal account.</li>
+<li><strong>Know who is responsible.</strong> Law 25 expects every business to have someone accountable for protecting personal information. In a small business that is often the owner.</li>
+</ol>
+<h2>When it gets more serious</h2>
+<p>If a tool would handle personal information about clients or employees, and especially if it is stored outside Quebec, the law may require a privacy impact assessment first. That is a question for a qualified advisor or lawyer. The Commission d'accès à l'information and organizations such as CFIB publish guidance for small businesses.</p>
+<h2>How I can help</h2>
+<p>I help small teams turn these habits into a short written rule and test it on their real tasks, so people know what is safe to paste and what is not. I do not give legal advice and I do not certify compliance.</p>
+""",
+    faq=[("Can employees paste client information into ChatGPT in Quebec?", "It depends on the information and the tool. Law 25 covers personal information about identifiable people, so the safer habit is to remove names and identifying details first and to ask a qualified advisor about anything sensitive. This is general guidance, not legal advice."),
+         ("Does Law 25 apply to small businesses?", "Yes. It applies to private-sector businesses in Quebec that collect, use or keep personal information, regardless of size.")],
+  ),
+  "fr": dict(
+    slug="quoi-ne-pas-coller-dans-ia-loi-25-quebec",
+    title="Quoi ne pas coller dans l’IA : guide de la Loi 25 pour les petites entreprises du Québec",
+    desc="Guide simple pour les petites entreprises du Québec : ce qu’on peut ou non coller dans ChatGPT, Gemini ou Copilot, et quatre habitudes qui respectent la Loi 25.",
+    h1="Quoi ne pas coller dans l’IA : guide de la Loi 25 pour les petites entreprises",
+    intro="La loi québécoise sur la protection des renseignements personnels dans le secteur privé, la Loi 25, s’applique aux entreprises de toute taille qui recueillent, utilisent ou conservent des renseignements personnels. Le personnel qui utilise ChatGPT, Gemini ou Copilot en manipule tous les jours. Il s’agit d’information générale, et non de conseils juridiques.",
+    body="""
+<h2>Pourquoi c’est important avec les outils d’IA</h2>
+<p>Un renseignement personnel est tout ce qui permet d’identifier une personne réelle : un client, un patient, un contact chez un fournisseur ou un employé. Quand quelqu’un colle un courriel, un tableau ou une note de dossier dans un assistant d’IA, cette information quitte votre ordinateur pour un service qui peut la conserver ou la traiter, parfois à l’extérieur du Québec.</p>
+<h2>Généralement sans danger à coller</h2>
+<ul>
+<li>Votre propre liste de prix, vos descriptions de services et vos politiques</li>
+<li>Des modèles génériques et de l’information publique</li>
+<li>Un texte dont les noms, les coordonnées et les détails identifiants ont été retirés ou remplacés</li>
+</ul>
+<h2>Arrêtez-vous d’abord</h2>
+<ul>
+<li>Noms avec coordonnées, adresses ou numéros de compte de clients ou de patients</li>
+<li>Renseignements de santé, financiers ou autres renseignements sensibles sur une personne</li>
+<li>Dossiers d’employés, notes de rendement et questions de ressources humaines</li>
+<li>Documents couverts par une entente de confidentialité</li>
+<li>Mots de passe et codes d’accès : jamais</li>
+</ul>
+<h2>Quatre habitudes utiles</h2>
+<ol>
+<li><strong>Rédigez une règle d’une page.</strong> Dites en mots simples ce que le personnel peut et ne peut pas saisir dans un outil d’IA, puis diffusez-la.</li>
+<li><strong>Anonymisez d’abord.</strong> Remplacez les noms par « Client A » et retirez les détails qui ne sont pas nécessaires à la tâche.</li>
+<li><strong>Vérifiez les paramètres de confidentialité du forfait.</strong> Regardez si les conversations peuvent servir à améliorer le service, et si un forfait d’entreprise offre plus de contrôle qu’un compte personnel.</li>
+<li><strong>Sachez qui est responsable.</strong> La Loi 25 s’attend à ce que chaque entreprise ait une personne responsable de la protection des renseignements personnels. Dans une petite entreprise, c’est souvent le propriétaire.</li>
+</ol>
+<h2>Quand cela devient plus sérieux</h2>
+<p>Si un outil traite des renseignements personnels sur des clients ou des employés, et surtout s’ils sont conservés à l’extérieur du Québec, la loi peut exiger d’abord une évaluation des facteurs relatifs à la vie privée. C’est une question pour un conseiller qualifié ou un avocat. La Commission d’accès à l’information et des organismes comme la FCEI publient des guides pour les petites entreprises.</p>
+<h2>Comment je peux vous aider</h2>
+<p>J’aide les petites équipes à transformer ces habitudes en une courte règle écrite et à la mettre à l’essai sur leurs tâches réelles, pour que chacun sache ce qu’il peut coller et ce qu’il ne peut pas coller. Je ne donne pas de conseils juridiques et je ne certifie aucune conformité.</p>
+""",
+    faq=[("Les employés peuvent-ils coller des renseignements de clients dans ChatGPT au Québec?", "Cela dépend de l’information et de l’outil. La Loi 25 vise les renseignements personnels sur des personnes identifiables; la bonne habitude est donc de retirer d’abord les noms et les détails identifiants, et de consulter un conseiller qualifié pour tout ce qui est sensible. Il s’agit d’information générale, et non de conseils juridiques."),
+         ("La Loi 25 s’applique-t-elle aux petites entreprises?", "Oui. Elle s’applique aux entreprises du secteur privé au Québec qui recueillent, utilisent ou conservent des renseignements personnels, quelle que soit leur taille.")],
   ),
  },
 ]

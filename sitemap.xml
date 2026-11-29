@@ -223,6 +223,26 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+
+  <url>
+    <loc>https://biz.aiwithrobert.com/articles/what-not-to-paste-into-ai-quebec-law-25/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://biz.aiwithrobert.com/articles/what-not-to-paste-into-ai-quebec-law-25/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://biz.aiwithrobert.com/fr/articles/quoi-ne-pas-coller-dans-ia-loi-25-quebec/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://biz.aiwithrobert.com/articles/what-not-to-paste-into-ai-quebec-law-25/"/>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://biz.aiwithrobert.com/fr/articles/quoi-ne-pas-coller-dans-ia-loi-25-quebec/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://biz.aiwithrobert.com/articles/what-not-to-paste-into-ai-quebec-law-25/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://biz.aiwithrobert.com/fr/articles/quoi-ne-pas-coller-dans-ia-loi-25-quebec/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://biz.aiwithrobert.com/articles/what-not-to-paste-into-ai-quebec-law-25/"/>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <!-- PAGES:END -->
 
 </urlset>
