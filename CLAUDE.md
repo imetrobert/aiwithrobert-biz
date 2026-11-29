@@ -30,7 +30,7 @@ Logo: `logo.svg` is the source; `logo.PNG` a 512×512 transparent export; icons 
 (note: its 16px bulb-only step was written for the blue/teal seniors bubble — re-check the 16px icon if you re-run it
 with the gold logo).
 
-**Indexing (live since launch):** pages are indexable (no `noindex`), `sitemap.xml` lists `/` and `/fr/` with hreflang (bump `lastmod` on content changes), `robots.txt` advertises it, and `.github/workflows/indexnow.yml` pings IndexNow on every content push (key file `<key>.txt` at the repo root must stay published).
+**Indexing (live since launch):** pages are indexable (no `noindex`), `sitemap.xml` lists `/` and `/fr/` with hreflang (`lastmod` is set automatically by CI, never by hand), `robots.txt` advertises it, and `.github/workflows/indexnow.yml` pings IndexNow on every content push (key file `<key>.txt` at the repo root must stay published).
 
 If something breaks (red check, wrong result, no access): `docs/if-something-breaks.md` (open it first).
 

@@ -74,7 +74,7 @@ FR page shows the English title (its label and note are French). If the blog mov
 The two PDFs (`downloads/law-25-overview-en.pdf`, `downloads/law-25-apercu-fr.pdf`) are built from `scripts/build_law25_pdfs.py`. Edit the wording in the dict `C` at the top of that file (English and French side by side: `intro`, the six `boxes`, `band`, `cta`, `fine`). Commit to main: the workflow **Build Law 25 PDFs** rebuilds both PDFs and commits them (about 2 minutes; or Actions > Build Law 25 PDFs > Run workflow). Each PDF must stay ONE page: if the text is too long the workflow fails with "page is ... px tall"; shorten the text. Keep it general information, not legal advice, no compliance claim, and check wording against cai.gouv.qc.ca. The guide links to the PDFs from `scripts/pages_data.py` (id `law25`). The logo comes from `logo.PNG`.
 
 ## After any content change
-Bump `<lastmod>` for `/` and `/fr/` in `sitemap.xml`. The IndexNow workflow pings search engines on push.
+Do not edit `<lastmod>` in `sitemap.xml`: `scripts/stamp_dates.py` (CI) sets it from git history. The IndexNow workflow pings search engines on push.
 
 ### Published testimonials (added from the toolkit)
 `js/testimonials.js` (separate file, NOT in bundle.js, home page only) calls the public Supabase RPC `public_testimonials(site)` and appends the testimonials Robert published in the toolkit's "Testimonials" screen as extra cards in the existing testimonials container (same classes, so styling is inherited).
