@@ -435,6 +435,8 @@ textarea { resize: vertical; min-height: 140px; }
 .ba-tag { display: inline-block; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: #475569; }
 .ba-after .ba-tag { color: #8a6d0b; }
 .ba-worth { margin: 0; font-weight: 600; color: #11304c; }
+.ba-more { margin: 0; font-size: 0.95rem; }
+.ba-more a { color: #8a6d0b; font-weight: 600; }
 @media (max-width: 1024px) { .ba-grid { grid-template-columns: 1fr; } }
 
 .insights-label { margin: 0 0 .4rem; font-size: .85rem; letter-spacing: .08em; text-transform: uppercase; color: #8a6d0b; font-weight: 700; }
