@@ -50,6 +50,7 @@ Dedicated pages for each service and common question, each in English and in Fre
 - Getting more from the AI subscriptions you already pay for: https://biz.aiwithrobert.com/articles/get-more-from-your-ai-subscriptions/ (French: https://biz.aiwithrobert.com/fr/articles/tirer-plus-de-vos-abonnements-ia/)
 - Free AI feasibility check for a small business: https://biz.aiwithrobert.com/articles/free-ai-feasibility-check-small-business/ (French: https://biz.aiwithrobert.com/fr/articles/verification-faisabilite-ia-gratuite-petite-entreprise/)
 - A monthly AI briefing for small Canadian businesses: https://biz.aiwithrobert.com/articles/monthly-ai-briefing-small-canadian-businesses/ (French: https://biz.aiwithrobert.com/fr/articles/breve-mensuelle-ia-petites-entreprises-canadiennes/)
+- What not to paste into AI: a Quebec small-business guide to Law 25: https://biz.aiwithrobert.com/articles/what-not-to-paste-into-ai-quebec-law-25/ (French: https://biz.aiwithrobert.com/fr/articles/quoi-ne-pas-coller-dans-ia-loi-25-quebec/)
 <!-- PAGES:END -->
 
 ## Independence
