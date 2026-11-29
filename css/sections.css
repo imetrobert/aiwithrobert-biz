@@ -428,6 +428,7 @@ textarea { resize: vertical; min-height: 140px; }
 .ba-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-bottom: 2.5rem; }
 .ba-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 1.5rem; display: flex; flex-direction: column; gap: 0.9rem; }
 .ba-card h3 { color: #11304c; font-size: 1.3rem; margin: 0; }
+.ba-img { display: block; width: 100%; height: auto; border-radius: 12px; }
 .ba-before, .ba-after { border-radius: 12px; padding: 1rem 1.1rem; }
 .ba-before { background: #f1f5f9; }
 .ba-after { background: #fff; border: 2px solid #c9a227; flex: 1; }
