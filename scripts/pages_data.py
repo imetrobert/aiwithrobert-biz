@@ -1297,15 +1297,15 @@ PAGES = [
 <h2>Why this matters for AI tools</h2>
 <p>Personal information is anything that identifies a real person, such as a client, a patient, a supplier contact or an employee. When someone pastes an email, a spreadsheet or a file note into an AI assistant, that information leaves your computer and goes to a service that may store or process it, sometimes outside Quebec.</p>
 [[FLOW]]
-<h2>Generally safe to paste</h2>
+<h2>Better choices</h2>
 <ul>
 <li>Your own price list, service descriptions and policies</li>
 <li>Generic templates and public information</li>
-<li>Text where names, contact details and identifying details have been removed or replaced</li>
+<li>Fictional examples and blank templates you build yourself, with no real client, patient or employee details</li>
 </ul>
 <h2>Stop and think first</h2>
 <ul>
-<li>Names with contact details, addresses or account numbers of clients or patients</li>
+<li>Names with contact details, addresses or account numbers of clients or patients, and any real personal information, even with names removed</li>
 <li>Health, financial or other sensitive details about a person</li>
 <li>Employee files, performance notes and HR matters</li>
 <li>Material covered by a confidentiality agreement</li>
@@ -1314,7 +1314,7 @@ PAGES = [
 <h2>Four habits that help</h2>
 <ol>
 <li><strong>Write a one-page rule.</strong> Say what staff may and may not enter into an AI tool, in plain words, and share it.</li>
-<li><strong>Anonymize first.</strong> Replace names with &ldquo;Client A&rdquo; and remove details that are not needed for the task.</li>
+<li><strong>Use fictional examples or blank templates.</strong> Do not paste real client, patient or employee information, even with names replaced. Initials, &ldquo;Client A&rdquo; and removed names do not make it anonymous, because dates, amounts and small details can still identify someone.</li>
 <li><strong>Check the plan's privacy settings.</strong> Look at whether chats can be used to improve the service, and whether a business plan offers more control than a personal account.</li>
 <li><strong>Know who is responsible.</strong> Law 25 expects every business to have someone accountable for protecting personal information. In a small business that is often the owner.</li>
 </ol>
@@ -1322,9 +1322,9 @@ PAGES = [
 <p>If a tool would handle personal information about clients or employees, and especially if it is stored outside Quebec, the law may require a privacy impact assessment first. That is a question for a qualified advisor or lawyer. The Commission d'accès à l'information and organizations such as CFIB publish guidance for small businesses.</p>
 [[PROMPT]]
 <h2>How I can help</h2>
-<p>I help small teams turn these habits into a short written rule and test it on their real tasks, so people know what is safe to paste and what is not. I do not give legal advice and I do not certify compliance.</p>
+<p>I help small teams turn these habits into a short written rule and test it on fictional examples of their everyday tasks, so people know what they may paste and what they must keep out. I do not give legal advice and I do not certify compliance.</p>
 """,
-    faq=[("Can employees paste client information into ChatGPT in Quebec?", "It depends on the information and the tool. Law 25 covers personal information about identifiable people, so the safer habit is to remove names and identifying details first and to ask a qualified advisor about anything sensitive. This is general guidance, not legal advice."),
+    faq=[("Can employees paste client information into ChatGPT in Quebec?", "It depends on the information and the tool. Law 25 covers personal information about identifiable people, so the safer habit is to keep real client information out of general AI tools and use fictional examples or blank templates instead. Removing names or using initials does not automatically make real information safe. Ask a qualified advisor about anything sensitive. This is general guidance, not legal advice."),
          ("Does Law 25 apply to small businesses?", "Yes. It applies to private-sector businesses in Quebec that collect, use or keep personal information, regardless of size.")],
   ),
   "fr": dict(
@@ -1339,15 +1339,15 @@ PAGES = [
 <h2>Pourquoi c’est important avec les outils d’IA</h2>
 <p>Un renseignement personnel est tout ce qui permet d’identifier une personne réelle : un client, un patient, un contact chez un fournisseur ou un employé. Quand quelqu’un colle un courriel, un tableau ou une note de dossier dans un assistant d’IA, cette information quitte votre ordinateur pour un service qui peut la conserver ou la traiter, parfois à l’extérieur du Québec.</p>
 [[FLOW]]
-<h2>Généralement sans danger à coller</h2>
+<h2>Options à privilégier</h2>
 <ul>
 <li>Votre propre liste de prix, vos descriptions de services et vos politiques</li>
 <li>Des modèles génériques et de l’information publique</li>
-<li>Un texte dont les noms, les coordonnées et les détails identifiants ont été retirés ou remplacés</li>
+<li>Des exemples fictifs et des modèles vierges que vous créez vous-même, sans aucun renseignement réel sur un client, un patient ou un employé</li>
 </ul>
 <h2>Arrêtez-vous d’abord</h2>
 <ul>
-<li>Noms avec coordonnées, adresses ou numéros de compte de clients ou de patients</li>
+<li>Noms avec coordonnées, adresses ou numéros de compte de clients ou de patients, et tout renseignement personnel réel, même sans les noms</li>
 <li>Renseignements de santé, financiers ou autres renseignements sensibles sur une personne</li>
 <li>Dossiers d’employés, notes de rendement et questions de ressources humaines</li>
 <li>Documents couverts par une entente de confidentialité</li>
@@ -1356,7 +1356,7 @@ PAGES = [
 <h2>Quatre habitudes utiles</h2>
 <ol>
 <li><strong>Rédigez une règle d’une page.</strong> Dites en mots simples ce que le personnel peut et ne peut pas saisir dans un outil d’IA, puis diffusez-la.</li>
-<li><strong>Anonymisez d’abord.</strong> Remplacez les noms par « Client A » et retirez les détails qui ne sont pas nécessaires à la tâche.</li>
+<li><strong>Utilisez des exemples fictifs ou des modèles vierges.</strong> Ne collez pas de vrais renseignements sur des clients, des patients ou des employés, même si les noms sont remplacés. Les initiales, « Client A » et les noms retirés ne rendent pas l’information anonyme, car les dates, les montants et de petits détails peuvent encore identifier une personne.</li>
 <li><strong>Vérifiez les paramètres de confidentialité du forfait.</strong> Regardez si les conversations peuvent servir à améliorer le service, et si un forfait d’entreprise offre plus de contrôle qu’un compte personnel.</li>
 <li><strong>Sachez qui est responsable.</strong> La Loi 25 s’attend à ce que chaque entreprise ait une personne responsable de la protection des renseignements personnels. Dans une petite entreprise, c’est souvent le propriétaire.</li>
 </ol>
@@ -1364,9 +1364,9 @@ PAGES = [
 <p>Si un outil traite des renseignements personnels sur des clients ou des employés, et surtout s’ils sont conservés à l’extérieur du Québec, la loi peut exiger d’abord une évaluation des facteurs relatifs à la vie privée. C’est une question pour un conseiller qualifié ou un avocat. La Commission d’accès à l’information et des organismes comme la FCEI publient des guides pour les petites entreprises.</p>
 [[PROMPT]]
 <h2>Comment je peux vous aider</h2>
-<p>J’aide les petites équipes à transformer ces habitudes en une courte règle écrite et à la mettre à l’essai sur leurs tâches réelles, pour que chacun sache ce qu’il peut coller et ce qu’il ne peut pas coller. Je ne donne pas de conseils juridiques et je ne certifie aucune conformité.</p>
+<p>J’aide les petites équipes à transformer ces habitudes en une courte règle écrite et à la mettre à l’essai sur des exemples fictifs de leurs tâches courantes, pour que chacun sache ce qu’il peut coller et ce qu’il doit garder à l’écart. Je ne donne pas de conseils juridiques et je ne certifie aucune conformité.</p>
 """,
-    faq=[("Les employés peuvent-ils coller des renseignements de clients dans ChatGPT au Québec?", "Cela dépend de l’information et de l’outil. La Loi 25 vise les renseignements personnels sur des personnes identifiables; la bonne habitude est donc de retirer d’abord les noms et les détails identifiants, et de consulter un conseiller qualifié pour tout ce qui est sensible. Il s’agit d’information générale, et non de conseils juridiques."),
+    faq=[("Les employés peuvent-ils coller des renseignements de clients dans ChatGPT au Québec?", "Cela dépend de l’information et de l’outil. La Loi 25 vise les renseignements personnels sur des personnes identifiables; la bonne habitude est donc de garder les vrais renseignements sur les clients hors des outils d’IA généralistes et d’utiliser plutôt des exemples fictifs ou des modèles vierges. Retirer les noms ou utiliser des initiales ne rend pas automatiquement l’information sûre. Consultez un conseiller qualifié pour tout ce qui est sensible. Il s’agit d’information générale, et non de conseils juridiques."),
          ("La Loi 25 s’applique-t-elle aux petites entreprises?", "Oui. Elle s’applique aux entreprises du secteur privé au Québec qui recueillent, utilisent ou conservent des renseignements personnels, quelle que soit leur taille.")],
   ),
  },
