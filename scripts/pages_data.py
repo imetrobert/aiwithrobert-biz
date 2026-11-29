@@ -286,8 +286,10 @@ PAGES = [
     h1="ChatGPT vs Gemini vs Copilot for a small business",
     intro="There is no single winner. For a team of about 5 to 20 people, the better question is which tool fits the way you already work. Here are the questions that decide it.",
     body="""
+[[FLOW]]
 <h2>1. Where does your team already work?</h2>
 <p>If your documents, email and calendar live in Microsoft 365, Copilot is built to work alongside them. If you live in Google Workspace, Gemini is the natural neighbour. If your work is mostly in a browser and a mix of tools, a general assistant such as ChatGPT or Claude may fit better. What is available to you depends on your plan.</p>
+[[PAIRS]]
 <h2>2. What tasks do you want help with?</h2>
 <p>Drafting, summarizing, researching, preparing quotes and organizing information are common. A tool that handles your top two or three tasks well is worth more than one with a long feature list.</p>
 <h2>3. What can your plan actually do?</h2>
@@ -309,8 +311,10 @@ PAGES = [
     h1="ChatGPT, Gemini ou Copilot pour une petite entreprise?",
     intro="Il n’y a pas de gagnant unique. Pour une équipe d’environ 5 à 20 personnes, la bonne question est plutôt : quel outil convient à votre façon de travailler? Voici les questions qui tranchent.",
     body="""
+[[FLOW]]
 <h2>1. Où votre équipe travaille-t-elle déjà?</h2>
 <p>Si vos documents, vos courriels et votre calendrier sont dans Microsoft 365, Copilot est conçu pour travailler à leurs côtés. Si vous êtes dans Google Workspace, Gemini est le voisin naturel. Si votre travail se fait surtout dans un navigateur et avec un mélange d’outils, un assistant généraliste comme ChatGPT ou Claude peut mieux convenir. Ce qui vous est offert dépend de votre forfait.</p>
+[[PAIRS]]
 <h2>2. Pour quelles tâches voulez-vous de l’aide?</h2>
 <p>Rédiger, résumer, faire de la recherche, préparer des soumissions et organiser l’information sont des cas courants. Un outil qui réussit bien vos deux ou trois principales tâches vaut mieux qu’un outil à la longue liste de fonctions.</p>
 <h2>3. Que permet réellement votre forfait?</h2>
@@ -335,6 +339,7 @@ PAGES = [
     h1="Getting more from the AI subscriptions you already pay for",
     intro="Many small businesses pay for an AI assistant and use it for a few occasional questions. Before buying another tool, it is worth checking how much of the one you have is actually working for you.",
     body="""
+[[FLOW]]
 <h2>1. List what you pay for</h2>
 <p>Write down every AI subscription across the team, who uses it and how often. Overlap is common, and so are licences that nobody opens.</p>
 <h2>2. Name the repetitive tasks</h2>
@@ -345,6 +350,7 @@ PAGES = [
 <p>Features differ by plan, connectors, API access and third-party services. Confirm what your subscription includes, and note anything that would need an extra service.</p>
 <h2>5. Add human review where it matters</h2>
 <p>Keep a person in the loop for anything that goes to a client or involves a decision. AI drafts quickly; people stay accountable.</p>
+[[PROMPT]]
 <h2>When to ask for help</h2>
 <p>If this feels like a lot, a scoped working session can do it with you: review your subscriptions, document tailored prompts and configure workflows around recurring tasks, with a walkthrough. Beginners with no subscription yet are welcome too.</p>
 """,
@@ -358,6 +364,7 @@ PAGES = [
     h1="Tirer plus des abonnements d’IA que vous payez déjà",
     intro="Beaucoup de petites entreprises paient pour un assistant d’IA et s’en servent pour quelques questions occasionnelles. Avant d’acheter un autre outil, il vaut la peine de vérifier ce que celui que vous avez fait réellement pour vous.",
     body="""
+[[FLOW]]
 <h2>1. Dressez la liste de ce que vous payez</h2>
 <p>Notez chaque abonnement d’IA de l’équipe, qui l’utilise et à quelle fréquence. Les chevauchements sont courants, tout comme les licences que personne n’ouvre.</p>
 <h2>2. Nommez les tâches répétitives</h2>
@@ -368,6 +375,7 @@ PAGES = [
 <p>Les fonctions diffèrent selon le forfait, les connecteurs, l’accès aux API et les services tiers. Confirmez ce que comprend votre abonnement et notez tout ce qui exigerait un service additionnel.</p>
 <h2>5. Ajoutez une révision humaine là où c’est important</h2>
 <p>Gardez une personne dans la boucle pour tout ce qui part chez un client ou qui comporte une décision. L’IA rédige vite; les gens restent responsables.</p>
+[[PROMPT]]
 <h2>Quand demander de l’aide</h2>
 <p>Si cela semble beaucoup, une séance de travail définie peut le faire avec vous : examen de vos abonnements, documentation de requêtes adaptées et configuration de flux autour des tâches récurrentes, avec une démonstration. Les débutants sans abonnement sont aussi les bienvenus.</p>
 """,
@@ -385,6 +393,7 @@ PAGES = [
     h1="Free AI feasibility check for a small business",
     intro="Before buying another AI tool or booking any work, it helps to know whether the plan you already pay for can do the job. A feasibility check answers that question for each task you name, quickly and at no cost.",
     body="""
+[[FLOW]]
 <h2>What a feasibility check is</h2>
 <p>It is a short check, not a sales call. You say which AI tools your team already uses, how large the team is, whether personal information is involved, and up to three jobs you would like AI to do. You get a verdict for each job.</p>
 <h2>What it looks at</h2>
@@ -395,6 +404,7 @@ PAGES = [
 </ul>
 <h2>What it does not do</h2>
 <p>It gives verdicts only. It does not promise savings, compare vendors or quote a price. If a job needs something your plan does not include, the verdict says so, and you decide whether to go further.</p>
+[[KEEP]]
 <h2>Why check first</h2>
 <p>Many small teams pay for a capable assistant and use a fraction of it, or buy a second tool for something the first one already does. Checking first avoids both.</p>
 <h2>After the check</h2>
@@ -410,6 +420,7 @@ PAGES = [
     h1="Vérification de faisabilité IA gratuite pour une petite entreprise",
     intro="Avant d’acheter un autre outil d’IA ou de réserver du travail, il est utile de savoir si le forfait que vous payez déjà peut faire le travail. Une vérification de faisabilité répond à cette question pour chaque tâche que vous nommez, rapidement et sans frais.",
     body="""
+[[FLOW]]
 <h2>En quoi consiste une vérification de faisabilité</h2>
 <p>C’est une courte vérification, et non un appel de vente. Vous indiquez quels outils d’IA votre équipe utilise déjà, la taille de l’équipe, si des renseignements personnels sont en jeu et jusqu’à trois tâches que l’IA pourrait faire. Vous obtenez un verdict pour chacune.</p>
 <h2>Ce qu’elle examine</h2>
@@ -420,6 +431,7 @@ PAGES = [
 </ul>
 <h2>Ce qu’elle ne fait pas</h2>
 <p>Elle donne seulement des verdicts. Elle ne promet pas d’économies, ne compare pas les fournisseurs et ne donne pas de prix. Si une tâche exige quelque chose que votre forfait ne comprend pas, le verdict le dit, et vous décidez d’aller plus loin ou non.</p>
+[[KEEP]]
 <h2>Pourquoi vérifier d’abord</h2>
 <p>Beaucoup de petites équipes paient pour un assistant capable et n’en utilisent qu’une fraction, ou achètent un deuxième outil pour quelque chose que le premier fait déjà. Vérifier d’abord évite les deux.</p>
 <h2>Après la vérification</h2>
@@ -438,6 +450,7 @@ PAGES = [
     h1="A monthly AI briefing for small Canadian businesses",
     intro="AI plans and features change every month, and most small business owners do not have time to follow them. The Briefing is a monthly issue written for owners and managers of small Canadian businesses, focused on what the low-cost AI plans can actually do.",
     body="""
+[[FLOW]]
 <h2>What each issue covers</h2>
 <ul>
 <li>The month’s AI developments that matter to a small business, in plain language</li>
@@ -461,6 +474,7 @@ PAGES = [
     h1="Une revue mensuelle de l’IA pour les petites entreprises canadiennes",
     intro="Les forfaits et les fonctions d’IA changent chaque mois, et la plupart des propriétaires de petites entreprises n’ont pas le temps de suivre. The Briefing est un numéro mensuel écrit pour les propriétaires et gestionnaires de petites entreprises canadiennes, centré sur ce que les forfaits d’IA à faible coût peuvent réellement faire.",
     body="""
+[[FLOW]]
 <h2>Ce que couvre chaque numéro</h2>
 <ul>
 <li>Les nouveautés du mois en IA qui comptent pour une petite entreprise, en langage clair</li>
@@ -490,6 +504,7 @@ PAGES = [
     body="""
 <h2>Why this matters for AI tools</h2>
 <p>Personal information is anything that identifies a real person, such as a client, a patient, a supplier contact or an employee. When someone pastes an email, a spreadsheet or a file note into an AI assistant, that information leaves your computer and goes to a service that may store or process it, sometimes outside Quebec.</p>
+[[FLOW]]
 <h2>Generally safe to paste</h2>
 <ul>
 <li>Your own price list, service descriptions and policies</li>
@@ -513,6 +528,7 @@ PAGES = [
 </ol>
 <h2>When it gets more serious</h2>
 <p>If a tool would handle personal information about clients or employees, and especially if it is stored outside Quebec, the law may require a privacy impact assessment first. That is a question for a qualified advisor or lawyer. The Commission d'accès à l'information and organizations such as CFIB publish guidance for small businesses.</p>
+[[PROMPT]]
 <h2>How I can help</h2>
 <p>I help small teams turn these habits into a short written rule and test it on their real tasks, so people know what is safe to paste and what is not. I do not give legal advice and I do not certify compliance.</p>
 """,
@@ -528,6 +544,7 @@ PAGES = [
     body="""
 <h2>Pourquoi c’est important avec les outils d’IA</h2>
 <p>Un renseignement personnel est tout ce qui permet d’identifier une personne réelle : un client, un patient, un contact chez un fournisseur ou un employé. Quand quelqu’un colle un courriel, un tableau ou une note de dossier dans un assistant d’IA, cette information quitte votre ordinateur pour un service qui peut la conserver ou la traiter, parfois à l’extérieur du Québec.</p>
+[[FLOW]]
 <h2>Généralement sans danger à coller</h2>
 <ul>
 <li>Votre propre liste de prix, vos descriptions de services et vos politiques</li>
@@ -551,6 +568,7 @@ PAGES = [
 </ol>
 <h2>Quand cela devient plus sérieux</h2>
 <p>Si un outil traite des renseignements personnels sur des clients ou des employés, et surtout s’ils sont conservés à l’extérieur du Québec, la loi peut exiger d’abord une évaluation des facteurs relatifs à la vie privée. C’est une question pour un conseiller qualifié ou un avocat. La Commission d’accès à l’information et des organismes comme la FCEI publient des guides pour les petites entreprises.</p>
+[[PROMPT]]
 <h2>Comment je peux vous aider</h2>
 <p>J’aide les petites équipes à transformer ces habitudes en une courte règle écrite et à la mettre à l’essai sur leurs tâches réelles, pour que chacun sache ce qu’il peut coller et ce qu’il ne peut pas coller. Je ne donne pas de conseils juridiques et je ne certifie aucune conformité.</p>
 """,
@@ -571,6 +589,7 @@ PAGES = [
 <p>Independent dental, physiotherapy, optometry, chiropractic, psychology and wellness practices across Montréal, from Côte Saint-Luc, Hampstead and Notre-Dame-de-Grâce to Montréal-Ouest and Saint-Laurent. These practices usually serve patients in both English and French, and many patients are older and prefer clear, plain wording.</p>
 <h2>Where the time goes</h2>
 <p>Most of a clinic's AI-friendly work is not clinical. It is repeated writing: reminders, recall messages, preparation instructions, replies to the same ten questions and notices when the clinic is closed. A clinician still makes every clinical decision, and a person still reads every message before it goes out.</p>
+[[FLOW]]
 <h2>Four illustrations</h2>
 <p>These are labelled illustrations of what a low-cost plan can do, not results from clients.</p>
 <ul>
@@ -581,6 +600,8 @@ PAGES = [
 </ul>
 <h2>What to keep out</h2>
 <p>Patient names together with health details, charts, test results and anything about a diagnosis should not be pasted into a general AI tool. Use placeholders such as &ldquo;Patient A&rdquo; and leave out anything the task does not need. Your professional order may also have its own rules about patient records and communication, so check them. Our <a href="/articles/what-not-to-paste-into-ai-quebec-law-25/">Law 25 guide</a> explains the habits in plain words.</p>
+[[KEEP]]
+[[PROMPT]]
 <h2>Start with one task</h2>
 <p>Pick the message your front desk writes most often. Write it down once, test it for a week and see whether it really saves time. If it does, add a second task. If you are not sure where to start, the free feasibility check tells you whether a task is worth doing and which plan fits.</p>
 """,
@@ -600,6 +621,7 @@ PAGES = [
 <p>Aux cabinets indépendants de dentisterie, de physiothérapie, d’optométrie, de chiropratique, de psychologie et de bien-être partout à Montréal, de Côte-Saint-Luc, Hampstead et Notre-Dame-de-Grâce jusqu’à Montréal-Ouest et Saint-Laurent. Ces cabinets servent généralement des patients en français et en anglais, et beaucoup de patients sont âgés et préfèrent des textes clairs et simples.</p>
 <h2>Où va le temps</h2>
 <p>La plus grande partie du travail d’une clinique qui se prête à l’IA n’est pas clinique. C’est de la rédaction répétée : rappels, messages de relance, consignes de préparation, réponses aux mêmes dix questions et avis de fermeture. Un clinicien prend toujours chaque décision clinique, et une personne relit toujours chaque message avant l’envoi.</p>
+[[FLOW]]
 <h2>Quatre illustrations</h2>
 <p>Ce sont des illustrations de ce qu’un forfait abordable peut faire, et non des résultats de clients.</p>
 <ul>
@@ -610,6 +632,8 @@ PAGES = [
 </ul>
 <h2>Ce qu’il faut garder à l’écart</h2>
 <p>Les noms de patients accompagnés de détails de santé, les dossiers, les résultats d’examens et tout ce qui touche un diagnostic ne devraient pas être collés dans un outil d’IA général. Utilisez des substituts comme « Patient A » et retirez tout ce dont la tâche n’a pas besoin. Votre ordre professionnel peut aussi avoir ses propres règles sur les dossiers et les communications avec les patients; vérifiez-les. Notre <a href="/fr/articles/quoi-ne-pas-coller-dans-ia-loi-25-quebec/">guide de la Loi 25</a> explique ces habitudes en mots simples.</p>
+[[KEEP]]
+[[PROMPT]]
 <h2>Commencez par une seule tâche</h2>
 <p>Choisissez le message que votre accueil écrit le plus souvent. Rédigez-le une fois, mettez-le à l’essai pendant une semaine et voyez s’il fait vraiment gagner du temps. Si oui, ajoutez une deuxième tâche. Si vous ne savez pas par où commencer, l’analyse de faisabilité gratuite vous dit si une tâche en vaut la peine et quel forfait convient.</p>
 """,
@@ -632,6 +656,7 @@ PAGES = [
 <p>Independent accountants and bookkeepers, notaries, small law practices, insurance and financial advisors and similar offices of one to ten people across Montréal. Many serve loyal, longtime clients, including older clients who value a clear letter and a person they can call.</p>
 <h2>Where the time goes</h2>
 <p>Outside the work only you can do, there is a long tail of repeated writing: requests for missing documents, reminders before a deadline, recap emails after a meeting, plain explanations of a letter the client received and the same questions every spring. This is where a low-cost plan helps, as a drafting assistant, never as the decision maker.</p>
+[[FLOW]]
 <h2>Four illustrations</h2>
 <p>These are labelled illustrations of what a low-cost plan can do, not results from clients.</p>
 <ul>
@@ -642,6 +667,8 @@ PAGES = [
 </ul>
 <h2>What to keep out, and what to check</h2>
 <p>Client names with account numbers, social insurance numbers, financial statements and anything covered by professional secrecy should not be pasted into a general AI tool. Use placeholders and leave out what the task does not need. AI can make mistakes with figures and rules, so confirm every rate, date and threshold against Revenu Québec, the Canada Revenue Agency or your professional order. Our <a href="/articles/what-not-to-paste-into-ai-quebec-law-25/">Law 25 guide</a> covers the paste-safe habits.</p>
+[[KEEP]]
+[[PROMPT]]
 <h2>Start with one task</h2>
 <p>Choose the message you send most often in your busiest month. Build it once, test it on a few real cases with the names removed and keep it only if it saves time. The free feasibility check can tell you whether it is worth building and which plan fits.</p>
 """,
@@ -661,6 +688,7 @@ PAGES = [
 <p>Aux comptables et teneurs de livres indépendants, aux notaires, aux petits cabinets d’avocats, aux conseillers en assurance et en finance et aux bureaux semblables de une à dix personnes partout à Montréal. Plusieurs servent des clients fidèles de longue date, dont des clients âgés qui apprécient une lettre claire et une personne qu’ils peuvent appeler.</p>
 <h2>Où va le temps</h2>
 <p>En dehors du travail que vous seul pouvez faire, il reste une longue traîne de rédaction répétée : demandes de documents manquants, rappels avant une échéance, courriels de suivi après une rencontre, explications simples d’une lettre reçue par le client et les mêmes questions chaque printemps. C’est là qu’un forfait abordable aide, comme assistant de rédaction, jamais comme décideur.</p>
+[[FLOW]]
 <h2>Quatre illustrations</h2>
 <p>Ce sont des illustrations de ce qu’un forfait abordable peut faire, et non des résultats de clients.</p>
 <ul>
@@ -671,6 +699,8 @@ PAGES = [
 </ul>
 <h2>Ce qu’il faut garder à l’écart, et ce qu’il faut vérifier</h2>
 <p>Les noms de clients avec des numéros de compte, les numéros d’assurance sociale, les états financiers et tout ce qui est couvert par le secret professionnel ne devraient pas être collés dans un outil d’IA général. Utilisez des substituts et retirez ce dont la tâche n’a pas besoin. L’IA peut se tromper sur les chiffres et les règles; confirmez donc chaque taux, date et seuil auprès de Revenu Québec, de l’Agence du revenu du Canada ou de votre ordre professionnel. Notre <a href="/fr/articles/quoi-ne-pas-coller-dans-ia-loi-25-quebec/">guide de la Loi 25</a> présente les habitudes à suivre.</p>
+[[KEEP]]
+[[PROMPT]]
 <h2>Commencez par une seule tâche</h2>
 <p>Choisissez le message que vous envoyez le plus souvent pendant votre mois le plus chargé. Montez-le une fois, mettez-le à l’essai sur quelques cas réels sans les noms et ne le gardez que s’il fait gagner du temps. L’analyse de faisabilité gratuite peut vous dire si cela en vaut la peine et quel forfait convient.</p>
 """,
@@ -693,6 +723,7 @@ PAGES = [
 <p>Independent real estate brokers, small property management companies, condominium managers and building administrators across Montréal, including neighbourhoods with many condos and rental buildings such as Côte Saint-Luc, Notre-Dame-de-Grâce, Westmount and Hampstead. Your clients may read English, French or both, and the notice that goes on the lobby board is often needed in two languages.</p>
 <h2>Where the time goes</h2>
 <p>A listing description, a water shut-off notice, a reply to a tenant and the minutes of a board meeting all start as a blank page, even though you have written something very similar many times. A low-cost plan is good at starting from your own notes and producing a clean first draft that you correct.</p>
+[[FLOW]]
 <h2>Four illustrations</h2>
 <p>These are labelled illustrations of what a low-cost plan can do, not results from clients.</p>
 <ul>
@@ -703,6 +734,8 @@ PAGES = [
 </ul>
 <h2>What you still check</h2>
 <p>Listing wording must follow your brokerage's and your regulator's rules, so check every claim before it is published. Formal notices to tenants and co-owners have legal requirements for content and delivery, and AI can draft the plain message but cannot replace the required form or a qualified advisor. Keep names, phone numbers and unit numbers out of a general AI tool unless they are needed. Our <a href="/articles/what-not-to-paste-into-ai-quebec-law-25/">Law 25 guide</a> explains the habits.</p>
+[[KEEP]]
+[[PROMPT]]
 <h2>Start with one task</h2>
 <p>Pick the notice or description you write most often. Build it once, test it on a real example and keep it if it saves you time. The free feasibility check can confirm whether it is worth setting up and which plan fits.</p>
 """,
@@ -722,6 +755,7 @@ PAGES = [
 <p>Aux courtiers immobiliers indépendants, aux petites sociétés de gestion immobilière, aux gestionnaires de copropriétés et aux administrateurs d’immeubles partout à Montréal, y compris les quartiers qui comptent beaucoup de condos et d’immeubles locatifs comme Côte-Saint-Luc, Notre-Dame-de-Grâce, Westmount et Hampstead. Vos clients lisent l’anglais, le français ou les deux, et l’avis affiché dans le hall est souvent nécessaire dans les deux langues.</p>
 <h2>Où va le temps</h2>
 <p>Une description d’annonce, un avis de fermeture d’eau, une réponse à un locataire et le procès-verbal d’une réunion du conseil commencent tous par une page blanche, même si vous avez déjà écrit quelque chose de très semblable bien des fois. Un forfait abordable est bon pour partir de vos notes et produire une première version propre que vous corrigez.</p>
+[[FLOW]]
 <h2>Quatre illustrations</h2>
 <p>Ce sont des illustrations de ce qu’un forfait abordable peut faire, et non des résultats de clients.</p>
 <ul>
@@ -732,6 +766,8 @@ PAGES = [
 </ul>
 <h2>Ce que vous vérifiez toujours</h2>
 <p>La formulation d’une annonce doit respecter les règles de votre agence et de votre organisme de réglementation; vérifiez donc chaque affirmation avant la publication. Les avis formels aux locataires et aux copropriétaires ont des exigences légales de contenu et de remise, et l’IA peut rédiger le message simple mais ne remplace ni le formulaire requis ni un conseiller qualifié. Gardez les noms, numéros de téléphone et numéros d’unité hors d’un outil d’IA général, sauf si c’est nécessaire. Notre <a href="/fr/articles/quoi-ne-pas-coller-dans-ia-loi-25-quebec/">guide de la Loi 25</a> explique ces habitudes.</p>
+[[KEEP]]
+[[PROMPT]]
 <h2>Commencez par une seule tâche</h2>
 <p>Choisissez l’avis ou la description que vous écrivez le plus souvent. Montez-le une fois, mettez-le à l’essai sur un exemple réel et gardez-le s’il vous fait gagner du temps. L’analyse de faisabilité gratuite peut confirmer si cela vaut la peine et quel forfait convient.</p>
 """,
@@ -750,6 +786,7 @@ PAGES = [
     h1="AI for small business in Montréal: where to start",
     intro="Most small businesses in Montréal already pay for an AI tool such as ChatGPT, Gemini or Copilot and use it mainly to polish emails. This page gathers the guides on this site so you can find the one that matches your business, in English or French.",
     body="""
+[[FLOW]]
 <h2>Start here</h2>
 <ul>
 <li><a href="/articles/free-ai-feasibility-check-small-business/">The free AI feasibility check</a>: find out what your current AI plan can and cannot do before you spend anything.</li>
@@ -785,6 +822,7 @@ PAGES = [
     h1="L’IA pour les petites entreprises de Montréal : par où commencer",
     intro="La plupart des petites entreprises de Montréal paient déjà pour un outil d’IA comme ChatGPT, Gemini ou Copilot et s’en servent surtout pour peaufiner des courriels. Cette page rassemble les guides de ce site pour que vous trouviez celui qui correspond à votre entreprise, en français ou en anglais.",
     body="""
+[[FLOW]]
 <h2>Pour commencer</h2>
 <ul>
 <li><a href="/fr/articles/verification-faisabilite-ia-gratuite-petite-entreprise/">L’analyse de faisabilité gratuite en IA</a> : découvrez ce que votre forfait actuel peut et ne peut pas faire avant de dépenser quoi que ce soit.</li>

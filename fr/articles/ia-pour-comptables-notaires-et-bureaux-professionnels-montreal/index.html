@@ -111,6 +111,25 @@ h1{font-size:1.9rem;line-height:1.25;margin:.2rem 0 .8rem}h2{font-size:1.3rem;ma
 .lead{font-size:1.15rem}li{margin:.3rem 0}.cta{background:#fbf6e3;border:1px solid #eadfae;border-radius:12px;padding:1.1rem 1.2rem;margin:2rem 0}
 .cta p{margin:0 0 .7rem;font-weight:600}.btn{display:inline-block;background:#c9a227;color:#11304c;text-decoration:none;font-weight:700;padding:.65rem 1.1rem;border-radius:8px;margin:.2rem .4rem .2rem 0}
 .btn.alt{background:#fff;color:#11304c;border:2px solid #c9a227}.rel ul{padding-left:1.1rem}footer{border-top:1px solid #eadfae;background:#fdfaf0;padding:1.2rem 1.1rem;text-align:center;font-size:.85rem;color:#5b6b7b}footer p{max-width:40rem;margin:.3rem auto}
+.flow{list-style:none;margin:1rem 0 .4rem;padding:0;display:grid;gap:.7rem;counter-reset:s}
+.flow li{position:relative;margin:0;padding:.75rem .9rem .8rem 3.1rem;background:#fff;border:1.5px solid #d9cf9f;border-radius:12px;counter-increment:s}
+.flow li:before{content:counter(s);position:absolute;left:.8rem;top:.7rem;width:1.7rem;height:1.7rem;border-radius:50%;background:#11304c;color:#fff;font-weight:700;font-size:.95rem;line-height:1.7rem;text-align:center}
+.flow li.hi{background:#fbf6e3;border-color:#c9a227;border-width:2px}.flow li.hi:before{background:#c9a227;color:#11304c}
+.flow b{display:block;font-size:1rem;line-height:1.3}.flow span{display:block;font-size:.92rem;line-height:1.4;color:#33485d;margin-top:.15rem}
+.flow li+li:after{content:"";position:absolute;left:1.4rem;top:-.72rem;width:2px;height:.72rem;background:#c9a227}
+.vnote{font-size:.8rem;color:#5b6b7b;margin:.2rem 0 1.2rem}
+.keep{display:grid;gap:.8rem;margin:1rem 0 1.4rem}.keep>div{border-radius:12px;padding:.8rem 1rem .5rem;border:1.5px solid #d9cf9f;background:#fff}
+.keep .no{border-color:#b9674a;background:#fdf5f2}.keep h3,.pairs h3{font-size:1rem;margin:0 0 .4rem}
+.keep ul{list-style:none;margin:0;padding:0}.keep li{position:relative;padding-left:1.7rem;margin:.35rem 0;font-size:.98rem;line-height:1.45}
+.keep li:before{content:"";position:absolute;left:0;top:.28rem;width:1.05rem;height:1.05rem;background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Ccircle cx='10' cy='10' r='10' fill='%2311304c'/%3E%3Cpath d='M5.5 10.5l3 3 6-6.5' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.keep .no li:before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Ccircle cx='10' cy='10' r='10' fill='%23b9674a'/%3E%3Cpath d='M6.5 6.5l7 7M13.5 6.5l-7 7' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E")}
+.pairs{margin:1rem 0 1.4rem;border:1.5px solid #d9cf9f;border-radius:12px;overflow:hidden}.pairs h3{padding:.7rem 1rem 0;margin:0}
+.pairs dl{margin:0;padding:.3rem 1rem .8rem}.pairs dt{font-weight:700;margin-top:.6rem;font-size:.95rem}.pairs dd{margin:.1rem 0 0;color:#33485d;font-size:.95rem}.pairs .lab{font-size:.8rem;color:#8a6d0b;font-weight:700;text-transform:uppercase;letter-spacing:.03em;margin:.3rem 0 0}
+.prompt{margin:1rem 0 1.4rem;border:1.5px solid #c9a227;border-radius:12px;background:#fbf6e3;padding:.9rem 1rem}.prompt h3{font-size:1rem;margin:0 0 .3rem}.prompt .hint{font-size:.88rem;color:#5b6b7b;margin:0 0 .6rem}
+.prompt pre{white-space:pre-wrap;word-wrap:break-word;margin:0 0 .7rem;padding:.7rem .8rem;background:#fff;border:1px solid #eadfae;border-radius:8px;font:.92rem/1.5 ui-monospace,Menlo,Consolas,monospace;color:#11304c}
+.prompt button{font:inherit;font-weight:700;font-size:.95rem;background:#c9a227;color:#11304c;border:0;border-radius:8px;padding:.55rem 1rem;cursor:pointer}
+@media(min-width:640px){.flow{grid-template-columns:repeat(4,1fr)}.flow li{padding:2.9rem .8rem .8rem}.flow li:before{left:.8rem;top:.75rem}
+.flow li+li:after{left:-.72rem;top:1.45rem;width:.72rem;height:2px}.keep{grid-template-columns:1fr 1fr}}
 @media(max-width:480px){body{font-size:17px}h1{font-size:1.6rem}}</style>
 </head>
 <body>
@@ -127,6 +146,9 @@ h1{font-size:1.9rem;line-height:1.25;margin:.2rem 0 .8rem}h2{font-size:1.3rem;ma
 <p>Aux comptables et teneurs de livres indépendants, aux notaires, aux petits cabinets d’avocats, aux conseillers en assurance et en finance et aux bureaux semblables de une à dix personnes partout à Montréal. Plusieurs servent des clients fidèles de longue date, dont des clients âgés qui apprécient une lettre claire et une personne qu’ils peuvent appeler.</p>
 <h2>Où va le temps</h2>
 <p>En dehors du travail que vous seul pouvez faire, il reste une longue traîne de rédaction répétée : demandes de documents manquants, rappels avant une échéance, courriels de suivi après une rencontre, explications simples d’une lettre reçue par le client et les mêmes questions chaque printemps. C’est là qu’un forfait abordable aide, comme assistant de rédaction, jamais comme décideur.</p>
+<h2>Une tâche de période chargée, étape par étape</h2>
+<ol class="flow"><li><b>Une demande arrive</b><span>Il manque encore un feuillet au dossier d’un client.</span></li><li><b>L’IA rédige</b><span>Une demande bâtie à partir de votre liste, avec des initiales.</span></li><li class="hi"><b>Vous vérifiez</b><span>Noms, dates et chiffres, contre la source officielle.</span></li><li><b>Vous envoyez</b><span>Depuis votre propre courriel.</span></li></ol>
+<p class="vnote">Illustration d’une tâche courante, et non un résultat de client.</p>
 <h2>Quatre illustrations</h2>
 <p>Ce sont des illustrations de ce qu’un forfait abordable peut faire, et non des résultats de clients.</p>
 <ul>
@@ -137,6 +159,9 @@ h1{font-size:1.9rem;line-height:1.25;margin:.2rem 0 .8rem}h2{font-size:1.3rem;ma
 </ul>
 <h2>Ce qu’il faut garder à l’écart, et ce qu’il faut vérifier</h2>
 <p>Les noms de clients avec des numéros de compte, les numéros d’assurance sociale, les états financiers et tout ce qui est couvert par le secret professionnel ne devraient pas être collés dans un outil d’IA général. Utilisez des substituts et retirez ce dont la tâche n’a pas besoin. L’IA peut se tromper sur les chiffres et les règles; confirmez donc chaque taux, date et seuil auprès de Revenu Québec, de l’Agence du revenu du Canada ou de votre ordre professionnel. Notre <a href="/fr/articles/quoi-ne-pas-coller-dans-ia-loi-25-quebec/">guide de la Loi 25</a> présente les habitudes à suivre.</p>
+<h2>Ce qui entre, ce qui reste dehors</h2>
+<div class="keep"><div class="yes"><h3>Sans problème</h3><ul><li>Votre liste de fin d’année</li><li>Vos lettres et rappels modèles</li><li>Le texte public d’un formulaire, sans détails personnels</li><li>Vos notes de rencontre, avec des initiales au lieu des noms</li></ul></div><div class="no"><h3>À garder à l’écart</h3><ul><li>Les numéros d’assurance sociale</li><li>Les numéros de compte et les états financiers</li><li>Un nom de client avec des chiffres</li><li>Tout ce qui est couvert par le secret professionnel</li></ul></div></div>
+<div class="prompt"><h3>Texte de départ : une demande de documents manquants</h3><p class="hint">Remplacez le texte en majuscules par le vôtre. Utilisez des initiales, jamais le nom complet d’un client.</p><pre>Vous aidez un petit bureau professionnel de Montréal. Rédigez un courriel poli demandant à un client les documents qui manquent encore selon cette liste. Écrivez-le en français, puis en anglais. Utilisez [PRÉNOM DU CLIENT] et [DATE LIMITE] comme substituts. Nommez seulement les éléments manquants et n’inventez aucun chiffre, taux ou date. Liste et documents reçus : [COLLEZ VOTRE LISTE, AVEC DES INITIALES AU LIEU DES NOMS]</pre><button type="button" data-done="Copié">Copier le texte</button></div>
 <h2>Commencez par une seule tâche</h2>
 <p>Choisissez le message que vous envoyez le plus souvent pendant votre mois le plus chargé. Montez-le une fois, mettez-le à l’essai sur quelques cas réels sans les noms et ne le gardez que s’il fait gagner du temps. L’analyse de faisabilité gratuite peut vous dire si cela en vaut la peine et quel forfait convient.</p>
 
@@ -148,5 +173,6 @@ h1{font-size:1.9rem;line-height:1.25;margin:.2rem 0 .8rem}h2{font-size:1.3rem;ma
 <footer><p>AI with Robert pour entreprises est une pratique indépendante de Robert Simon. Elle n’est affiliée à aucun employeur, ni commanditée ou approuvée par aucun d’eux, y compris Bell Canada.</p><p data-cap="hide"><a href="mailto:biz@aiwithrobert.com">biz@aiwithrobert.com</a></p></footer>
 <script defer src="/js/capacity.js?v=c11c001a"></script>
 <script defer src="/js/hits.js?v=f5526bc8"></script>
+<script>document.querySelectorAll('.prompt button').forEach(function(b){b.addEventListener('click',function(){var t=b.parentNode.querySelector('pre').textContent,d=b.getAttribute('data-done'),o=b.textContent;function ok(){b.textContent=d;setTimeout(function(){b.textContent=o},1800)}try{navigator.clipboard.writeText(t).then(ok,function(){})}catch(e){var r=document.createRange();r.selectNodeContents(b.parentNode.querySelector('pre'));var s=getSelection();s.removeAllRanges();s.addRange(r)}})});</script>
 </body>
 </html>
