@@ -26,6 +26,7 @@ Cards use keys `ba1-` to `ba6-` (`-title`, `-before`, `-after`, `-worth`). To ad
 `index.html`, add four `ba7-*` keys in `js/i18n.js` (en + fr), keep the "Illustration: N a week, M minutes saved on each, is X hours a week" line
 (hours stay inside the "two to three hours" in `ba-math-text`). Examples are illustrations, never client results, and must be doable
 on a low-cost plan (no "runs by itself" claims). The grid is three columns, so keep the count a multiple of three. Subtitle key `ba-subtitle` says how many.
+Each card has a picture in `img/`: `ba-quote.webp`, `ba-updates.webp`, `ba-followup.webp`, `ba-advisor.webp`, `ba-documents.webp`, `ba-maintenance.webp` (800 px wide WebP, each under 25 KB, `alt=""` because they are decorative, class `ba-img`). To change one, Robert uploads a new WebP on GitHub with the SAME file name and about the same size; free Claude cannot upload images. A new card needs its own picture file and an `<img class="ba-img" ...>` copied from a neighbouring card. No pictures of people or invented clients.
 
 ## Add an FAQ
 Add `faq-q-<name>` and `faq-a-<name>` in `index.html` (the FAQ section), `js/i18n.js` (en + fr) and the FAQPage JSON-LD in `index.html`
@@ -45,9 +46,14 @@ Booking link: `BOOKING` in `js/feascheck.js`. Email `biz@aiwithrobert.com` and p
 asides, contact line, footer NAP), `js/i18n.js`, `js/language.js`, `llms.txt`. `check_site.py` fails on any other phone or email.
 
 ## Add or edit a service page or a guide
-Edit `scripts/pages_data.py` only (EN and FR blocks), then `python3 scripts/build_pages.py` (CI also runs it). It rebuilds the pages, the
-`PAGES:START/END` block in `sitemap.xml` and `## More pages` in `llms.txt`. No prices beyond the home-page starting prices; no invented clients or
-results; keep the independence note naming Bell Canada.
+Edit sources only, never the generated `services/`, `articles/`, `fr/services/`, `fr/articles/` pages: copy in `scripts/pages_data.py`, visuals in `scripts/page_visuals.py`. The shared template `scripts/build_pages.py` serves all 28 pages: do not change it without Robert's approval.
+Free Claude cannot run the build. CI runs `build_pages.py` after the merge and rewrites the pages, the `PAGES:START/END` block in `sitemap.xml` and `## More pages` in `llms.txt`; describe the exact lines you changed and ask Robert to open the Build Assets run after merging.
+- One entry per page in `PAGES`: `"id"`, `"kind"` (`"service"` or `"article"`), optional `"published": "YYYY-MM-DD"` (becomes datePublished; without it the fallback 2026-11-10 applies, so a NEW guide needs its own go-live date), `"related"` (ids), then `en=dict(...)` and `fr=dict(...)`.
+- Each language dict has `slug`, `title`, `desc` (175 characters or fewer or the build fails), `h1`, `intro`, `body`, `faq=[(question, answer), ...]`, plus optional `name` (short name in related links, JSON-LD and llms.txt) and `label` (small gold line above the H1; only the two Training pages use it).
+- English and French in the same edit, same structure. The visible FAQ and the FAQPage JSON-LD both come from `faq`, so they stay equal when both languages are edited. A title, desc or FAQ change is metadata and structured data too.
+- Body tokens: `[[GLANCE]]` (At a glance box at the top of an article), `[[FLOW]]` (step strip), `[[KEEP]]` (fine / keep-out card) or `[[PAIRS]]` (two-column card), `[[PROMPT]]` (starter prompt with a Copy button). Each token reads `VISUALS[id][lang]` in `page_visuals.py` (`flow_title`, `steps`, `keep_title`, `fine`, `out`, `prompt_title`, `prompt_hint`; `glance` is set near the end of the file). The nine guides and the Workflow Automation page use these entries: a new guide needs its own VISUALS and `glance` for EN and FR, so copy a similar guide's. The other four service pages (consulting, platforms, agents, training) have no entries: change their wording in the body text in `pages_data.py`.
+- Adding, renaming or removing a page id: also update `TARGETS` in `scripts/promo_kit.py` (and `RELATED_PAGES` in `scripts/utils.py` if it is one of the three related links) in `imetrobert/imetrobert.github.io`. Keep slugs, canonical URLs and the redirect folders as they are unless Robert approves a rename.
+- Rules unchanged: no prices beyond the home-page starting prices, no invented clients or results, the independence note naming Bell Canada. `dateModified` and the sitemap `lastmod` move by themselves from git history (any merged `pages_data.py` change moves them on every page).
 
 ## Capacity (waitlist) mode wording
 Inside `js/capacity.js` (CONFIG/COMMON, EN + FR). On/off and schedule are in the toolkit's Site availability. A new inbound button or phone link needs a `data-cap` attribute.
