@@ -226,26 +226,6 @@ VISUALS.update({
 # Service pages: process strips and cards that restate only what each page already says.
 # note="" hides the "Illustration..." line (these show a process, not an example).
 VISUALS.update({
- "platforms": {
-  "en": dict(note="", flow_title="From your tools to your workflows", hi=3,
-    steps=[("We look", "At your real tools and tasks first."),
-           ("We confirm", "What your plan, connectors and API access can actually do."),
-           ("We set up", "Tailored prompts and simple workflows for recurring work."),
-           ("You keep", "Plain-language documentation and a walkthrough.")],
-    pairs_title="What it depends on, and what I do", left="It depends on", right="What I do",
-    rows=[("Your plan", "I confirm what your subscriptions can actually do"),
-          ("Connectors and API access", "I explain up front when something needs an extra service or a paid API"),
-          ("The software you use every day", "I look at your real tools and tasks first")]),
-  "fr": dict(note="", flow_title="De vos outils à vos flux de travail", hi=3,
-    steps=[("Nous observons", "D’abord vos vrais outils et vos tâches."),
-           ("Nous confirmons", "Ce que votre forfait, vos connecteurs et votre accès API permettent vraiment."),
-           ("Nous configurons", "Des requêtes adaptées et des flux simples pour le travail récurrent."),
-           ("Vous conservez", "Une documentation en langage simple et une démonstration.")],
-    pairs_title="Ce dont cela dépend, et ce que je fais", left="Cela dépend de", right="Ce que je fais",
-    rows=[("Votre forfait", "Je confirme ce que vos abonnements permettent vraiment"),
-          ("Les connecteurs et l’accès API", "J’explique d’avance quand quelque chose exige un service additionnel ou une API payante"),
-          ("Les logiciels que vous utilisez chaque jour", "J’examine d’abord vos vrais outils et vos tâches")]),
- },
  "automation": {
   "en": dict(note="", flow_title="", flow_label="Three stages: incoming customer request, AI-assisted preparation and organization, human review and approval", flow_cls="flow3", hi=2,
     steps=[("Incoming customer request", "A customer inquiry, document or request arrives."),

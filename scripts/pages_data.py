@@ -195,55 +195,213 @@ PAGES = [
   "id": "platforms", "kind": "service", "related": ["compare", "subs"],
   "en": dict(
     slug="chatgpt-gemini-copilot-consulting",
-    title="ChatGPT, Gemini and Copilot Consulting for Small Businesses",
-    desc="Not sure which AI tool fits your small business? Independent help choosing and using ChatGPT, Gemini, Copilot or Claude in Montréal.",
-    h1="ChatGPT, Gemini and Copilot consulting",
-    intro="Most small businesses already have access to an AI assistant, or are about to. The harder part is knowing which one fits, and using it well. I help with both, without selling any platform.",
+    title="AI Platform Consulting: ChatGPT, Gemini & Copilot | Montréal",
+    desc="Get more from ChatGPT, Gemini, Copilot and Claude. Practical AI platform advice for independent professionals and small businesses in Montréal.",
+    h1="Get more from ChatGPT, Gemini, Copilot and Claude.",
+    name="ChatGPT, Gemini and Copilot consulting",
+    intro="Practical advice to help your business choose and use the right AI tools.",
     body="""
-[[FLOW]]
-<h2>Choosing the right tool</h2>
-<p>ChatGPT, Google Gemini, Microsoft Copilot and Claude overlap a lot, but they differ in how they connect to the software you use every day. A business that lives in Microsoft 365 may be served differently from one that lives in Google Workspace. I look at your real tools and tasks first.</p>
-<h2>Getting more from what you already pay for</h2>
-<p>Many teams use a small fraction of their subscription. We look at how it is used today and where it could take on recurring work, using tailored prompts and simple workflows.</p>
-<h2>Confirming what is possible</h2>
-<p>What an assistant can do varies by plan, connectors, API access and third-party services. I confirm what your subscriptions can actually do, and I explain up front when something would need an extra service or a paid API.</p>
-[[PAIRS]]
-<h2>What you keep</h2>
+<p>ChatGPT, Google Gemini, Microsoft Copilot and Claude can all help with everyday business tasks. But which one makes sense for your business? Are you using the tools you already pay for effectively? And are you getting the right value from your subscriptions?</p>
+<p>You don’t need to subscribe to every platform or become an AI expert to benefit from these tools.</p>
+<p>I help independent professionals and small businesses understand their options, choose suitable AI platforms and get more practical value from the tools they already use.</p>
+<p>The focus is on your day-to-day work, not on promoting a particular product.</p>
+<p data-cap="hide"><a class="btn" href="/#feas-check">Start with a free feasibility check</a></p>
+<h2>Which AI platform makes sense for your business?</h2>
+<p>There is no single best AI platform for every business. The right choice depends on what you need to do, the software you already use, your budget and how you prefer to work.</p>
+<p>I can help you understand and compare:</p>
+<h3>ChatGPT</h3>
+<p>Explore how ChatGPT can help with writing, research, organizing information, brainstorming, document preparation and recurring business tasks. Learn how to use it more effectively for the work you actually do.</p>
+<h3>Google Gemini</h3>
+<p>Understand how Gemini may fit your needs, including its capabilities and its relationship with the Google tools you already use. Explore practical ways to incorporate it into your everyday work.</p>
+<h3>Microsoft Copilot</h3>
+<p>Look at how Copilot could support your work, particularly if your business already relies on Microsoft 365. Understand which capabilities are relevant to your needs and what depends on your subscription or configuration.</p>
+<h3>Claude</h3>
+<p>Explore how Claude can help with writing, document analysis, research, working through complex information and other business tasks. Understand where it may complement or offer an alternative to the other platforms.</p>
+<p>The goal isn’t to declare a winner. It’s to identify which tool, or combination of tools, makes the most sense for your business.</p>
+<h2>Get more value from the subscriptions you already have</h2>
+<p>Many small businesses sign up for an AI tool, experiment with a few questions and then struggle to make it part of their regular work.</p>
+<p>There may be more value available from the subscription you already pay for.</p>
+<p>I can help you:</p>
 <ul>
-<li>Documentation in plain language, with prompts written for your specific tasks</li>
-<li>Configured workflows around your recurring tasks, with a walkthrough</li>
+<li>Identify useful capabilities you may be overlooking.</li>
+<li>Improve the instructions and prompts you use regularly.</li>
+<li>Develop reusable prompts for recurring business tasks.</li>
+<li>Organize information so AI tools can provide more relevant assistance.</li>
+<li>Understand which features are available with your current subscription.</li>
+<li>Establish practical ways to use AI consistently in your daily work.</li>
 </ul>
-<h2>Start with a conversation</h2>
-<p>A free discovery call is the first step. There is no obligation. Starting prices are on the home page, and each engagement is scoped after we talk.</p>
+<p>Sometimes the best improvement is not another tool. It’s learning how to use the one you already have.</p>
+<h2>Put AI to work on real business tasks</h2>
+<p>Rather than focusing on demonstrations or generic examples, we look at the work you actually need to get done.</p>
+<p>For example:</p>
+<ul>
+<li>Drafting and improving customer emails and responses.</li>
+<li>Preparing proposals, estimates and business documents.</li>
+<li>Summarizing information and organizing notes.</li>
+<li>Developing content for websites, newsletters and social media.</li>
+<li>Researching topics and comparing information.</li>
+<li>Creating reusable instructions for recurring administrative tasks.</li>
+</ul>
+<p>We can also look at whether a task would benefit from a repeatable workflow or a more advanced AI solution.</p>
+<p>The objective is to make AI useful in your everyday work, not to add another complicated process.</p>
+<h2>How we work together</h2>
+<ol>
+<li><strong>Understand how you work:</strong> We discuss your business, the platforms you use and the tasks where you want better results.</li>
+<li><strong>Review your options:</strong> We look at ChatGPT, Gemini, Copilot and Claude in the context of your actual needs.</li>
+<li><strong>Identify opportunities:</strong> We find practical ways to improve how you use your existing tools and identify any gaps.</li>
+<li><strong>Make recommendations:</strong> You get clear guidance on suitable platforms, subscriptions and ways of working.</li>
+<li><strong>Put improvements into practice:</strong> If you want hands-on help, we can configure tools, develop reusable prompts or move into workflow automation and AI agents.</li>
+</ol>
+<p>The scope and cost are agreed upon before any paid work begins.</p>
+<h2>Independent advice, not a platform sales pitch</h2>
+<p>I work independently and don’t represent or sell subscriptions on behalf of ChatGPT, Google, Microsoft or Anthropic.</p>
+<p>My recommendations are based on your business needs, existing software, budget and the work you want to improve.</p>
+<p>Where possible, we start with the subscriptions you already have. If another plan, platform or service would be worthwhile, I’ll explain the reasons, costs and alternatives before you make a decision.</p>
+<p>AI tools also have limitations. Their responses can be inaccurate, and different platforms have different privacy terms, capabilities and subscription restrictions. We’ll consider these factors rather than assuming that every tool is suitable for every task.</p>
+<p>You remain responsible for reviewing important information and deciding what is appropriate to use in your business.</p>
+<h2>Practical advice. Hands-on experience.</h2>
+<p>I’m Robert Simon, an independent AI consultant serving the West Island and Greater Montréal.</p>
+<p>I bring more than 25 years of technology experience, including experience at Bell Canada. I combine that background with a practical understanding of how AI tools can be used to improve everyday business work.</p>
+<p>I work directly with you to understand what you need, explain your options and help you get more from the tools you choose.</p>
+<p>Whether you’re starting with your first AI subscription or trying to get more value from tools you already use, the advice is tailored to your business.</p>
+<h2>Let’s make your AI subscriptions work harder.</h2>
+<p>You don’t need to know which platform is best or have a technical plan ready.</p>
+<p>Tell me what tools you use, what you would like to improve and where you’re getting stuck. We’ll explore what makes sense for your business.</p>
+<p data-cap="hide"><a class="btn" href="/#feas-check">Start with a free feasibility check</a></p>
+<h2>Frequently asked questions</h2>
+<h3>Which is better for a small business: ChatGPT, Gemini, Copilot or Claude?</h3>
+<p>There isn’t one best choice for everyone. Each platform has different capabilities, subscription options and ways of fitting into your existing software. The right choice depends on your tasks, budget and preferences.</p>
+<h3>Can you help if I already pay for ChatGPT, Gemini, Copilot or Claude?</h3>
+<p>Absolutely. In fact, getting more value from existing subscriptions is often the best place to start. We can look at how you’re using the tool and identify practical improvements.</p>
+<h3>Do I need paid subscriptions to use AI effectively?</h3>
+<p>Not necessarily. Free and paid plans have different capabilities and limitations. We’ll consider what you need before recommending whether an upgrade is worthwhile.</p>
+<h3>Can you help me learn how to use these platforms?</h3>
+<p>Yes. I can walk you through relevant features, help you develop better prompts and instructions, and show you how to apply the tools to your everyday business tasks.</p>
+<h3>Can you set up custom assistants or reusable AI tools?</h3>
+<p>Depending on the platform, subscription and requirements, I can help configure available features and create reusable instructions or tools. We’ll confirm what is possible before starting.</p>
+<h3>Can you help my business use more than one AI platform?</h3>
+<p>Yes. Sometimes different platforms suit different tasks. The goal is to choose a practical combination without creating unnecessary subscriptions or complexity.</p>
+<h3>Are my business documents and customer information safe to use with AI?</h3>
+<p>That depends on the platform, subscription, settings and type of information involved. We discuss privacy, data handling and appropriate safeguards before deciding what information should be used. Sensitive information should not be entered into an AI tool without confirming that its use is appropriate.</p>
+<h3>How much does platform consulting cost?</h3>
+<p>It depends on what you need help with. We’ll discuss the work, agree on the scope and confirm the cost before any paid engagement begins.</p>
+<p><strong>AI With Robert for Business</strong></p>
+<p>Practical AI advice and hands-on solutions for independent professionals and small businesses.</p>
+<p>Serving the West Island and Greater Montréal in English and French.</p>
 """,
-    faq=[("Which is best for a small business: ChatGPT, Gemini or Copilot?", "It depends on the tools your team already uses and the tasks you want help with. There is no single best choice, so it is worth comparing them against your real work before paying for more subscriptions."),
-         ("Can you help us use the AI subscription we already have?", "Yes. Many teams use only a small part of their subscription. I review how it is used and set up tailored prompts and workflows for recurring tasks.")],
+    faq=[("Which is better for a small business: ChatGPT, Gemini, Copilot or Claude?", "There isn’t one best choice for everyone. Each platform has different capabilities, subscription options and ways of fitting into your existing software. The right choice depends on your tasks, budget and preferences."),
+         ("Can you help if I already pay for ChatGPT, Gemini, Copilot or Claude?", "Absolutely. In fact, getting more value from existing subscriptions is often the best place to start. We can look at how you’re using the tool and identify practical improvements."),
+         ("Do I need paid subscriptions to use AI effectively?", "Not necessarily. Free and paid plans have different capabilities and limitations. We’ll consider what you need before recommending whether an upgrade is worthwhile."),
+         ("Can you help me learn how to use these platforms?", "Yes. I can walk you through relevant features, help you develop better prompts and instructions, and show you how to apply the tools to your everyday business tasks."),
+         ("Can you set up custom assistants or reusable AI tools?", "Depending on the platform, subscription and requirements, I can help configure available features and create reusable instructions or tools. We’ll confirm what is possible before starting."),
+         ("Can you help my business use more than one AI platform?", "Yes. Sometimes different platforms suit different tasks. The goal is to choose a practical combination without creating unnecessary subscriptions or complexity."),
+         ("Are my business documents and customer information safe to use with AI?", "That depends on the platform, subscription, settings and type of information involved. We discuss privacy, data handling and appropriate safeguards before deciding what information should be used. Sensitive information should not be entered into an AI tool without confirming that its use is appropriate."),
+         ("How much does platform consulting cost?", "It depends on what you need help with. We’ll discuss the work, agree on the scope and confirm the cost before any paid engagement begins.")],
   ),
   "fr": dict(
     slug="conseil-chatgpt-gemini-copilot",
-    title="Conseil ChatGPT, Gemini et Copilot pour petites entreprises",
-    desc="Quel outil d’IA convient à votre petite entreprise? Aide indépendante pour choisir et utiliser ChatGPT, Gemini, Copilot ou Claude à Montréal.",
-    h1="Conseil ChatGPT, Gemini et Copilot",
-    intro="La plupart des petites entreprises ont déjà accès à un assistant d’IA, ou sont sur le point de l’avoir. Le plus difficile est de savoir lequel convient et de bien s’en servir. J’aide pour les deux, sans vendre aucune plateforme.",
+    title="Conseils sur ChatGPT, Gemini et Copilot | Montréal",
+    desc="Tirez le meilleur parti de ChatGPT, Gemini, Copilot et Claude grâce à des conseils pratiques adaptés à votre entreprise.",
+    h1="Tirez le meilleur parti de ChatGPT, Gemini, Copilot et Claude.",
+    name="Conseil ChatGPT, Gemini et Copilot",
+    intro="Des conseils pratiques pour choisir et utiliser les bons outils d’IA dans votre entreprise.",
     body="""
-[[FLOW]]
-<h2>Choisir le bon outil</h2>
-<p>ChatGPT, Google Gemini, Microsoft Copilot et Claude se recoupent beaucoup, mais ils diffèrent par leur façon de se connecter aux logiciels que vous utilisez chaque jour. Une entreprise qui vit dans Microsoft 365 n’est pas forcément bien servie comme une entreprise qui vit dans Google Workspace. Je regarde d’abord vos vrais outils et vos vraies tâches.</p>
-<h2>Tirer plus de ce que vous payez déjà</h2>
-<p>Beaucoup d’équipes n’utilisent qu’une petite fraction de leur abonnement. Nous regardons comment il est utilisé aujourd’hui et où il pourrait prendre en charge du travail récurrent, à l’aide de requêtes adaptées et de flux simples.</p>
-<h2>Confirmer ce qui est possible</h2>
-<p>Ce qu’un assistant peut faire varie selon le forfait, les connecteurs, l’accès aux API et les services tiers. Je confirme ce que vos abonnements permettent réellement et j’explique dès le départ lorsqu’un service additionnel ou une API payante serait nécessaire.</p>
-[[PAIRS]]
-<h2>Ce que vous conservez</h2>
+<p>ChatGPT, Google Gemini, Microsoft Copilot et Claude peuvent tous vous aider dans vos tâches professionnelles. Mais lequel convient à votre entreprise? Utilisez-vous efficacement les outils pour lesquels vous payez déjà? Et vos abonnements vous offrent-ils réellement la valeur recherchée?</p>
+<p>Vous n’avez pas besoin de vous abonner à toutes les plateformes ni de devenir spécialiste de l’IA pour en profiter.</p>
+<p>J’aide les professionnels autonomes et les petites entreprises à comprendre leurs options, à choisir les plateformes d’IA qui leur conviennent et à tirer davantage profit des outils qu’ils utilisent déjà.</p>
+<p>L’objectif est de répondre à vos besoins quotidiens, pas de promouvoir un produit en particulier.</p>
+<p data-cap="hide"><a class="btn" href="/fr/#feas-check">Commencez par une évaluation gratuite de faisabilité</a></p>
+<h2>Quelle plateforme d’IA convient à votre entreprise?</h2>
+<p>Il n’existe pas une seule plateforme idéale pour toutes les entreprises. Le bon choix dépend de vos besoins, des logiciels que vous utilisez déjà, de votre budget et de votre façon de travailler.</p>
+<p>Je peux vous aider à comprendre et à comparer les options suivantes :</p>
+<h3>ChatGPT</h3>
+<p>Découvrez comment ChatGPT peut vous aider à rédiger, faire de la recherche, organiser des renseignements, trouver des idées, préparer des documents et accomplir des tâches professionnelles récurrentes. Apprenez à mieux l’utiliser dans votre travail quotidien.</p>
+<h3>Google Gemini</h3>
+<p>Voyez comment Gemini pourrait répondre à vos besoins, notamment en fonction de ses capacités et de son intégration avec les outils Google que vous utilisez déjà. Explorez des façons pratiques de l’intégrer à votre travail.</p>
+<h3>Microsoft Copilot</h3>
+<p>Examinez comment Copilot pourrait vous aider, particulièrement si votre entreprise utilise déjà Microsoft 365. Comprenez quelles fonctionnalités sont pertinentes pour vos besoins et lesquelles dépendent de votre abonnement ou de votre configuration.</p>
+<h3>Claude</h3>
+<p>Découvrez comment Claude peut vous aider à rédiger, analyser des documents, faire de la recherche, traiter des renseignements complexes et accomplir d’autres tâches professionnelles. Voyez comment il peut compléter les autres plateformes ou offrir une autre approche.</p>
+<p>L’objectif n’est pas de désigner un gagnant, mais de déterminer quel outil, ou quelle combinaison d’outils, convient le mieux à votre entreprise.</p>
+<h2>Tirez davantage profit de vos abonnements actuels</h2>
+<p>De nombreuses petites entreprises s’inscrivent à un outil d’IA, posent quelques questions pour l’essayer, puis ont du mal à l’intégrer à leur travail quotidien.</p>
+<p>Votre abonnement actuel vous offre peut-être déjà plus de possibilités que vous ne le pensez.</p>
+<p>Je peux vous aider à :</p>
 <ul>
-<li>De la documentation en langage clair, avec des requêtes rédigées pour vos tâches précises</li>
-<li>Des flux de travail configurés autour de vos tâches récurrentes, avec une démonstration</li>
+<li>Découvrir des fonctionnalités utiles que vous n’exploitez peut-être pas encore.</li>
+<li>Améliorer les consignes et les requêtes que vous utilisez régulièrement.</li>
+<li>Créer des requêtes réutilisables pour les tâches professionnelles récurrentes.</li>
+<li>Organiser vos renseignements pour obtenir une aide plus pertinente des outils d’IA.</li>
+<li>Comprendre les fonctionnalités comprises dans votre abonnement actuel.</li>
+<li>Trouver des façons pratiques d’utiliser l’IA régulièrement dans votre travail.</li>
 </ul>
-<h2>Commencer par une conversation</h2>
-<p>Un appel découverte gratuit est la première étape. Aucun engagement. Les prix de départ sont sur la page d’accueil, et chaque mandat est défini après notre discussion.</p>
+<p>Parfois, la meilleure amélioration ne consiste pas à ajouter un nouvel outil, mais à mieux utiliser celui que vous avez déjà.</p>
+<h2>Utilisez l’IA pour vos vraies tâches professionnelles</h2>
+<p>Plutôt que de nous concentrer sur des démonstrations ou des exemples génériques, nous examinons le travail que vous devez réellement accomplir.</p>
+<p>Par exemple :</p>
+<ul>
+<li>Rédiger et améliorer des courriels et des réponses aux clients.</li>
+<li>Préparer des propositions, des estimations et des documents professionnels.</li>
+<li>Résumer des renseignements et organiser des notes.</li>
+<li>Créer du contenu pour un site Web, une infolettre ou les médias sociaux.</li>
+<li>Faire des recherches et comparer des renseignements.</li>
+<li>Préparer des consignes réutilisables pour les tâches administratives récurrentes.</li>
+</ul>
+<p>Nous pouvons également déterminer si une tâche gagnerait à être transformée en processus réutilisable ou en solution d’IA plus avancée.</p>
+<p>L’objectif est de rendre l’IA utile dans votre travail quotidien, sans ajouter un processus compliqué.</p>
+<h2>Comment se déroule l’accompagnement?</h2>
+<ol>
+<li><strong>Comprendre votre façon de travailler :</strong> Nous discutons de votre entreprise, des plateformes que vous utilisez et des tâches pour lesquelles vous souhaitez obtenir de meilleurs résultats.</li>
+<li><strong>Examiner vos options :</strong> Nous comparons ChatGPT, Gemini, Copilot et Claude en fonction de vos besoins réels.</li>
+<li><strong>Repérer les possibilités :</strong> Nous cherchons des façons pratiques de mieux utiliser vos outils actuels et de combler les besoins non satisfaits.</li>
+<li><strong>Formuler des recommandations :</strong> Vous obtenez des conseils clairs sur les plateformes, les abonnements et les façons de travailler qui vous conviennent.</li>
+<li><strong>Mettre les améliorations en pratique :</strong> Si vous souhaitez un accompagnement concret, nous pouvons configurer des outils, créer des requêtes réutilisables ou passer à l’automatisation de processus et aux agents d’IA.</li>
+</ol>
+<p>La portée du travail et les coûts sont convenus avant le début de tout mandat payant.</p>
+<h2>Des conseils indépendants, sans parti pris pour une plateforme</h2>
+<p>Je travaille de façon indépendante et ne représente ni ne vends les abonnements de ChatGPT, Google, Microsoft ou Anthropic.</p>
+<p>Mes recommandations reposent sur les besoins de votre entreprise, les logiciels que vous utilisez déjà, votre budget et les tâches que vous souhaitez améliorer.</p>
+<p>Dans la mesure du possible, nous commençons avec vos abonnements actuels. Si un autre forfait, une autre plateforme ou un service supplémentaire peut être avantageux, je vous explique les raisons, les coûts et les autres possibilités avant que vous preniez une décision.</p>
+<p>Les outils d’IA ont aussi leurs limites. Leurs réponses peuvent être inexactes, et les plateformes n’offrent pas toutes les mêmes fonctionnalités, conditions de confidentialité ou restrictions liées aux abonnements. Nous tenons compte de ces éléments plutôt que de supposer que chaque outil convient à toutes les tâches.</p>
+<p>Vous demeurez responsable de vérifier les renseignements importants et de décider ce qui convient à votre entreprise.</p>
+<h2>Des conseils pratiques. Une expérience concrète.</h2>
+<p>Je suis Robert Simon, consultant indépendant en intelligence artificielle au service de l’Ouest-de-l’Île et du Grand Montréal.</p>
+<p>J’apporte plus de 25 ans d’expérience en technologie, notamment chez Bell Canada. Je combine cette expérience avec une approche pratique de l’utilisation de l’IA pour améliorer le travail quotidien des entreprises.</p>
+<p>Je travaille directement avec vous pour comprendre vos besoins, vous expliquer vos options et vous aider à tirer davantage profit des outils que vous choisissez.</p>
+<p>Que vous commenciez avec votre premier abonnement à un outil d’IA ou que vous souhaitiez mieux exploiter ceux que vous utilisez déjà, les conseils sont adaptés à votre entreprise.</p>
+<h2>Faisons travailler vos abonnements à leur plein potentiel.</h2>
+<p>Vous n’avez pas besoin de savoir quelle plateforme est la meilleure ni d’avoir déjà un plan technique.</p>
+<p>Parlez-moi des outils que vous utilisez, de ce que vous aimeriez améliorer et des difficultés que vous rencontrez. Nous verrons ce qui est pertinent pour votre entreprise.</p>
+<p data-cap="hide"><a class="btn" href="/fr/#feas-check">Commencez par une évaluation gratuite de faisabilité</a></p>
+<h2>Questions fréquentes</h2>
+<h3>Quelle plateforme convient le mieux à une petite entreprise : ChatGPT, Gemini, Copilot ou Claude?</h3>
+<p>Il n’y a pas de réponse universelle. Chaque plateforme possède ses propres fonctionnalités, forfaits et façons de s’intégrer à vos logiciels actuels. Le bon choix dépend de vos tâches, de votre budget et de vos préférences.</p>
+<h3>Pouvez-vous m’aider si je paie déjà pour ChatGPT, Gemini, Copilot ou Claude?</h3>
+<p>Absolument. En fait, tirer davantage profit de vos abonnements actuels est souvent le meilleur point de départ. Nous examinons votre utilisation et repérons des améliorations concrètes.</p>
+<h3>Dois-je avoir des abonnements payants pour utiliser efficacement l’IA?</h3>
+<p>Pas nécessairement. Les forfaits gratuits et payants offrent des fonctionnalités et des limites différentes. Nous examinons vos besoins avant de recommander une mise à niveau.</p>
+<h3>Pouvez-vous m’apprendre à utiliser ces plateformes?</h3>
+<p>Oui. Je peux vous montrer les fonctionnalités pertinentes, vous aider à créer de meilleures requêtes et consignes et vous expliquer comment appliquer ces outils à vos tâches professionnelles.</p>
+<h3>Pouvez-vous configurer des assistants personnalisés ou des outils d’IA réutilisables?</h3>
+<p>Selon la plateforme, l’abonnement et vos besoins, je peux vous aider à configurer les fonctionnalités disponibles et à créer des consignes ou des outils réutilisables. Nous confirmons les possibilités avant de commencer.</p>
+<h3>Pouvez-vous aider mon entreprise à utiliser plusieurs plateformes d’IA?</h3>
+<p>Oui. Certaines plateformes peuvent être mieux adaptées à certaines tâches. L’objectif est de choisir une combinaison pratique, sans multiplier inutilement les abonnements ni compliquer votre façon de travailler.</p>
+<h3>Mes documents professionnels et les renseignements de mes clients sont-ils en sécurité avec l’IA?</h3>
+<p>Cela dépend de la plateforme, de l’abonnement, des paramètres et du type de renseignements concernés. Nous discutons de la confidentialité, du traitement des données et des mesures de protection appropriées avant de décider quels renseignements peuvent être utilisés. Les renseignements sensibles ne devraient pas être transmis à un outil d’IA sans avoir confirmé que leur utilisation est appropriée.</p>
+<h3>Combien coûtent les services de consultation sur les plateformes d’IA?</h3>
+<p>Le coût dépend de l’aide dont vous avez besoin. Nous discutons du travail à effectuer, convenons de la portée du mandat et confirmons le prix avant le début de tout mandat payant.</p>
+<p><strong>AI With Robert pour entreprises</strong></p>
+<p>Des conseils pratiques et des solutions concrètes en IA pour les professionnels autonomes et les petites entreprises.</p>
+<p>Au service de l’Ouest-de-l’Île et du Grand Montréal, en français et en anglais.</p>
 """,
-    faq=[("Quel outil est le meilleur pour une petite entreprise : ChatGPT, Gemini ou Copilot?", "Cela dépend des outils que votre équipe utilise déjà et des tâches pour lesquelles vous voulez de l’aide. Il n’y a pas de meilleur choix unique : mieux vaut les comparer à votre travail réel avant de payer d’autres abonnements."),
-         ("Pouvez-vous nous aider à utiliser l’abonnement d’IA que nous avons déjà?", "Oui. Beaucoup d’équipes n’utilisent qu’une petite partie de leur abonnement. Je vérifie comment il est utilisé et je mets en place des requêtes et des flux adaptés aux tâches récurrentes.")],
+    faq=[("Quelle plateforme convient le mieux à une petite entreprise : ChatGPT, Gemini, Copilot ou Claude?", "Il n’y a pas de réponse universelle. Chaque plateforme possède ses propres fonctionnalités, forfaits et façons de s’intégrer à vos logiciels actuels. Le bon choix dépend de vos tâches, de votre budget et de vos préférences."),
+         ("Pouvez-vous m’aider si je paie déjà pour ChatGPT, Gemini, Copilot ou Claude?", "Absolument. En fait, tirer davantage profit de vos abonnements actuels est souvent le meilleur point de départ. Nous examinons votre utilisation et repérons des améliorations concrètes."),
+         ("Dois-je avoir des abonnements payants pour utiliser efficacement l’IA?", "Pas nécessairement. Les forfaits gratuits et payants offrent des fonctionnalités et des limites différentes. Nous examinons vos besoins avant de recommander une mise à niveau."),
+         ("Pouvez-vous m’apprendre à utiliser ces plateformes?", "Oui. Je peux vous montrer les fonctionnalités pertinentes, vous aider à créer de meilleures requêtes et consignes et vous expliquer comment appliquer ces outils à vos tâches professionnelles."),
+         ("Pouvez-vous configurer des assistants personnalisés ou des outils d’IA réutilisables?", "Selon la plateforme, l’abonnement et vos besoins, je peux vous aider à configurer les fonctionnalités disponibles et à créer des consignes ou des outils réutilisables. Nous confirmons les possibilités avant de commencer."),
+         ("Pouvez-vous aider mon entreprise à utiliser plusieurs plateformes d’IA?", "Oui. Certaines plateformes peuvent être mieux adaptées à certaines tâches. L’objectif est de choisir une combinaison pratique, sans multiplier inutilement les abonnements ni compliquer votre façon de travailler."),
+         ("Mes documents professionnels et les renseignements de mes clients sont-ils en sécurité avec l’IA?", "Cela dépend de la plateforme, de l’abonnement, des paramètres et du type de renseignements concernés. Nous discutons de la confidentialité, du traitement des données et des mesures de protection appropriées avant de décider quels renseignements peuvent être utilisés. Les renseignements sensibles ne devraient pas être transmis à un outil d’IA sans avoir confirmé que leur utilisation est appropriée."),
+         ("Combien coûtent les services de consultation sur les plateformes d’IA?", "Le coût dépend de l’aide dont vous avez besoin. Nous discutons du travail à effectuer, convenons de la portée du mandat et confirmons le prix avant le début de tout mandat payant.")],
   ),
  },
  {
