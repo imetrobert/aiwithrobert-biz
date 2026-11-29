@@ -30,8 +30,9 @@ The French page builder (`scripts/build_fr_page.py`, `FR_SUBS`) matches exact En
 guide pages (`scripts/build_pages.py`). It calls the public Supabase RPC `site_capacity('business')`; the owner switches the
 mode on/off and schedules it in the toolkit ("Site availability"). When on: `data-cap="hide"` elements are hidden (phone
 link, booking button, contact form, discovery box), `data-cap="wait"` buttons become "Join the waitlist", `data-cap="swap"`
-call-to-action boxes become a short notice, and the contact section shows the notice + waitlist form (RPC `join_waitlist`,
-rows read in the toolkit's Waitlist screen). Notice wording EN/FR lives inside `capacity.js` (CONFIG/COMMON). New inbound CTA
+call-to-action boxes become a short notice, and the contact section shows the notice only (the waitlist form was removed on
+2026-11-12; its builder stays in `capacity.js` but is never rendered). People join the waitlist through the free feasibility check
+(`feascheck.js` calls RPC `join_waitlist` at capacity; rows are read in the toolkit's Waitlist screen). Notice wording EN/FR lives inside `capacity.js` (CONFIG/COMMON). New inbound CTA
 or phone link on the page? Add the right `data-cap` attribute. The phone stays in JSON-LD/NAP on purpose. Tables and
 functions: `migration/site_capacity.sql` in the toolkit repo.
 

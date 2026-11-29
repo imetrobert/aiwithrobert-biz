@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 BASE = "https://biz.aiwithrobert.com"
 PERSON = "https://www.imetrobert.com/#robert-simon"
 BIZ = BASE + "/#business"
-PUBLISHED = "2026-11-10"   # first publication; never changes
+PUBLISHED = "2026-11-10"   # default first-publication date; a page can override it with "published" in pages_data.py (verified Toronto-local go-live date); never changes
 DATE = "2026-11-29"
 EMAIL = "biz@aiwithrobert.com"
 E = html.escape
@@ -134,7 +134,7 @@ def render(lang, p):
                 "audience": {"@type": "BusinessAudience", "audienceType": u["audience"]}, "inLanguage": "en-CA" if lang == "en" else "fr-CA"}
     else:
         main = {"@type": "Article", "@id": here + "#article", "headline": d["h1"], "description": d["desc"],
-                "inLanguage": "en-CA" if lang == "en" else "fr-CA", "datePublished": PUBLISHED, "dateModified": DATE,
+                "inLanguage": "en-CA" if lang == "en" else "fr-CA", "datePublished": p.get("published", PUBLISHED), "dateModified": DATE,
                 "mainEntityOfPage": here, "author": {"@id": PERSON}, "publisher": {"@id": BIZ}, "about": {"@id": BIZ}}
     graph = [main,
       {"@type": "BreadcrumbList", "itemListElement": [
@@ -189,7 +189,7 @@ def render(lang, p):
 <p><a href="{u['home']}">{u['back']}</a></p>
 </main>
 <footer><p>{u['indep']}</p><p data-cap="hide"><a href="mailto:{EMAIL}">{EMAIL}</a></p></footer>
-<script defer src="/js/capacity.js?v=88a28936"></script>
+<script defer src="/js/capacity.js?v=18e607c4"></script>
 <script defer src="/js/hits.js?v=f5526bc8"></script>
 {COPY_JS if copy_js else ''}
 </body>

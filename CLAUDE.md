@@ -15,7 +15,7 @@ headline, new service page) are in `docs/common-edits.md`: read that instead of 
 and in `js/i18n.js` (`en`), plus a `fr` entry. Check with `python3 scripts/check_content_sync.py`.
 
 Key prefixes: `nav-`, `hero-`, `stat-`, `opp-` (the "already paying for AI" section), `entity-aside`/`geo-summary`, `service1-4-`, `process-`/`step1-3-`,
-`speaking-`, `about-`/`exp-`, `contact-`/`form-`/`free-call-`/`success-`, `faq-q-`/`faq-a-`, `footer-`.
+`speaking-`, `about-`/`exp-`, `contact-` (title, subtitle, other; the old contact-form keys were removed), `faq-q-`/`faq-a-`, `footer-`.
 
 Facts repeated for SEO (update all): phone 514-250-8491, email biz@aiwithrobert.com — in `index.html`
 (meta, JSON-LD, aside blocks, contact, footer NAP), `js/i18n.js` (en + fr), `js/language.js` (title/description
