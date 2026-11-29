@@ -54,6 +54,7 @@ Dedicated pages for each service and common question, each in English and in Fre
 - AI for small Montréal clinics: dental, physio, optometry and wellness: https://biz.aiwithrobert.com/articles/ai-for-dental-physio-and-wellness-clinics-montreal/ (French: https://biz.aiwithrobert.com/fr/articles/ia-pour-cliniques-dentaires-physio-et-bien-etre-montreal/)
 - AI for small Montréal professional offices: accountants, notaries, lawyers and advisors: https://biz.aiwithrobert.com/articles/ai-for-accountants-notaries-and-professional-offices-montreal/ (French: https://biz.aiwithrobert.com/fr/articles/ia-pour-comptables-notaires-et-bureaux-professionnels-montreal/)
 - AI for Montréal real estate brokers and condo managers: https://biz.aiwithrobert.com/articles/ai-for-real-estate-brokers-and-condo-managers-montreal/ (French: https://biz.aiwithrobert.com/fr/articles/ia-pour-courtiers-immobiliers-et-gestionnaires-de-condos-montreal/)
+- AI for small business in Montréal: where to start: https://biz.aiwithrobert.com/articles/ai-for-small-business-montreal-guides/ (French: https://biz.aiwithrobert.com/fr/articles/ia-petites-entreprises-montreal-guides/)
 <!-- PAGES:END -->
 
 ## Independence

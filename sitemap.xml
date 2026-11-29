@@ -303,6 +303,26 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+
+  <url>
+    <loc>https://biz.aiwithrobert.com/articles/ai-for-small-business-montreal-guides/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://biz.aiwithrobert.com/articles/ai-for-small-business-montreal-guides/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://biz.aiwithrobert.com/fr/articles/ia-petites-entreprises-montreal-guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://biz.aiwithrobert.com/articles/ai-for-small-business-montreal-guides/"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://biz.aiwithrobert.com/fr/articles/ia-petites-entreprises-montreal-guides/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://biz.aiwithrobert.com/articles/ai-for-small-business-montreal-guides/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://biz.aiwithrobert.com/fr/articles/ia-petites-entreprises-montreal-guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://biz.aiwithrobert.com/articles/ai-for-small-business-montreal-guides/"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <!-- PAGES:END -->
 
 </urlset>
