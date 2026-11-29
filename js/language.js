@@ -85,7 +85,7 @@ function setLanguage(lang) {
     // Must stay byte-identical to FR_TITLE/FR_DESC in scripts/build_fr_page.py,
     // which bakes them into /fr/. Title <= 60 chars, description <= 155, or
     // search engines truncate them and Bing flags an SEO error.
-    document.title = 'AI with Robert pour entreprises — IA pour PME, Montréal';
+    document.title = 'AI With Robert pour entreprises — IA pour PME, Montréal';
     document.querySelector('meta[name="description"]').setAttribute('content',
       'L’IA concrète pour professionnels indépendants et petites entreprises de Montréal. Commencez par une évaluation gratuite de faisabilité.');
     document.documentElement.lang = 'fr';
@@ -93,7 +93,7 @@ function setLanguage(lang) {
     // Must stay byte-identical to the <title>/<meta name="description"> in
     // index.html's <head>. JS overwrites them on load, so any drift means
     // crawlers that render JS see different metadata than those that don't.
-    document.title = 'AI with Robert for Business — Small Business AI, Montréal';
+    document.title = 'AI With Robert for Business — Small Business AI, Montréal';
     document.querySelector('meta[name="description"]').setAttribute('content',
       'Practical AI for independent professionals and small businesses in Montréal, with documented workflows. Start with a free feasibility check.');
     document.documentElement.lang = 'en';

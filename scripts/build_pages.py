@@ -24,16 +24,16 @@ E = html.escape
 
 UI = {
  "en": dict(lang="en", home="/", tag="for Business", back="← Back to the main page", related="Related reading",
-            switch="Français", sitename="AI with Robert for Business", contact="/#contact",
+            switch="Français", sitename="AI With Robert for Business", contact="/#contact",
             cta="Want to know whether your current AI plan can do this? Start with a free feasibility check.", book="Get a free feasibility check", write="Write",
-            indep="AI with Robert for Business is an independent practice of Robert Simon. It is not affiliated with, sponsored by or endorsed by any employer, including Bell Canada.",
-            byline="By Robert Simon · Greater Montréal", home_label="AI with Robert for Business — home", bc_home="Home",
+            indep="AI With Robert for Business is an independent practice of Robert Simon. It is not affiliated with, sponsored by or endorsed by any employer, including Bell Canada.",
+            byline="By Robert Simon · Greater Montréal", home_label="AI With Robert for Business — home", bc_home="Home",
             area="Greater Montréal", area_primary="Montréal’s West End, from Côte-Saint-Luc to Pointe-Claire", audience="Independent professionals, solo business owners and small businesses of up to 20 people", kinds={"service": "Service", "article": "Article"}),
  "fr": dict(lang="fr", home="/fr/", tag="pour entreprises", back="← Retour à la page principale", related="À lire aussi",
-            switch="English", sitename="AI with Robert pour entreprises", contact="/fr/#contact",
+            switch="English", sitename="AI With Robert pour entreprises", contact="/fr/#contact",
             cta="Envie de savoir si votre forfait d’IA actuel peut le faire? Commencez par une évaluation gratuite de faisabilité.", book="Obtenir une évaluation gratuite de faisabilité", write="Écrire",
-            indep="AI with Robert pour entreprises est une pratique indépendante de Robert Simon. Elle n’est affiliée à aucun employeur, ni commanditée ou approuvée par aucun d’eux, y compris Bell Canada.",
-            byline="Par Robert Simon · Grand Montréal", home_label="AI with Robert pour entreprises — accueil", bc_home="Accueil",
+            indep="AI With Robert pour entreprises est une pratique indépendante de Robert Simon. Elle n’est affiliée à aucun employeur, ni commanditée ou approuvée par aucun d’eux, y compris Bell Canada.",
+            byline="Par Robert Simon · Grand Montréal", home_label="AI With Robert pour entreprises — accueil", bc_home="Accueil",
             area="Grand Montréal", area_primary="L’ouest de Montréal, de Côte-Saint-Luc à Pointe-Claire", audience="Professionnels autonomes, propriétaires d’entreprise en solo et petites entreprises de 20 personnes ou moins", kinds={"service": "Service", "article": "Article"}),
 }
 CSS = """*{box-sizing:border-box}body{margin:0;font:18px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#11304c;background:#fff}
@@ -175,7 +175,7 @@ def render(lang, p):
 </head>
 <body>
 <header><div class="bar">
-<a class="brand" href="{u['home']}" aria-label="{E(u['home_label'])}"><img src="/logo.PNG" alt="" width="44" height="44"><span>AI with Robert<small>{u['tag']}</small></span></a>
+<a class="brand" href="{u['home']}" aria-label="{E(u['home_label'])}"><img src="/logo.PNG" alt="" width="44" height="44"><span>AI With Robert<small>{u['tag']}</small></span></a>
 <a class="lang" href="{there}" hreflang="{other}" lang="{other}">{u['switch']}</a>
 </div></header>
 <main>
@@ -189,7 +189,7 @@ def render(lang, p):
 <p><a href="{u['home']}">{u['back']}</a></p>
 </main>
 <footer><p>{u['indep']}</p><p data-cap="hide"><a href="mailto:{EMAIL}">{EMAIL}</a></p></footer>
-<script defer src="/js/capacity.js?v=18e607c4"></script>
+<script defer src="/js/capacity.js?v=4060d069"></script>
 <script defer src="/js/hits.js?v=f5526bc8"></script>
 {COPY_JS if copy_js else ''}
 </body>
