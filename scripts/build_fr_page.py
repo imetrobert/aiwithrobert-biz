@@ -57,10 +57,10 @@ ENTRY_RE = re.compile(
 # a redirect stub. Making /fr/ a real page exposed them. check_metadata_agrees()
 # keeps these byte-identical to the copies in js/language.js.
 FR_TITLE = "AI with Robert pour entreprises — IA pour PME, Montréal"
-FR_DESC = ("L’IA concrète pour petites entreprises et cabinets de Montréal : des flux de travail documentés, bâtis autour de votre travail. Appel découverte gratuit.")
+FR_DESC = ("L’IA concrète pour professionnels indépendants et petites entreprises de Montréal. Commencez par une évaluation gratuite de faisabilité.")
 FR_KEYWORDS = ("consultant en intelligence artificielle pour PME, automatisation IA petites entreprises Montréal, intelligence artificielle PME, automatisation des processus d'affaires, formation IA entreprises, optimisation ChatGPT Gemini Copilot Claude, Loi 25 IA")
 FR_OG_TITLE = ("AI with Robert pour entreprises — Rentabilisez l’IA")
-FR_OG_DESC = ("Consultation en IA et automatisation des flux de travail pour les petites entreprises et les cabinets professionnels de Montréal. Des flux de travail documentés, bâtis autour de votre travail. Appel découverte gratuit.")
+FR_OG_DESC = ("Consultation en IA et automatisation des flux de travail pour les professionnels indépendants et les petites entreprises de Montréal. Des flux de travail documentés, bâtis autour de votre travail. Commencez par une évaluation gratuite de faisabilité.")
 
 # Strings that live outside data-i18n elements (alt text, aria-labels, skip link,
 # JSON-LD). Each (english_as_it_appears_in_index.html, french) pair must match
@@ -81,8 +81,8 @@ FR_SUBS = [
     ('"disambiguatingDescription": "The business-services branch of AI with Robert, founded by Robert Simon in Côte Saint-Luc, Quebec. Separate from AI with Robert for Seniors. Unaffiliated with any similarly named AI newsletter or online community."',
      '"disambiguatingDescription": "La branche de services aux entreprises d’AI with Robert, fondée par Robert Simon à Côte Saint-Luc (Québec). Distincte d’AI with Robert pour aînés. Sans lien avec une infolettre ou une communauté en ligne portant un nom semblable."'),
     ('"name": "AI with Robert for Business — AI Consulting and Automation for Small Businesses in Montréal"', '"name": "AI with Robert pour entreprises — Consultation et automatisation en IA pour petites entreprises à Montréal"'),
-    ('"description": "AI consulting and workflow automation for small businesses and professional practices in Montréal: documented workflows built around your work. Free discovery call. 514-250-8491."',
-     '"description": "Consultation en IA et automatisation des flux de travail pour les petites entreprises et les cabinets professionnels de Montréal : des flux de travail documentés, bâtis autour de votre travail. Appel découverte gratuit. 514-250-8491."'),
+    ('"description": "AI consulting and workflow automation for independent professionals and small businesses in Montréal: documented workflows built around your work. Start with a free feasibility check. 514-250-8491."',
+     '"description": "Consultation en IA et automatisation des flux de travail pour les professionnels indépendants et les petites entreprises de Montréal : des flux de travail documentés, bâtis autour de votre travail. Commencez par une évaluation gratuite de faisabilité. 514-250-8491."'),
     ('"description": "Review of the AI subscriptions and processes a business already has, to find and prioritize repetitive tasks, estimate time savings and outline a practical roadmap."',
      '"description": "Examen des abonnements d’IA et des processus déjà en place afin de repérer et de prioriser les tâches répétitives, d’estimer les gains de temps et de tracer une feuille de route pratique."'),
     ('"description": "Automation of recurring administrative work, such as incoming documents, quotes and proposals, customer inquiries, reports and follow-ups, using existing subscriptions and affordable tools."',
@@ -91,12 +91,25 @@ FR_SUBS = [
      '"description": "Agents IA et flux de travail à plusieurs étapes pour des tâches définies, avec approbation humaine au besoin; limité à ce que le forfait d’IA du client permet."'),
     ('"description": "Practical training for teams on the AI tools and workflows in use, including responsible use and Quebec Law 25 awareness. Practical guidance, not legal advice."',
      '"description": "Formation pratique des équipes sur les outils d’IA et les flux de travail en place, y compris l’utilisation responsable et la sensibilisation à la Loi 25 du Québec. Conseils pratiques, et non un avis juridique."'),
-    ('"audienceType": "Small businesses and professional practices of about 5–20 people"',
-     '"audienceType": "Petites entreprises et cabinets professionnels d’environ 5 à 20 personnes"'),
-    ('"name": "AI Opportunity Assessment"', '"name": "Évaluation des occasions d’IA"'),
-    ('"name": "AI Workflow Automation"', '"name": "Automatisation des flux de travail par l’IA"'),
-    ('"name": "AI Agents & Advanced Automation"', '"name": "Agents IA et automatisation avancée"'),
-    ('"name": "Practical AI Training & Enablement"', '"name": "Formation pratique et accompagnement en IA"'),
+    ('"audienceType": "Independent professionals, solo business owners and small businesses of up to 20 people"', '"audienceType": "Professionnels autonomes, propriétaires d’entreprise en solo et petites entreprises de 20 personnes ou moins"'),
+    ('"name": "Montréal’s West End, from Côte-Saint-Luc to Pointe-Claire"', '"name": "L’ouest de Montréal, de Côte-Saint-Luc à Pointe-Claire"'),
+    ('"name": "Greater Montréal"', '"name": "Grand Montréal"'),
+    ('"name": "AI consulting for small businesses in Montréal"', '"name": "Conseil en IA pour petites entreprises à Montréal"'),
+    ('"name": "ChatGPT, Gemini and Copilot consulting"', '"name": "Conseil ChatGPT, Gemini et Copilot"'),
+    ('"name": "AI workflow automation for small businesses"', '"name": "Automatisation des flux de travail par l’IA"'),
+    ('"name": "AI agents for small teams"', '"name": "Agents IA pour petites équipes"'),
+    ('"name": "Practical AI staff training"', '"name": "Formation pratique en IA pour les employés"'),
+    ('"alternateName": ["AI Opportunity Assessment"]', '"alternateName": ["Évaluation des occasions d’IA"]'),
+    ('"alternateName": ["AI Workflow Automation", "AI Workflow Setup"]', '"alternateName": ["Mise en place d’un flux de travail IA"]'),
+    ('"url": "https://biz.aiwithrobert.com/services/ai-consulting-small-business-montreal/"', '"url": "https://biz.aiwithrobert.com/fr/services/conseil-ia-petite-entreprise-montreal/"'),
+    ('"url": "https://biz.aiwithrobert.com/services/chatgpt-gemini-copilot-consulting/"', '"url": "https://biz.aiwithrobert.com/fr/services/conseil-chatgpt-gemini-copilot/"'),
+    ('"url": "https://biz.aiwithrobert.com/services/workflow-automation-small-business/"', '"url": "https://biz.aiwithrobert.com/fr/services/automatisation-flux-de-travail-ia/"'),
+    ('"url": "https://biz.aiwithrobert.com/services/ai-agents-for-small-teams/"', '"url": "https://biz.aiwithrobert.com/fr/services/agents-ia-petites-equipes/"'),
+    ('"url": "https://biz.aiwithrobert.com/services/practical-ai-staff-training/"', '"url": "https://biz.aiwithrobert.com/fr/services/formation-pratique-ia-employes/"'),
+    ('"alternateName": ["AI Agents & Advanced Automation"]', '"alternateName": ["Agents IA et automatisation avancée"]'),
+    ('"alternateName": ["Practical AI Training & Enablement", "Team Training Session"]', '"alternateName": ["Formation pratique et accompagnement en IA", "Séance de formation d’équipe"]'),
+    ('"description": "Get more value from the affordable AI subscriptions you already pay for, and find out which tool fits which task."', '"description": "Tirez plus de valeur des abonnements d’IA abordables que vous payez déjà et découvrez quel outil convient à quelle tâche."'),
+    ('"description": "Practical, hands-on AI sessions for networking groups, chambers and associations.",\n            "url": "https://biz.aiwithrobert.com/"', '"description": "Séances d’IA pratiques pour réseaux d’affaires, chambres de commerce et associations.",\n            "url": "https://biz.aiwithrobert.com/fr/"'),
     ('"name": "Speaking for Business Groups"', '"name": "Conférences pour groupes d’affaires"'),
     ('"jobTitle": "Founder, AI with Robert; AI and digital transformation consultant"', '"jobTitle": "Fondateur, AI with Robert; consultant en IA et en transformation numérique"'),
 ]

@@ -18,6 +18,21 @@
 #process .service-card { padding: 2rem; }
 .services-grid.two-col { grid-template-columns: repeat(2, 1fr); max-width: 1000px; margin-left: auto; margin-right: auto; }
 #services .services-grid { grid-template-columns: repeat(2, 1fr); max-width: 1000px; margin-left: auto; margin-right: auto; }
+/* Five service cards: the odd last card is centred under the 2-column grid; each card keeps its link at the bottom */
+#services .service-card { display: flex; flex-direction: column; }
+#services .service-card:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 1rem); }
+.service-card p.service-link { margin: auto 0 0; padding-top: 1.25rem; font-size: 1rem; font-weight: 600; }
+.service-link a { color: #1b4469; text-decoration: none; border-bottom: 1px solid #c9a227; }
+.service-link a::after { content: " \2192"; }
+.service-link a:hover, .service-link a:focus-visible { color: #0f172a; border-bottom-color: #1b4469; }
+/* Guides by industry: compact band under the service cards */
+.guides-band { max-width: 1000px; margin: 2.5rem auto 0; padding: 1.75rem 2rem; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 16px; }
+.guides-band h3 { font-size: 1.25rem; color: #0f172a; margin-bottom: 0.4rem; font-weight: 700; }
+.guides-band .guides-intro { color: #4b5563; margin-bottom: 1rem; }
+.guides-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.guides-list li { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 0.9rem 1rem; line-height: 1.4; }
+.guides-list a { color: #1b4469; font-weight: 600; text-decoration: none; }
+.guides-list a:hover, .guides-list a:focus-visible { text-decoration: underline; }
 
 .service-card {
   background: white;

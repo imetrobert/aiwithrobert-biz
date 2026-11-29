@@ -73,6 +73,8 @@
   .services-grid,
   .services-grid.two-col,
   #services .services-grid { grid-template-columns: 1fr; }
+  #services .service-card:last-child:nth-child(odd) { grid-column: auto; justify-self: stretch; width: auto; }
+  .guides-list { grid-template-columns: 1fr; }
   .pricing-grid   { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
   .about-container {

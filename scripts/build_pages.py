@@ -28,13 +28,13 @@ UI = {
             cta="Want to know whether your current AI plan can do this? Start with a free feasibility check.", book="Get a free feasibility check", write="Write",
             indep="AI with Robert for Business is an independent practice of Robert Simon. It is not affiliated with, sponsored by or endorsed by any employer, including Bell Canada.",
             byline="By Robert Simon · Greater Montréal", home_label="AI with Robert for Business — home", bc_home="Home",
-            area="Greater Montréal", audience="Small businesses and professional practices of about 5 to 20 people", kinds={"service": "Service", "article": "Article"}),
+            area="Greater Montréal", area_primary="Montréal’s West End, from Côte-Saint-Luc to Pointe-Claire", audience="Independent professionals, solo business owners and small businesses of up to 20 people", kinds={"service": "Service", "article": "Article"}),
  "fr": dict(lang="fr", home="/fr/", tag="pour entreprises", back="← Retour à la page principale", related="À lire aussi",
             switch="English", sitename="AI with Robert pour entreprises", contact="/fr/#contact",
             cta="Envie de savoir si votre forfait d’IA actuel peut le faire? Commencez par une évaluation gratuite de faisabilité.", book="Obtenir une évaluation gratuite de faisabilité", write="Écrire",
             indep="AI with Robert pour entreprises est une pratique indépendante de Robert Simon. Elle n’est affiliée à aucun employeur, ni commanditée ou approuvée par aucun d’eux, y compris Bell Canada.",
             byline="Par Robert Simon · Grand Montréal", home_label="AI with Robert pour entreprises — accueil", bc_home="Accueil",
-            area="Grand Montréal", audience="Petites entreprises et pratiques professionnelles d’environ 5 à 20 personnes", kinds={"service": "Service", "article": "Article"}),
+            area="Grand Montréal", area_primary="L’ouest de Montréal, de Côte-Saint-Luc à Pointe-Claire", audience="Professionnels autonomes, propriétaires d’entreprise en solo et petites entreprises de 20 personnes ou moins", kinds={"service": "Service", "article": "Article"}),
 }
 CSS = """*{box-sizing:border-box}body{margin:0;font:18px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#11304c;background:#fff}
 a{color:#8a6d0b}header{background:#fbf6e3;border-bottom:1px solid #eadfae}.bar{max-width:46rem;margin:0 auto;padding:.7rem 1.1rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
@@ -130,8 +130,8 @@ def render(lang, p):
     faq = [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": t}} for q, t in d["faq"]]
     if p["kind"] == "service":
         main = {"@type": "Service", "@id": here + "#service", "name": d.get("name", d["h1"]), "description": d["desc"], "url": here,
-                "provider": {"@id": BIZ}, "areaServed": {"@type": "AdministrativeArea", "name": u["area"]},
-                "audience": {"@type": "Audience", "audienceType": u["audience"]}, "inLanguage": "en-CA" if lang == "en" else "fr-CA"}
+                "provider": {"@id": BIZ}, "areaServed": [{"@type": "Place", "name": u["area_primary"]}, {"@type": "AdministrativeArea", "name": u["area"]}],
+                "audience": {"@type": "BusinessAudience", "audienceType": u["audience"]}, "inLanguage": "en-CA" if lang == "en" else "fr-CA"}
     else:
         main = {"@type": "Article", "@id": here + "#article", "headline": d["h1"], "description": d["desc"],
                 "inLanguage": "en-CA" if lang == "en" else "fr-CA", "datePublished": PUBLISHED, "dateModified": DATE,
@@ -189,7 +189,7 @@ def render(lang, p):
 <p><a href="{u['home']}">{u['back']}</a></p>
 </main>
 <footer><p>{u['indep']}</p><p data-cap="hide"><a href="mailto:{EMAIL}">{EMAIL}</a></p></footer>
-<script defer src="/js/capacity.js?v=c11c001a"></script>
+<script defer src="/js/capacity.js?v=88a28936"></script>
 <script defer src="/js/hits.js?v=f5526bc8"></script>
 {COPY_JS if copy_js else ''}
 </body>
