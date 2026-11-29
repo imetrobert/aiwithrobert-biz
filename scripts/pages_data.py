@@ -118,59 +118,259 @@ PAGES = [
   "id": "automation", "kind": "service", "related": ["agents", "consulting"],
   "en": dict(
     slug="workflow-automation-small-business",
-    title="AI Workflow Automation for Small Businesses in Montréal",
-    desc="Turn repetitive tasks into documented AI workflows: incoming documents, quotes, customer inquiries and recurring reports for small Montréal teams.",
-    h1="AI workflow automation for small businesses",
-    intro="Workflow automation turns what AI can do into processes that run the same way every week. The goal is simple: less time on repetitive tasks, with a human still in charge.",
+    title="AI Workflow Automation for Small Businesses | Montréal",
+    desc="Simplify repetitive business tasks with practical AI workflows. Get hands-on help from an independent Montréal AI consultant.",
+    h1="Stop repeating the same administrative work every week.",
+    name="AI workflow automation for small businesses",
+    intro="Turn everyday tasks into practical AI-assisted workflows.",
     body="""
-[[FLOW]]
-<h2>Examples of what can be automated</h2>
+<p>Do you find yourself answering the same customer questions, preparing similar emails, chasing documents or updating spreadsheets over and over?</p>
+<p>These tasks may seem small individually, but they take time away from running your business.</p>
+<p>I help independent professionals and small businesses identify repetitive work and turn it into practical, documented workflows using AI and automation.</p>
+<p>The goal isn’t to automate everything. It’s to make the right tasks easier, faster and more consistent.</p>
+<p>Let’s find the repetitive work your business could stop doing manually.</p>
+<p data-cap="hide"><a class="btn" href="/#feas-check">Start with a free feasibility check</a></p>
+<h2>What could you automate?</h2>
+<p>Most businesses have recurring tasks that follow a familiar pattern. These are often good places to start.</p>
+<h3>Customer inquiries and follow-ups</h3>
+<p>Spend less time preparing similar responses and following up manually.</p>
 <ul>
-<li>Processing incoming documents, forms and emails</li>
-<li>Preparing quotes and proposals from your own templates</li>
-<li>Sorting customer inquiries and automating follow-ups</li>
-<li>Building recurring reports and consolidating information</li>
+<li>Organize incoming customer inquiries.</li>
+<li>Prepare responses using your business information.</li>
+<li>Draft follow-up messages.</li>
+<li>Help ensure requests don’t get overlooked.</li>
 </ul>
-<p>These are illustrations, not limits. We start from your processes.</p>
-<h2>How it is done</h2>
-<p>I design solutions around your existing subscriptions and what your plan can do, then set up the workflows with human approval wherever it matters.</p>
-<h2>What you keep</h2>
-<p>Every workflow comes with documentation and a walkthrough, so you and your team can keep using it, adjust it and rely on it without me.</p>
-<h2>Honest about fit</h2>
-<p>Not every task is worth automating. I tell you plainly when a simple prompt or a checklist is enough, and what your plan can and cannot do before you commit.</p>
-<h2>Start with a discovery call</h2>
-<p>We look at the tasks that eat your time and decide together whether automation fits. Scope and final price are agreed up front; starting prices are on the home page.</p>
+<h3>Quotes, estimates and proposals</h3>
+<p>Reduce the repetitive work involved in preparing customer documents.</p>
+<ul>
+<li>Organize information collected during customer conversations.</li>
+<li>Turn notes into structured quote or proposal drafts.</li>
+<li>Reuse consistent templates.</li>
+<li>Prepare information for your review before sending.</li>
+</ul>
+<h3>Documents and administration</h3>
+<p>Make recurring paperwork easier to manage.</p>
+<ul>
+<li>Extract and organize information from documents.</li>
+<li>Prepare summaries and structured records.</li>
+<li>Draft routine correspondence.</li>
+<li>Organize information for recurring reports.</li>
+</ul>
+<h3>Appointments, reminders and updates</h3>
+<p>Make routine communications less time-consuming.</p>
+<ul>
+<li>Prepare appointment reminders.</li>
+<li>Draft customer status updates.</li>
+<li>Create follow-up checklists.</li>
+<li>Organize information needed for regular communications.</li>
+</ul>
+<p>The right solution depends on your existing tools, the task itself and how much human review is required.</p>
+<h2>From repetitive task to reusable workflow</h2>
+<p>I don’t start by recommending software. I start by understanding how you currently work.</p>
+[[FLOW]]
+<h3>1. Understand the task</h3>
+<p>We look at a recurring activity, how you handle it today, where the time goes and what makes it frustrating.</p>
+<h3>2. Identify the opportunity</h3>
+<p>I assess whether AI, automation or a simpler improvement is the right answer. Sometimes the best solution doesn’t require AI at all.</p>
+<h3>3. Build the workflow</h3>
+<p>I configure a practical solution using suitable tools, starting with the subscriptions and software you already have wherever possible.</p>
+<h3>4. Test it together</h3>
+<p>We work through realistic examples, check the results and make adjustments. You remain involved in decisions that require your judgment or approval.</p>
+<h3>5. Document and hand it over</h3>
+<p>You receive a clear explanation of how the workflow operates, how to use it and what to do when something needs attention.</p>
+<h2>What you receive</h2>
+<p>Every engagement is scoped around the task we’re trying to improve.</p>
+<p>Depending on the project, deliverables can include:</p>
+<ul>
+<li>An assessment of the existing process.</li>
+<li>A configured AI-assisted workflow or automation.</li>
+<li>Reusable prompts, templates or instructions.</li>
+<li>Human review and approval steps where appropriate.</li>
+<li>Testing using representative examples.</li>
+<li>Documentation and a practical walkthrough.</li>
+</ul>
+<p>The result should be something you can actually use, not just a demonstration.</p>
+<h2>Start with the tools you already have</h2>
+<p>You may already have access to useful AI capabilities through subscriptions such as ChatGPT, Gemini, Microsoft Copilot or Claude.</p>
+<p>Where practical, I look for ways to get more value from what you’re already paying for before recommending additional software.</p>
+<p>Some workflows can be built with existing subscriptions. Others may require additional tools, integrations or paid services. I’ll explain those requirements and any associated costs before we proceed.</p>
+<p>I work independently and am not tied to a particular AI platform.</p>
+<h2>Practical, responsible automation</h2>
+<p>Automation should make work easier without creating unnecessary risks.</p>
+<p>Depending on the workflow, we can incorporate:</p>
+<ul>
+<li>Human review before important messages are sent.</li>
+<li>Approval before information is changed or shared.</li>
+<li>Appropriate access permissions.</li>
+<li>Clear handling of errors and exceptions.</li>
+<li>Privacy-conscious treatment of business and customer information.</li>
+</ul>
+<p>AI outputs can be inaccurate. Important information should be checked, particularly when it affects customers, finances or business decisions.</p>
+<h2>A practical example</h2>
+<p>Imagine a small property management business receiving similar maintenance requests every day.</p>
+<p>Today, someone reads each email, identifies the property and issue, copies information into a spreadsheet and prepares a response.</p>
+<p>A suitable workflow could help organize the incoming information, identify missing details, prepare a draft response and create a structured record for review.</p>
+<p>The property manager still decides what happens next. The repetitive preparation work becomes easier to manage.</p>
+<p>That’s the kind of practical improvement worth exploring.</p>
+<h2>Let’s identify a task worth improving.</h2>
+<p>You don’t need a detailed technical plan or a big AI project to get started.</p>
+<p>Tell me about one task that takes up too much of your time. We’ll look at how you handle it today, whether it can be improved and what a practical solution might involve.</p>
+<p>We’ll agree on the scope and cost before any implementation begins.</p>
+<p><strong>AI With Robert for Business</strong></p>
+<p>Practical AI advice and hands-on solutions for independent professionals and small businesses.</p>
+<p>Serving the West Island and Greater Montréal in English and French.</p>
+<p data-cap="hide"><a class="btn" href="/#feas-check">Start with a free feasibility check</a></p>
+<h2>Frequently asked questions</h2>
+<h3>Do I need technical knowledge to use an automated workflow?</h3>
+<p>No. The solution should be designed around the way you work. I’ll explain how to use it and provide documentation so you aren’t left figuring things out on your own.</p>
+<h3>Do I need to buy additional AI software?</h3>
+<p>Not necessarily. I first look at the tools and subscriptions you already use. If additional software is needed, I’ll explain why and identify any associated costs before proceeding.</p>
+<h3>Can you automate an entire business process?</h3>
+<p>Some processes can be automated extensively, while others need people involved at important decision points. We’ll determine what is appropriate for your particular task.</p>
+<h3>Will AI send messages or make decisions without my approval?</h3>
+<p>Not unless that is specifically agreed upon and appropriate for the workflow. Human review and approval can be built into the process.</p>
+<h3>How much does workflow automation cost?</h3>
+<p>It depends on the task, complexity, tools and amount of setup required. We agree on the scope and price before work begins.</p>
+<h3>Can you work with my existing software?</h3>
+<p>Often, yes. We’ll review the tools you currently use and determine what can connect or work together. Some integrations may have technical or subscription limitations.</p>
+<h3>What happens after the workflow is built?</h3>
+<p>I’ll walk you through how it works and provide documentation. Any ongoing maintenance or additional work can be discussed separately.</p>
 """,
-    faq=[("What business tasks can AI automate?", "Common examples are processing incoming documents and emails, preparing quotes from templates, sorting customer inquiries with follow-ups, and building recurring reports. The right candidates depend on your own processes."),
-         ("Will I keep control of an automated workflow?", "Yes. Human approval is built in wherever it matters, and every workflow comes with documentation and a walkthrough so your team can use and adjust it.")],
+    faq=[("Do I need technical knowledge to use an automated workflow?", "No. The solution should be designed around the way you work. I’ll explain how to use it and provide documentation so you aren’t left figuring things out on your own."),
+         ("Do I need to buy additional AI software?", "Not necessarily. I first look at the tools and subscriptions you already use. If additional software is needed, I’ll explain why and identify any associated costs before proceeding."),
+         ("Can you automate an entire business process?", "Some processes can be automated extensively, while others need people involved at important decision points. We’ll determine what is appropriate for your particular task."),
+         ("Will AI send messages or make decisions without my approval?", "Not unless that is specifically agreed upon and appropriate for the workflow. Human review and approval can be built into the process."),
+         ("How much does workflow automation cost?", "It depends on the task, complexity, tools and amount of setup required. We agree on the scope and price before work begins."),
+         ("Can you work with my existing software?", "Often, yes. We’ll review the tools you currently use and determine what can connect or work together. Some integrations may have technical or subscription limitations."),
+         ("What happens after the workflow is built?", "I’ll walk you through how it works and provide documentation. Any ongoing maintenance or additional work can be discussed separately.")],
   ),
   "fr": dict(
     slug="automatisation-flux-de-travail-ia",
-    title="Automatisation des flux de travail par l’IA à Montréal",
-    desc="Transformez les tâches répétitives en flux de travail documentés : documents entrants, soumissions, demandes de clients et rapports pour petites équipes.",
-    h1="Automatisation des flux de travail par l’IA",
-    intro="L’automatisation des flux de travail transforme ce que l’IA peut faire en processus qui se déroulent de la même façon chaque semaine. L’objectif est simple : moins de temps sur les tâches répétitives, avec un humain toujours aux commandes.",
+    title="Automatisation des tâches avec l’IA | Petites entreprises",
+    desc="Simplifiez vos tâches répétitives grâce à l’IA. Profitez d’un accompagnement pratique en automatisation pour votre petite entreprise.",
+    h1="Arrêtez de refaire les mêmes tâches administratives chaque semaine.",
+    name="Automatisation des flux de travail par l’IA",
+    intro="Transformez vos tâches répétitives en processus pratiques avec l’aide de l’IA.",
     body="""
-[[FLOW]]
-<h2>Exemples de tâches automatisables</h2>
+<p>Vous répondez souvent aux mêmes questions de clients? Vous préparez des courriels semblables, faites des suivis, rassemblez des documents ou mettez à jour des feuilles de calcul encore et encore?</p>
+<p>Ces petites tâches peuvent finir par prendre beaucoup de temps, au détriment des activités importantes de votre entreprise.</p>
+<p>J’aide les professionnels autonomes et les petites entreprises à repérer les tâches répétitives et à les transformer en processus pratiques et documentés, avec l’aide de l’IA et de l’automatisation.</p>
+<p>Le but n’est pas de tout automatiser. C’est de simplifier les bonnes tâches et de rendre le travail plus efficace et plus constant.</p>
+<p>Voyons quelles tâches votre entreprise pourrait simplifier.</p>
+<p data-cap="hide"><a class="btn" href="/fr/#feas-check">Commencez par une évaluation gratuite de faisabilité</a></p>
+<h2>Quelles tâches pourriez-vous automatiser?</h2>
+<p>Dans la plupart des entreprises, certaines tâches reviennent régulièrement et suivent toujours à peu près les mêmes étapes. C’est souvent là qu’il est intéressant de commencer.</p>
+<h3>Questions des clients et suivis</h3>
+<p>Passez moins de temps à préparer des réponses semblables et à faire les suivis manuellement.</p>
 <ul>
-<li>Traiter les documents, formulaires et courriels entrants</li>
-<li>Préparer des soumissions et des propositions à partir de vos propres modèles</li>
-<li>Trier les demandes de clients et automatiser les suivis</li>
-<li>Produire des rapports récurrents et regrouper l’information</li>
+<li>Organiser les demandes reçues des clients.</li>
+<li>Préparer des réponses à partir des renseignements de votre entreprise.</li>
+<li>Rédiger des messages de suivi.</li>
+<li>Aider à ne pas oublier certaines demandes.</li>
 </ul>
-<p>Ces exemples illustrent des cas possibles, ils n’en marquent pas la limite. Nous partons de vos processus.</p>
-<h2>Comment procéder</h2>
-<p>Je conçois des solutions à partir de vos abonnements existants et de ce que votre forfait permet, puis je mets en place les flux avec une approbation humaine là où c’est important.</p>
-<h2>Ce que vous conservez</h2>
-<p>Chaque flux est accompagné de documentation et d’une démonstration, pour que vous et votre équipe puissiez continuer à l’utiliser, l’ajuster et vous y fier sans moi.</p>
-<h2>Honnête sur la pertinence</h2>
-<p>Toutes les tâches ne valent pas la peine d’être automatisées. Je vous dis franchement quand une simple requête ou une liste de vérification suffit, et ce que votre forfait permet ou non avant que vous vous engagiez.</p>
-<h2>Commencer par un appel découverte</h2>
-<p>Nous examinons les tâches qui vous font perdre du temps et décidons ensemble si l’automatisation convient. L’ampleur et le prix final sont convenus à l’avance; les prix de départ sont sur la page d’accueil.</p>
+<h3>Soumissions, estimations et propositions</h3>
+<p>Réduisez le travail répétitif nécessaire à la préparation de documents pour vos clients.</p>
+<ul>
+<li>Organiser les renseignements recueillis lors des échanges avec les clients.</li>
+<li>Transformer des notes en brouillons structurés de soumissions ou de propositions.</li>
+<li>Réutiliser des modèles cohérents.</li>
+<li>Préparer les renseignements pour votre vérification avant l’envoi.</li>
+</ul>
+<h3>Documents et administration</h3>
+<p>Simplifiez la gestion des tâches administratives récurrentes.</p>
+<ul>
+<li>Extraire et organiser des renseignements provenant de documents.</li>
+<li>Préparer des résumés et des dossiers structurés.</li>
+<li>Rédiger des communications courantes.</li>
+<li>Organiser les renseignements nécessaires aux rapports périodiques.</li>
+</ul>
+<h3>Rendez-vous, rappels et mises à jour</h3>
+<p>Consacrez moins de temps aux communications de routine.</p>
+<ul>
+<li>Préparer des rappels de rendez-vous.</li>
+<li>Rédiger des mises à jour destinées aux clients.</li>
+<li>Créer des listes de suivi.</li>
+<li>Organiser les renseignements nécessaires aux communications régulières.</li>
+</ul>
+<p>La bonne solution dépend de vos outils actuels, de la tâche à accomplir et du niveau de vérification humaine nécessaire.</p>
+<h2>D’une tâche répétitive à un processus réutilisable</h2>
+<p>Je ne commence pas par vous recommander un logiciel. Je commence par comprendre votre façon de travailler.</p>
+[[FLOW]]
+<h3>1. Comprendre la tâche</h3>
+<p>Nous examinons une activité récurrente, la façon dont vous la gérez aujourd’hui, le temps qu’elle demande et ce qui la rend fastidieuse.</p>
+<h3>2. Repérer les possibilités</h3>
+<p>J’évalue si l’IA, l’automatisation ou une simple amélioration du processus constitue la meilleure solution. Parfois, l’IA n’est même pas nécessaire.</p>
+<h3>3. Mettre en place le processus</h3>
+<p>Je configure une solution pratique à l’aide des outils appropriés, en privilégiant autant que possible les abonnements et logiciels que vous utilisez déjà.</p>
+<h3>4. Faire des essais ensemble</h3>
+<p>Nous travaillons avec des exemples concrets, vérifions les résultats et apportons les ajustements nécessaires. Vous gardez le contrôle des décisions qui nécessitent votre jugement ou votre approbation.</p>
+<h3>5. Documenter et vous montrer comment l’utiliser</h3>
+<p>Vous recevez des explications claires sur le fonctionnement du processus, son utilisation et les mesures à prendre lorsqu’une situation demande votre attention.</p>
+<h2>Ce que vous recevez</h2>
+<p>Chaque mandat est défini en fonction de la tâche que nous voulons améliorer.</p>
+<p>Selon le projet, les livrables peuvent comprendre :</p>
+<ul>
+<li>Une évaluation du processus actuel.</li>
+<li>Un processus assisté par l’IA ou une automatisation configurée.</li>
+<li>Des consignes, modèles ou instructions réutilisables.</li>
+<li>Des étapes de vérification et d’approbation humaine, lorsque nécessaire.</li>
+<li>Des essais à partir d’exemples représentatifs.</li>
+<li>De la documentation et une démonstration pratique.</li>
+</ul>
+<p>Le résultat doit être une solution que vous pouvez réellement utiliser, et non une simple démonstration.</p>
+<h2>Commencez avec les outils que vous utilisez déjà</h2>
+<p>Vous avez peut-être déjà accès à des fonctions d’IA utiles grâce à des abonnements comme ChatGPT, Gemini, Microsoft Copilot ou Claude.</p>
+<p>Lorsque c’est possible, je cherche d’abord à tirer davantage de valeur des outils que vous payez déjà, avant de recommander de nouveaux logiciels.</p>
+<p>Certains processus peuvent être réalisés avec vos abonnements actuels. D’autres peuvent nécessiter des outils supplémentaires, des intégrations ou des services payants. Je vous expliquerai les besoins et les coûts éventuels avant de commencer.</p>
+<p>Je travaille de façon indépendante et ne suis affilié à aucune plateforme d’IA en particulier.</p>
+<h2>Une automatisation pratique et responsable</h2>
+<p>L’automatisation doit simplifier le travail sans créer de risques inutiles.</p>
+<p>Selon le processus, nous pouvons prévoir :</p>
+<ul>
+<li>Une vérification humaine avant l’envoi de communications importantes.</li>
+<li>Une approbation avant de modifier ou de partager des renseignements.</li>
+<li>Des permissions d’accès appropriées.</li>
+<li>Une gestion claire des erreurs et des situations inhabituelles.</li>
+<li>Une attention particulière à la confidentialité des renseignements de l’entreprise et de ses clients.</li>
+</ul>
+<p>Les résultats produits par l’IA peuvent contenir des erreurs. Les renseignements importants doivent être vérifiés, particulièrement lorsqu’ils touchent les clients, les finances ou les décisions d’affaires.</p>
+<h2>Un exemple concret</h2>
+<p>Imaginez une petite entreprise de gestion immobilière qui reçoit chaque jour des demandes d’entretien semblables.</p>
+<p>Aujourd’hui, une personne doit lire chaque courriel, identifier l’immeuble et le problème, copier les renseignements dans un tableau et préparer une réponse.</p>
+<p>Un processus adapté pourrait organiser les renseignements reçus, repérer les informations manquantes, préparer un brouillon de réponse et créer une fiche structurée à vérifier.</p>
+<p>Le gestionnaire immobilier conserve le contrôle de la suite des opérations. Le travail répétitif de préparation devient simplement plus facile à gérer.</p>
+<p>C’est le genre d’amélioration pratique qui mérite d’être explorée.</p>
+<h2>Voyons quelle tâche pourrait être simplifiée.</h2>
+<p>Vous n’avez pas besoin d’un plan technique détaillé ni d’un grand projet d’IA pour commencer.</p>
+<p>Parlez-moi simplement d’une tâche qui vous prend trop de temps. Nous examinerons votre façon de faire actuelle, les améliorations possibles et ce qu’une solution pratique pourrait nécessiter.</p>
+<p>La portée et le coût du mandat seront convenus avant le début des travaux.</p>
+<p><strong>AI With Robert pour entreprises</strong></p>
+<p>Des conseils pratiques et des solutions concrètes en IA pour les professionnels autonomes et les petites entreprises.</p>
+<p>Au service de l’Ouest-de-l’Île et du Grand Montréal, en français et en anglais.</p>
+<p data-cap="hide"><a class="btn" href="/fr/#feas-check">Commencez par une évaluation gratuite de faisabilité</a></p>
+<h2>Questions fréquentes</h2>
+<h3>Dois-je avoir des connaissances techniques pour utiliser un processus automatisé?</h3>
+<p>Non. La solution doit être conçue en fonction de votre façon de travailler. Je vous expliquerai comment l’utiliser et vous fournirai de la documentation pour que vous ne soyez pas laissé à vous débrouiller seul.</p>
+<h3>Dois-je acheter de nouveaux logiciels d’IA?</h3>
+<p>Pas nécessairement. Je commence par examiner les outils et les abonnements que vous utilisez déjà. Si un logiciel supplémentaire est nécessaire, je vous expliquerai pourquoi et quels coûts peuvent s’appliquer avant de poursuivre.</p>
+<h3>Pouvez-vous automatiser un processus d’affaires au complet?</h3>
+<p>Certains processus peuvent être largement automatisés, tandis que d’autres nécessitent l’intervention d’une personne à certaines étapes importantes. Nous déterminerons ce qui convient à votre situation.</p>
+<h3>L’IA peut-elle envoyer des messages ou prendre des décisions sans mon approbation?</h3>
+<p>Pas à moins que cela ait été expressément convenu et que ce soit approprié pour le processus. Des étapes de vérification et d’approbation humaine peuvent être intégrées.</p>
+<h3>Combien coûte un projet d’automatisation?</h3>
+<p>Le coût dépend de la tâche, de sa complexité, des outils nécessaires et du travail de configuration. La portée et le prix sont convenus avant le début du mandat.</p>
+<h3>Pouvez-vous travailler avec les logiciels que j’utilise déjà?</h3>
+<p>Souvent, oui. Nous examinerons vos outils actuels pour déterminer lesquels peuvent être connectés ou utilisés ensemble. Certaines intégrations peuvent toutefois avoir des limites techniques ou nécessiter des abonnements particuliers.</p>
+<h3>Que se passe-t-il une fois le processus mis en place?</h3>
+<p>Je vous montrerai comment il fonctionne et vous remettrai de la documentation. Tout entretien continu ou travail supplémentaire pourra être discuté séparément.</p>
 """,
-    faq=[("Quelles tâches d’entreprise l’IA peut-elle automatiser?", "Parmi les exemples courants : le traitement des documents et courriels entrants, la préparation de soumissions à partir de modèles, le tri des demandes de clients avec suivis, et les rapports récurrents. Les bonnes candidates dépendent de vos propres processus."),
-         ("Garderai-je le contrôle d’un flux automatisé?", "Oui. Une approbation humaine est intégrée là où c’est important, et chaque flux est accompagné de documentation et d’une démonstration pour que votre équipe puisse l’utiliser et l’ajuster.")],
+    faq=[("Dois-je avoir des connaissances techniques pour utiliser un processus automatisé?", "Non. La solution doit être conçue en fonction de votre façon de travailler. Je vous expliquerai comment l’utiliser et vous fournirai de la documentation pour que vous ne soyez pas laissé à vous débrouiller seul."),
+         ("Dois-je acheter de nouveaux logiciels d’IA?", "Pas nécessairement. Je commence par examiner les outils et les abonnements que vous utilisez déjà. Si un logiciel supplémentaire est nécessaire, je vous expliquerai pourquoi et quels coûts peuvent s’appliquer avant de poursuivre."),
+         ("Pouvez-vous automatiser un processus d’affaires au complet?", "Certains processus peuvent être largement automatisés, tandis que d’autres nécessitent l’intervention d’une personne à certaines étapes importantes. Nous déterminerons ce qui convient à votre situation."),
+         ("L’IA peut-elle envoyer des messages ou prendre des décisions sans mon approbation?", "Pas à moins que cela ait été expressément convenu et que ce soit approprié pour le processus. Des étapes de vérification et d’approbation humaine peuvent être intégrées."),
+         ("Combien coûte un projet d’automatisation?", "Le coût dépend de la tâche, de sa complexité, des outils nécessaires et du travail de configuration. La portée et le prix sont convenus avant le début du mandat."),
+         ("Pouvez-vous travailler avec les logiciels que j’utilise déjà?", "Souvent, oui. Nous examinerons vos outils actuels pour déterminer lesquels peuvent être connectés ou utilisés ensemble. Certaines intégrations peuvent toutefois avoir des limites techniques ou nécessiter des abonnements particuliers."),
+         ("Que se passe-t-il une fois le processus mis en place?", "Je vous montrerai comment il fonctionne et vous remettrai de la documentation. Tout entretien continu ou travail supplémentaire pourra être discuté séparément.")],
   ),
  },
  {
