@@ -1195,7 +1195,7 @@ PAGES = [
  },
 
  {
-  "id": "feasibility", "kind": "article", "related": ["consulting", "subs"],
+  "id": "feasibility", "kind": "article", "published": "2026-11-24", "related": ["consulting", "subs"],
   "en": dict(
     slug="free-ai-feasibility-check-small-business",
     title="Free AI Feasibility Check for a Small Business in Canada",
@@ -1264,7 +1264,7 @@ PAGES = [
   ),
  },
  {
-  "id": "briefing", "kind": "article", "related": ["subs", "compare"],
+  "id": "briefing", "kind": "article", "published": "2026-11-24", "related": ["subs", "compare"],
   "en": dict(
     slug="monthly-ai-briefing-small-canadian-businesses",
     title="A Monthly AI Briefing for Small Canadian Businesses",
@@ -1328,7 +1328,7 @@ PAGES = [
  },
 
  {
-  "id": "law25", "kind": "article", "related": ["training", "subs", "clinics", "offices", "realestate", "montreal"],
+  "id": "law25", "kind": "article", "published": "2026-11-28", "related": ["training", "subs", "clinics", "offices", "realestate", "montreal"],
   "en": dict(
     slug="what-not-to-paste-into-ai-quebec-law-25",
     title="What Not to Paste into AI: A Quebec Small-Business Guide to Law 25",
@@ -1425,7 +1425,7 @@ PAGES = [
   ),
  },
  {
-  "id": "clinics", "kind": "article", "related": ["law25", "training", "subs", "montreal"],
+  "id": "clinics", "kind": "article", "published": "2026-11-28", "related": ["law25", "training", "subs", "montreal"],
   "en": dict(
     slug="ai-for-dental-physio-and-wellness-clinics-montreal",
     title="AI for Montréal Clinics: Dental, Physio and Wellness Offices",
@@ -1524,7 +1524,7 @@ PAGES = [
   ),
  },
  {
-  "id": "offices", "kind": "article", "related": ["law25", "training", "subs", "montreal"],
+  "id": "offices", "kind": "article", "published": "2026-11-28", "related": ["law25", "training", "subs", "montreal"],
   "en": dict(
     slug="ai-for-accountants-notaries-and-professional-offices-montreal",
     title="AI for Montréal Accountants, Notaries and Professional Offices",
@@ -1623,7 +1623,7 @@ PAGES = [
   ),
  },
  {
-  "id": "realestate", "kind": "article", "related": ["law25", "training", "subs", "montreal"],
+  "id": "realestate", "kind": "article", "published": "2026-11-28", "related": ["law25", "training", "subs", "montreal"],
   "en": dict(
     slug="ai-for-real-estate-brokers-and-condo-managers-montreal",
     title="AI for Montréal Real Estate Brokers and Condo Managers",
@@ -1724,7 +1724,7 @@ PAGES = [
   ),
  },
  {
-  "id": "montreal", "kind": "article", "related": ["clinics", "offices", "realestate", "law25", "feasibility", "subs"],
+  "id": "montreal", "kind": "article", "published": "2026-11-29", "related": ["clinics", "offices", "realestate", "law25", "feasibility", "subs"],
   "en": dict(
     slug="ai-for-small-business-montreal-guides",
     title="AI for Small Business in Montréal: Guides by Industry and Where to Start",
@@ -1767,7 +1767,7 @@ PAGES = [
   "fr": dict(
     slug="ia-petites-entreprises-montreal-guides",
     title="L’IA pour les petites entreprises de Montréal : guides par secteur et par où commencer",
-    desc="Plan des guides pratiques sur l’IA pour les petites entreprises de Montréal : cliniques, bureaux professionnels, immobilier et condos, Loi 25 et évaluation de faisabilité.",
+    desc="Plan des guides pratiques en IA pour les petites entreprises de Montréal : cliniques, bureaux professionnels, immobilier et copropriétés, Loi 25 et évaluation de faisabilité.",
     h1="L’IA pour les petites entreprises de Montréal : par où commencer",
     intro="La plupart des petites entreprises de Montréal paient déjà pour un outil d’IA comme ChatGPT, Gemini ou Copilot et s’en servent surtout pour peaufiner des courriels. Cette page rassemble les guides de ce site pour que vous trouviez celui qui correspond à votre entreprise, en français ou en anglais.",
     body="""
@@ -1782,7 +1782,7 @@ PAGES = [
 <ul>
 <li><a href="/fr/articles/ia-pour-cliniques-dentaires-physio-et-bien-etre-montreal/">Cliniques</a> : dentisterie, physiothérapie, optométrie et bien-être.</li>
 <li><a href="/fr/articles/ia-pour-comptables-notaires-et-bureaux-professionnels-montreal/">Bureaux professionnels</a> : comptables, teneurs de livres, notaires, avocats et conseillers.</li>
-<li><a href="/fr/articles/ia-pour-courtiers-immobiliers-et-gestionnaires-de-condos-montreal/">Immobilier et gestionnaires de condos</a> : courtiers, gestionnaires d’immeubles et administrateurs.</li>
+<li><a href="/fr/articles/ia-pour-courtiers-immobiliers-et-gestionnaires-de-condos-montreal/">Immobilier et gestionnaires de copropriétés</a> : courtiers, gestionnaires d’immeubles et administrateurs.</li>
 </ul>
 <h2>Choisir et utiliser vos outils</h2>
 <ul>

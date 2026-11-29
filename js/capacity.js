@@ -3,7 +3,8 @@
    - elements with data-cap="hide" are hidden (phone number, booking and discovery buttons, form)
    - elements with data-cap="wait" are replaced by a "Join the waitlist" link
    - elements with data-cap="swap" (service/guide call-to-action boxes) become a short notice
-   - the contact section shows the notice and the waitlist form (RPC join_waitlist)
+   - the contact section shows the notice only (no waitlist form since 2026-11-12); the free feasibility check (js/feascheck.js)
+     adds people to the waitlist by calling join_waitlist. The form builder below is kept but is not rendered.
    Toggled and scheduled from the toolkit ("Site availability"); see migration/site_capacity.sql in the toolkit repo.
    Loaded as a separate file on every page (NOT part of js/bundle.js). If the status cannot be fetched the site shows normally. */
 (function () {
