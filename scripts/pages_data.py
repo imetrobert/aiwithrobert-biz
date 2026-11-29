@@ -1130,7 +1130,7 @@ PAGES = [
 <h2>2. Name the repetitive tasks</h2>
 <p>Look for tasks that recur every week: answering similar emails, preparing quotes, summarizing documents, writing reports. These are the best candidates.</p>
 <h2>3. Turn good prompts into shared ones</h2>
-<p>When someone gets a good result, write the prompt down in a shared place, with an example of a good input and output. Reusable prompts are the cheapest improvement available.</p>
+<p>When someone gets a good result, write the prompt down in a shared place, with a fictional example of a good input and output, never real client, patient or employee information. Reusable prompts are the cheapest improvement available. For what to keep out of a prompt, read <a href="/articles/what-not-to-paste-into-ai-quebec-law-25/">what not to paste into AI under Quebec’s Law 25</a>.</p>
 <h2>4. Check what your plan can do</h2>
 <p>Features differ by plan, connectors, API access and third-party services. Confirm what your subscription includes, and note anything that would need an extra service.</p>
 <h2>5. Add human review where it matters</h2>
@@ -1156,7 +1156,7 @@ PAGES = [
 <h2>2. Nommez les tâches répétitives</h2>
 <p>Cherchez les tâches qui reviennent chaque semaine : répondre à des courriels semblables, préparer des soumissions, résumer des documents, rédiger des rapports. Ce sont les meilleures candidates.</p>
 <h2>3. Transformez les bonnes requêtes en requêtes partagées</h2>
-<p>Quand quelqu’un obtient un bon résultat, notez la requête dans un endroit partagé, avec un exemple d’entrée et de résultat réussis. Les requêtes réutilisables sont l’amélioration la plus économique qui soit.</p>
+<p>Quand quelqu’un obtient un bon résultat, notez la requête dans un endroit partagé, avec un exemple fictif d’entrée et de résultat réussis, jamais de vrais renseignements sur des clients, des patients ou des employés. Les requêtes réutilisables sont l’amélioration la plus économique qui soit. Pour savoir quoi garder hors d’une requête, consultez <a href="/fr/articles/quoi-ne-pas-coller-dans-ia-loi-25-quebec/">quoi ne pas coller dans l’IA selon la Loi 25 du Québec</a>.</p>
 <h2>4. Vérifiez ce que permet votre forfait</h2>
 <p>Les fonctions diffèrent selon le forfait, les connecteurs, l’accès aux API et les services tiers. Confirmez ce que comprend votre abonnement et notez tout ce qui exigerait un service additionnel.</p>
 <h2>5. Ajoutez une révision humaine là où c’est important</h2>
