@@ -61,7 +61,7 @@ PAGES = [
 <p>Where possible, we start with your existing tools and subscriptions. If another service, integration or paid solution would be useful, I’ll explain why, what it costs and what alternatives are available before you commit.</p>
 <p>I also take a practical approach to responsible AI use. Privacy, access to business information, accuracy and human review all matter. AI should support your decisions, not make important business decisions without appropriate oversight.</p>
 <h2>Practical advice. Hands-on experience.</h2>
-<p>I’m Robert Simon, an independent AI consultant serving the West Island and Greater Montréal.</p>
+<p>I’m Robert Simon, an independent AI consultant serving Montréal’s West End, from Côte-Saint-Luc to Pointe-Claire, and Greater Montréal.</p>
 <p>I bring more than 25 years of technology experience, including experience at Bell Canada, and a practical understanding of how technology moves from an idea to something people can actually use.</p>
 <p>I work directly with you to understand your business, explain the options and help you make informed decisions. If the right solution involves building or configuring something, I can help with that too.</p>
 <p>You get straightforward advice, clear expectations and a scope agreed upon before work begins.</p>
@@ -88,7 +88,7 @@ PAGES = [
 <p>Not unless that is specifically agreed upon and appropriate for the task. We consider accuracy, privacy and human approval when deciding how a solution should work.</p>
 <p><strong>AI With Robert for Business</strong></p>
 <p>Practical AI advice and hands-on solutions for independent professionals and small businesses.</p>
-<p>Serving the West Island and Greater Montréal in English and French.</p>
+<p>Serving Montréal’s West End, from Côte-Saint-Luc to Pointe-Claire, and Greater Montréal in English and French.</p>
 """,
     faq=[("Do I need to know a lot about AI before we start?", "No. You don’t need technical knowledge or a defined AI project. We start with your business, the way you work and the challenges you’d like to address."),
          ("Is this just an AI assessment or report?", "No. The objective is to give you useful advice and a practical direction. Depending on the agreed scope, this could include recommendations, tool comparisons, a prioritized plan or hands-on implementation."),
@@ -154,7 +154,7 @@ PAGES = [
 <p>Dans la mesure du possible, nous commençons avec vos outils et abonnements actuels. Si un autre service, une intégration ou une solution payante peut vous être utile, je vous explique pourquoi, combien cela coûte et quelles sont les autres possibilités avant que vous preniez une décision.</p>
 <p>J’accorde également de l’importance à une utilisation responsable de l’IA. La confidentialité, l’accès aux renseignements de l’entreprise, l’exactitude des résultats et la vérification humaine sont essentiels. L’IA doit soutenir vos décisions, et non prendre des décisions importantes à votre place sans supervision appropriée.</p>
 <h2>Des conseils pratiques. Une expérience concrète.</h2>
-<p>Je suis Robert Simon, consultant indépendant en intelligence artificielle au service de l’Ouest-de-l’Île et du Grand Montréal.</p>
+<p>Je suis Robert Simon, consultant indépendant en intelligence artificielle au service de l’ouest de Montréal, de Côte-Saint-Luc à Pointe-Claire, et du Grand Montréal.</p>
 <p>J’apporte plus de 25 ans d’expérience en technologie, notamment chez Bell Canada, ainsi qu’une compréhension pratique de ce qu’il faut pour passer d’une idée technologique à une solution réellement utile.</p>
 <p>Je travaille directement avec vous pour comprendre votre entreprise, vous expliquer les possibilités et vous aider à prendre des décisions éclairées. Si la bonne solution nécessite de configurer ou de mettre en place quelque chose, je peux également vous accompagner.</p>
 <p>Vous obtenez des conseils directs, des attentes claires et une portée de travail convenue avant le début du mandat.</p>
@@ -181,7 +181,7 @@ PAGES = [
 <p>Pas à moins que cela soit expressément convenu et approprié pour la tâche. Nous tenons compte de l’exactitude, de la confidentialité et de l’approbation humaine pour déterminer le fonctionnement d’une solution.</p>
 <p><strong>AI With Robert pour entreprises</strong></p>
 <p>Des conseils pratiques et des solutions concrètes en IA pour les professionnels autonomes et les petites entreprises.</p>
-<p>Au service de l’Ouest-de-l’Île et du Grand Montréal, en français et en anglais.</p>
+<p>Au service de l’ouest de Montréal, de Côte-Saint-Luc à Pointe-Claire, et du Grand Montréal, en français et en anglais.</p>
 """,
     faq=[("Dois-je déjà bien connaître l’IA pour commencer?", "Non. Vous n’avez pas besoin de connaissances techniques ni d’un projet d’IA déjà défini. Nous commençons par votre entreprise, votre façon de travailler et les défis que vous souhaitez régler."),
          ("S’agit-il simplement d’une évaluation ou d’un rapport sur l’IA?", "Non. L’objectif est de vous donner des conseils utiles et une orientation concrète. Selon la portée convenue, le travail peut comprendre des recommandations, une comparaison d’outils, un plan de priorités ou un accompagnement à la mise en œuvre."),
@@ -263,7 +263,7 @@ PAGES = [
 <p>AI tools also have limitations. Their responses can be inaccurate, and different platforms have different privacy terms, capabilities and subscription restrictions. We’ll consider these factors rather than assuming that every tool is suitable for every task.</p>
 <p>You remain responsible for reviewing important information and deciding what is appropriate to use in your business.</p>
 <h2>Practical advice. Hands-on experience.</h2>
-<p>I’m Robert Simon, an independent AI consultant serving the West Island and Greater Montréal.</p>
+<p>I’m Robert Simon, an independent AI consultant serving Montréal’s West End, from Côte-Saint-Luc to Pointe-Claire, and Greater Montréal.</p>
 <p>I bring more than 25 years of technology experience, including experience at Bell Canada. I combine that background with a practical understanding of how AI tools can be used to improve everyday business work.</p>
 <p>I work directly with you to understand what you need, explain your options and help you get more from the tools you choose.</p>
 <p>Whether you’re starting with your first AI subscription or trying to get more value from tools you already use, the advice is tailored to your business.</p>
@@ -290,7 +290,7 @@ PAGES = [
 <p>It depends on what you need help with. We’ll discuss the work, agree on the scope and confirm the cost before any paid engagement begins.</p>
 <p><strong>AI With Robert for Business</strong></p>
 <p>Practical AI advice and hands-on solutions for independent professionals and small businesses.</p>
-<p>Serving the West Island and Greater Montréal in English and French.</p>
+<p>Serving Montréal’s West End, from Côte-Saint-Luc to Pointe-Claire, and Greater Montréal in English and French.</p>
 """,
     faq=[("Which is better for a small business: ChatGPT, Gemini, Copilot or Claude?", "There isn’t one best choice for everyone. Each platform has different capabilities, subscription options and ways of fitting into your existing software. The right choice depends on your tasks, budget and preferences."),
          ("Can you help if I already pay for ChatGPT, Gemini, Copilot or Claude?", "Absolutely. In fact, getting more value from existing subscriptions is often the best place to start. We can look at how you’re using the tool and identify practical improvements."),
@@ -369,7 +369,7 @@ PAGES = [
 <p>Les outils d’IA ont aussi leurs limites. Leurs réponses peuvent être inexactes, et les plateformes n’offrent pas toutes les mêmes fonctionnalités, conditions de confidentialité ou restrictions liées aux abonnements. Nous tenons compte de ces éléments plutôt que de supposer que chaque outil convient à toutes les tâches.</p>
 <p>Vous demeurez responsable de vérifier les renseignements importants et de décider ce qui convient à votre entreprise.</p>
 <h2>Des conseils pratiques. Une expérience concrète.</h2>
-<p>Je suis Robert Simon, consultant indépendant en intelligence artificielle au service de l’Ouest-de-l’Île et du Grand Montréal.</p>
+<p>Je suis Robert Simon, consultant indépendant en intelligence artificielle au service de l’ouest de Montréal, de Côte-Saint-Luc à Pointe-Claire, et du Grand Montréal.</p>
 <p>J’apporte plus de 25 ans d’expérience en technologie, notamment chez Bell Canada. Je combine cette expérience avec une approche pratique de l’utilisation de l’IA pour améliorer le travail quotidien des entreprises.</p>
 <p>Je travaille directement avec vous pour comprendre vos besoins, vous expliquer vos options et vous aider à tirer davantage profit des outils que vous choisissez.</p>
 <p>Que vous commenciez avec votre premier abonnement à un outil d’IA ou que vous souhaitiez mieux exploiter ceux que vous utilisez déjà, les conseils sont adaptés à votre entreprise.</p>
@@ -396,7 +396,7 @@ PAGES = [
 <p>Le coût dépend de l’aide dont vous avez besoin. Nous discutons du travail à effectuer, convenons de la portée du mandat et confirmons le prix avant le début de tout mandat payant.</p>
 <p><strong>AI With Robert pour entreprises</strong></p>
 <p>Des conseils pratiques et des solutions concrètes en IA pour les professionnels autonomes et les petites entreprises.</p>
-<p>Au service de l’Ouest-de-l’Île et du Grand Montréal, en français et en anglais.</p>
+<p>Au service de l’ouest de Montréal, de Côte-Saint-Luc à Pointe-Claire, et du Grand Montréal, en français et en anglais.</p>
 """,
     faq=[("Quelle plateforme convient le mieux à une petite entreprise : ChatGPT, Gemini, Copilot ou Claude?", "Il n’y a pas de réponse universelle. Chaque plateforme possède ses propres fonctionnalités, forfaits et façons de s’intégrer à vos logiciels actuels. Le bon choix dépend de vos tâches, de votre budget et de vos préférences."),
          ("Pouvez-vous m’aider si je paie déjà pour ChatGPT, Gemini, Copilot ou Claude?", "Absolument. En fait, tirer davantage profit de vos abonnements actuels est souvent le meilleur point de départ. Nous examinons votre utilisation et repérons des améliorations concrètes."),
@@ -513,7 +513,7 @@ PAGES = [
 <p>We’ll agree on the scope and cost before any implementation begins.</p>
 <p><strong>AI With Robert for Business</strong></p>
 <p>Practical AI advice and hands-on solutions for independent professionals and small businesses.</p>
-<p>Serving the West Island and Greater Montréal in English and French.</p>
+<p>Serving Montréal’s West End, from Côte-Saint-Luc to Pointe-Claire, and Greater Montréal in English and French.</p>
 <p data-cap="hide"><a class="btn" href="/#feas-check">Start with a free feasibility check</a></p>
 <h2>Frequently asked questions</h2>
 <h3>Do I need technical knowledge to use an automated workflow?</h3>
@@ -642,7 +642,7 @@ PAGES = [
 <p>La portée et le coût du mandat seront convenus avant le début des travaux.</p>
 <p><strong>AI With Robert pour entreprises</strong></p>
 <p>Des conseils pratiques et des solutions concrètes en IA pour les professionnels autonomes et les petites entreprises.</p>
-<p>Au service de l’Ouest-de-l’Île et du Grand Montréal, en français et en anglais.</p>
+<p>Au service de l’ouest de Montréal, de Côte-Saint-Luc à Pointe-Claire, et du Grand Montréal, en français et en anglais.</p>
 <p data-cap="hide"><a class="btn" href="/fr/#feas-check">Commencez par une évaluation gratuite de faisabilité</a></p>
 <h2>Questions fréquentes</h2>
 <h3>Dois-je avoir des connaissances techniques pour utiliser un processus automatisé?</h3>
@@ -734,7 +734,7 @@ PAGES = [
 <p>For important customer communications, financial information or changes to business records, human review may be appropriate. Access and privacy depend on the tools, configuration and subscription being used.</p>
 <p>The goal is not to remove you from the process. It is to reduce repetitive effort while keeping decisions and accountability where they belong.</p>
 <h2>Why work with AI With Robert?</h2>
-<p>I’m an independent AI consultant serving the West Island and Greater Montréal. I bring more than 25 years of technology experience, including experience at Bell Canada, to practical AI projects for independent professionals and small businesses.</p>
+<p>I’m an independent AI consultant serving Montréal’s West End, from Côte-Saint-Luc to Pointe-Claire, and Greater Montréal. I bring more than 25 years of technology experience, including experience at Bell Canada, to practical AI projects for independent professionals and small businesses.</p>
 <p>I focus on solutions that address real business needs, use sensible tools and are proportionate to the size of your operation.</p>
 <p>You don’t need to invest in a large technology project. We can start by assessing one task and determining whether an AI agent is worthwhile.</p>
 <p data-cap="hide"><a class="btn" href="/#feas-check">Start with a free feasibility check</a></p>
@@ -756,7 +756,7 @@ PAGES = [
 <h3>How much does it cost to build an AI agent?</h3>
 <p>The cost depends on the task, complexity, tools, integrations and testing required. We start with a feasibility assessment and agree on the scope and price before paid implementation work begins.</p>
 <p><strong>AI With Robert for Business</strong></p>
-<p>Practical AI consulting, workflow automation and AI agents for independent professionals and small businesses across the West Island and Greater Montréal.</p>
+<p>Practical AI consulting, workflow automation and AI agents for independent professionals and small businesses across Montréal’s West End, from Côte-Saint-Luc to Pointe-Claire, and Greater Montréal.</p>
 <p>Services available in English and French, remotely or in person.</p>
 """,
     faq=[("Is an AI agent the same as a chatbot?", "Not necessarily. A chatbot generally responds to questions or instructions. An AI agent can be configured to work through multiple steps toward a defined goal, using approved information and tools. Some agents also have a conversational interface."),
@@ -831,7 +831,7 @@ PAGES = [
 <p>Pour les communications importantes avec les clients, les renseignements financiers ou les modifications aux dossiers de l’entreprise, une vérification humaine peut être appropriée. Les accès et la protection des renseignements dépendent des outils, de la configuration et de l’abonnement utilisés.</p>
 <p>L’objectif n’est pas de vous retirer du processus. C’est de réduire le travail répétitif tout en gardant les décisions et la responsabilité entre les bonnes mains.</p>
 <h2>Pourquoi travailler avec AI With Robert?</h2>
-<p>Je suis consultant indépendant en IA et j’accompagne les professionnels autonomes et les petites entreprises de l’Ouest-de-l’Île et du Grand Montréal. J’apporte plus de 25 ans d’expérience en technologie, notamment chez Bell Canada, à des projets d’IA pratiques.</p>
+<p>Je suis consultant indépendant en IA et j’accompagne les professionnels autonomes et les petites entreprises de l’ouest de Montréal, de Côte-Saint-Luc à Pointe-Claire, et du Grand Montréal. J’apporte plus de 25 ans d’expérience en technologie, notamment chez Bell Canada, à des projets d’IA pratiques.</p>
 <p>Je privilégie les solutions qui répondent à de vrais besoins d’affaires, qui utilisent des outils adaptés et dont la complexité correspond à la taille de votre entreprise.</p>
 <p>Vous n’avez pas besoin d’investir dans un grand projet technologique. Nous pouvons commencer par évaluer une seule tâche pour déterminer si un agent IA en vaut la peine.</p>
 <p data-cap="hide"><a class="btn" href="/fr/#feas-check">Commencez par une évaluation gratuite de faisabilité</a></p>
@@ -853,7 +853,7 @@ PAGES = [
 <h3>Combien coûte la création d’un agent IA?</h3>
 <p>Le coût dépend de la tâche, de sa complexité, des outils, des intégrations et des essais nécessaires. Nous commençons par une évaluation de faisabilité et convenons de la portée et du prix avant le début de tout travail de mise en œuvre payant.</p>
 <p><strong>AI With Robert pour entreprises</strong></p>
-<p>Des conseils pratiques en IA, de l’automatisation des flux de travail et des agents IA pour les professionnels autonomes et les petites entreprises de l’Ouest-de-l’Île et du Grand Montréal.</p>
+<p>Des conseils pratiques en IA, de l’automatisation des flux de travail et des agents IA pour les professionnels autonomes et les petites entreprises de l’ouest de Montréal, de Côte-Saint-Luc à Pointe-Claire, et du Grand Montréal.</p>
 <p>Services offerts en français et en anglais, à distance ou en personne.</p>
 """,
     faq=[("Un agent IA, est-ce la même chose qu’un robot conversationnel?", "Pas nécessairement. Un robot conversationnel répond généralement à des questions ou à des consignes. Un agent IA peut être configuré pour accomplir plusieurs étapes vers un objectif précis, en utilisant des renseignements et des outils approuvés. Certains agents possèdent aussi une interface conversationnelle."),
@@ -934,7 +934,7 @@ PAGES = [
 </ul>
 <p>The objective is to help your team use AI thoughtfully and effectively, not to encourage unrestricted use.</p>
 <h2>Why train with AI With Robert?</h2>
-<p>I’m an independent AI consultant serving the West Island and Greater Montréal. I bring more than 25 years of technology experience, including experience at Bell Canada, to practical AI guidance for independent professionals and small businesses.</p>
+<p>I’m an independent AI consultant serving Montréal’s West End, from Côte-Saint-Luc to Pointe-Claire, and Greater Montréal. I bring more than 25 years of technology experience, including experience at Bell Canada, to practical AI guidance for independent professionals and small businesses.</p>
 <p>My approach is straightforward: understand how your business works, use tools that make sense for your needs and teach people through examples they can apply immediately.</p>
 <p>Training is tailored to your team, your current tools and your level of experience. There is no requirement to purchase a new AI platform or commit to a larger technology project.</p>
 <p data-cap="hide"><a class="btn" href="/#feas-check">Start with a free feasibility check</a></p>
@@ -956,7 +956,7 @@ PAGES = [
 <h3>How much does AI staff training cost?</h3>
 <p>The cost depends on the number of participants, preparation, topics, format and duration. We discuss your needs and agree on the scope and price before booking paid training.</p>
 <p><strong>AI With Robert for Business</strong></p>
-<p>Practical AI consulting, workflow automation, AI agents and hands-on training for independent professionals and small businesses across the West Island and Greater Montréal.</p>
+<p>Practical AI consulting, workflow automation, AI agents and hands-on training for independent professionals and small businesses across Montréal’s West End, from Côte-Saint-Luc to Pointe-Claire, and Greater Montréal.</p>
 <p>Services available in English and French, remotely or in person.</p>
 """,
     faq=[("Who is this AI training for?", "It is designed for independent professionals, business owners and small teams who want to make better use of AI in their everyday work. No previous AI experience is required."),
@@ -1034,7 +1034,7 @@ PAGES = [
 </ul>
 <p>L’objectif est d’aider votre équipe à utiliser l’IA de manière réfléchie et efficace, et non de l’encourager à l’utiliser sans limites.</p>
 <h2>Pourquoi suivre une formation avec AI With Robert?</h2>
-<p>Je suis consultant indépendant en IA et j’accompagne les professionnels autonomes et les petites entreprises de l’Ouest-de-l’Île et du Grand Montréal. J’apporte plus de 25 ans d’expérience en technologie, notamment chez Bell Canada, à des conseils pratiques en IA.</p>
+<p>Je suis consultant indépendant en IA et j’accompagne les professionnels autonomes et les petites entreprises de l’ouest de Montréal, de Côte-Saint-Luc à Pointe-Claire, et du Grand Montréal. J’apporte plus de 25 ans d’expérience en technologie, notamment chez Bell Canada, à des conseils pratiques en IA.</p>
 <p>Mon approche est simple : comprendre le fonctionnement de votre entreprise, choisir des outils adaptés à vos besoins et enseigner à partir d’exemples que les participants peuvent appliquer immédiatement.</p>
 <p>La formation est adaptée à votre équipe, à vos outils actuels et à son niveau d’expérience. Vous n’avez pas à acheter une nouvelle plateforme d’IA ni à vous engager dans un projet technologique plus vaste.</p>
 <p data-cap="hide"><a class="btn" href="/fr/#feas-check">Commencez par une évaluation gratuite de faisabilité</a></p>
@@ -1056,7 +1056,7 @@ PAGES = [
 <h3>Combien coûte une formation pratique en IA?</h3>
 <p>Le coût dépend du nombre de participants, de la préparation, des sujets, du format et de la durée. Nous discutons de vos besoins et convenons de la portée et du prix avant de réserver une formation payante.</p>
 <p><strong>AI With Robert pour entreprises</strong></p>
-<p>Des conseils pratiques en IA, de l’automatisation des flux de travail, des agents IA et de la formation pratique pour les professionnels autonomes et les petites entreprises de l’Ouest-de-l’Île et du Grand Montréal.</p>
+<p>Des conseils pratiques en IA, de l’automatisation des flux de travail, des agents IA et de la formation pratique pour les professionnels autonomes et les petites entreprises de l’ouest de Montréal, de Côte-Saint-Luc à Pointe-Claire, et du Grand Montréal.</p>
 <p>Services offerts en français et en anglais, à distance ou en personne.</p>
 """,
     faq=[("À qui s’adresse cette formation en IA?", "Elle s’adresse aux professionnels autonomes, aux propriétaires d’entreprise et aux petites équipes qui souhaitent mieux utiliser l’IA dans leur travail quotidien. Aucune expérience préalable en IA n’est nécessaire."),
@@ -1231,14 +1231,14 @@ PAGES = [
   ),
   "fr": dict(
     slug="verification-faisabilite-ia-gratuite-petite-entreprise",
-    title="Vérification de faisabilité IA gratuite pour une petite entreprise",
-    desc="Votre forfait d’IA peut-il faire le travail que vous avez en tête? Une vérification de faisabilité gratuite vous le dit, tâche par tâche, avant d’acheter un autre outil.",
-    h1="Vérification de faisabilité IA gratuite pour une petite entreprise",
-    intro="Avant d’acheter un autre outil d’IA ou de réserver du travail, il est utile de savoir si le forfait que vous payez déjà peut faire le travail. Une vérification de faisabilité répond à cette question pour chaque tâche que vous nommez, rapidement et sans frais.",
+    title="Évaluation gratuite de faisabilité en IA pour une petite entreprise",
+    desc="Votre forfait d’IA peut-il faire le travail que vous avez en tête? Une évaluation gratuite de faisabilité vous le dit, tâche par tâche, avant d’acheter un autre outil.",
+    h1="Évaluation gratuite de faisabilité en IA pour une petite entreprise",
+    intro="Avant d’acheter un autre outil d’IA ou de réserver du travail, il est utile de savoir si le forfait que vous payez déjà peut faire le travail. Une évaluation de faisabilité répond à cette question pour chaque tâche que vous nommez, rapidement et sans frais.",
     body="""
 [[GLANCE]]
 [[FLOW]]
-<h2>En quoi consiste une vérification de faisabilité</h2>
+<h2>En quoi consiste une évaluation de faisabilité</h2>
 <p>C’est une courte vérification, et non un appel de vente. Vous indiquez quels outils d’IA votre équipe utilise déjà, la taille de l’équipe, si des renseignements personnels sont en jeu et jusqu’à trois tâches que l’IA pourrait faire. Vous obtenez un verdict pour chacune.</p>
 <h2>Ce qu’elle examine</h2>
 <ul>
@@ -1313,7 +1313,7 @@ PAGES = [
 <h2>À qui il s’adresse</h2>
 <p>Aux propriétaires et gestionnaires de petites entreprises et pratiques professionnelles canadiennes d’environ 5 à 20 personnes, y compris ceux qui n’ont pas encore d’abonnement d’IA.</p>
 <h2>Comment il se termine</h2>
-<p>Chaque numéro se conclut par une étape pratique : une vérification de faisabilité gratuite pour savoir si votre propre forfait peut faire une tâche que vous avez en tête.</p>
+<p>Chaque numéro se conclut par une étape pratique : une évaluation gratuite de faisabilité pour savoir si votre propre forfait peut faire une tâche que vous avez en tête.</p>
 <h2>Où le lire</h2>
 <p>Les numéros sont publiés sur le blogue à l’adresse <a href="https://www.imetrobert.com/blog/">imetrobert.com/blog</a>. Robert Simon les rédige à titre de consultant indépendant, et non pour le compte d’un fournisseur ou d’un employeur.</p>
 <h2>Questions fréquentes</h2>
@@ -1371,10 +1371,10 @@ PAGES = [
 <h3>Can employees paste client information into ChatGPT in Quebec?</h3>
 <p>As a safe practice, employees should not paste real client information into general AI tools. Law 25 covers personal information about identifiable people, so keep real client, patient, employee and other confidential information out of general AI tools. Use fictional examples or blank templates instead. Removing names, replacing them with initials or using labels such as “Client A” does not make real information anonymous. If you are unsure about a specific situation, ask a qualified advisor. This is general guidance, not legal advice.</p>
 <h3>Does Law 25 apply to small businesses?</h3>
-<p>Yes. It applies to private-sector businesses in Quebec that collect, hold, use or communicate personal information, regardless of size.</p>
+<p>Yes. The law applies to private-sector enterprises in Québec that collect, hold, use or communicate personal information. There is no general exemption for small businesses, and sole proprietorships can be covered.</p>
 """,
     faq=[("Can employees paste client information into ChatGPT in Quebec?", "As a safe practice, employees should not paste real client information into general AI tools. Law 25 covers personal information about identifiable people, so keep real client, patient, employee and other confidential information out of general AI tools. Use fictional examples or blank templates instead. Removing names, replacing them with initials or using labels such as “Client A” does not make real information anonymous. If you are unsure about a specific situation, ask a qualified advisor. This is general guidance, not legal advice."),
-         ("Does Law 25 apply to small businesses?", "Yes. It applies to private-sector businesses in Quebec that collect, hold, use or communicate personal information, regardless of size.")],
+         ("Does Law 25 apply to small businesses?", "Yes. The law applies to private-sector enterprises in Québec that collect, hold, use or communicate personal information. There is no general exemption for small businesses, and sole proprietorships can be covered.")],
   ),
   "fr": dict(
     slug="quoi-ne-pas-coller-dans-ia-loi-25-quebec",
@@ -1418,10 +1418,10 @@ PAGES = [
 <h3>Les employés peuvent-ils coller des renseignements de clients dans ChatGPT au Québec?</h3>
 <p>Par mesure de prudence, les employés ne devraient pas coller de vrais renseignements sur des clients dans des outils d’IA généralistes. La Loi 25 vise les renseignements personnels sur des personnes identifiables; gardez donc les vrais renseignements sur les clients, les patients, les employés et tout autre renseignement confidentiel hors des outils d’IA généralistes. Utilisez plutôt des exemples fictifs ou des modèles vierges. Retirer les noms, les remplacer par des initiales ou utiliser des étiquettes comme «\u00a0Client A\u00a0» ne rend pas l’information anonyme. En cas de doute sur une situation précise, consultez un conseiller qualifié. Il s’agit d’information générale, et non de conseils juridiques.</p>
 <h3>La Loi 25 s’applique-t-elle aux petites entreprises?</h3>
-<p>Oui. Elle s’applique aux entreprises du secteur privé au Québec qui recueillent, détiennent, utilisent ou communiquent des renseignements personnels, quelle que soit leur taille.</p>
+<p>Oui. La loi s’applique aux entreprises du secteur privé au Québec qui recueillent, détiennent, utilisent ou communiquent des renseignements personnels. Il n’y a pas d’exemption générale pour les petites entreprises, et les entreprises individuelles peuvent être visées.</p>
 """,
     faq=[("Les employés peuvent-ils coller des renseignements de clients dans ChatGPT au Québec?", "Par mesure de prudence, les employés ne devraient pas coller de vrais renseignements sur des clients dans des outils d’IA généralistes. La Loi 25 vise les renseignements personnels sur des personnes identifiables; gardez donc les vrais renseignements sur les clients, les patients, les employés et tout autre renseignement confidentiel hors des outils d’IA généralistes. Utilisez plutôt des exemples fictifs ou des modèles vierges. Retirer les noms, les remplacer par des initiales ou utiliser des étiquettes comme «\u00a0Client A\u00a0» ne rend pas l’information anonyme. En cas de doute sur une situation précise, consultez un conseiller qualifié. Il s’agit d’information générale, et non de conseils juridiques."),
-         ("La Loi 25 s’applique-t-elle aux petites entreprises?", "Oui. Elle s’applique aux entreprises du secteur privé au Québec qui recueillent, détiennent, utilisent ou communiquent des renseignements personnels, quelle que soit leur taille.")],
+         ("La Loi 25 s’applique-t-elle aux petites entreprises?", "Oui. La loi s’applique aux entreprises du secteur privé au Québec qui recueillent, détiennent, utilisent ou communiquent des renseignements personnels. Il n’y a pas d’exemption générale pour les petites entreprises, et les entreprises individuelles peuvent être visées.")],
   ),
  },
  {
@@ -1504,7 +1504,7 @@ PAGES = [
 [[KEEP]]
 [[PROMPT]]
 <h2>Commencez par une seule tâche</h2>
-<p>Choisissez le message que votre accueil écrit le plus souvent. Rédigez-le une fois, mettez-le à l’essai pendant une semaine et voyez s’il fait vraiment gagner du temps. Si oui, ajoutez une deuxième tâche. Si vous ne savez pas par où commencer, l’analyse de faisabilité gratuite vous dit si une tâche en vaut la peine et quel forfait convient.</p>
+<p>Choisissez le message que votre accueil écrit le plus souvent. Rédigez-le une fois, mettez-le à l’essai pendant une semaine et voyez s’il fait vraiment gagner du temps. Si oui, ajoutez une deuxième tâche. Si vous ne savez pas par où commencer, l’évaluation gratuite de faisabilité vous dit si une tâche en vaut la peine et quel forfait convient.</p>
 <p>Si vous souhaitez aller plus loin après un premier essai, le <a href="/fr/services/conseil-ia-petite-entreprise-montreal/">conseil en IA pour petites entreprises</a> vous aide à repérer les possibilités intéressantes, le <a href="/fr/services/conseil-chatgpt-gemini-copilot/">conseil sur ChatGPT, Gemini et Copilot</a> vous aide à choisir et à configurer un forfait, l’<a href="/fr/services/automatisation-flux-de-travail-ia/">automatisation de flux de travail</a> transforme une tâche qui fonctionne en un processus documenté et réutilisable, et la <a href="/fr/services/formation-pratique-ia-employes/">formation pratique en IA</a> aide votre équipe à utiliser l’IA avec plus d’assurance.</p>
 <p>Vous pouvez également consulter nos guides sur <a href="/fr/articles/ia-pour-comptables-notaires-et-bureaux-professionnels-montreal/">l’IA pour les comptables, notaires et bureaux professionnels</a> et <a href="/fr/articles/ia-pour-courtiers-immobiliers-et-gestionnaires-de-condos-montreal/">l’IA pour les courtiers immobiliers et gestionnaires de copropriétés</a>.</p>
 <h2>Questions fréquentes</h2>
@@ -1545,7 +1545,7 @@ PAGES = [
 <p>These are labelled illustrations of what a low-cost plan can do, not results from clients.</p>
 <ul>
 <li><strong>Missing-documents requests.</strong> You give the AI your year-end checklist and a fictional or blank-template list of what a client has sent. It drafts a reusable request that names exactly what is still missing, in English or French, and you add each client’s real details yourself in your own email.</li>
-<li><strong>Meeting recaps.</strong> You build your recap format from a fictional example or a blank template rather than real client notes. Client and matter-specific details must be removed from any real notes before they are used as a generic example, and initials alone are not enough. Saved instructions turn the example into a plain-language recap for the client, action items for each side and a note for the file, which you then complete yourself.</li>
+<li><strong>Meeting recaps.</strong> You build your recap format from a fictional example or a blank template; do not start from real notes. Saved instructions turn the example into a plain-language recap for the client, action items for each side and a note for the file, which you then complete yourself.</li>
 <li><strong>Plain-language explanations.</strong> You paste the general public wording of a form or notice, never a client’s actual letter, and ask for a short explanation a client without a tax or legal background can follow. You check it against the official source before sending.</li>
 <li><strong>First drafts from your own templates.</strong> Engagement letters, deadline reminders and renewal notices start from your approved template, adapted to the client, and you review the result line by line.</li>
 </ul>
@@ -1593,7 +1593,7 @@ PAGES = [
 <p>Ce sont des illustrations de ce qu’un forfait abordable peut faire, et non des résultats de clients.</p>
 <ul>
 <li><strong>Demandes de documents manquants.</strong> Vous donnez à l’IA votre liste de fin d’année et une liste fictive ou vierge de ce qu’un client a envoyé. Elle rédige une demande réutilisable qui nomme exactement ce qui manque encore, en français ou en anglais, et vous ajoutez vous-même les renseignements réels de chaque client dans votre propre courriel.</li>
-<li><strong>Résumés de rencontre.</strong> Vous bâtissez votre format de résumé à partir d’un exemple fictif ou d’un modèle vierge plutôt que de vraies notes de client. Les renseignements propres au client et au dossier doivent être retirés de toute note réelle avant qu’elle serve d’exemple générique, et les initiales seules ne suffisent pas. Des instructions enregistrées transforment l’exemple en un résumé simple pour le client, en actions à faire de chaque côté et en une note pour le dossier, que vous complétez ensuite vous-même.</li>
+<li><strong>Résumés de rencontre.</strong> Vous bâtissez votre format de résumé à partir d’un exemple fictif ou d’un modèle vierge; ne partez pas de vraies notes. Des instructions enregistrées transforment l’exemple en un résumé simple pour le client, en actions à faire de chaque côté et en une note pour le dossier, que vous complétez ensuite vous-même.</li>
 <li><strong>Explications en langage simple.</strong> Vous collez le texte public général d’un formulaire ou d’un avis, jamais la lettre réelle d’un client, et demandez une courte explication qu’un client sans formation fiscale ou juridique peut suivre. Vous la vérifiez à la source officielle avant de l’envoyer.</li>
 <li><strong>Premières versions à partir de vos modèles.</strong> Lettres de mandat, rappels d’échéance et avis de renouvellement partent de votre modèle approuvé, adapté au client, et vous relisez le résultat ligne par ligne.</li>
 </ul>
@@ -1603,7 +1603,7 @@ PAGES = [
 [[KEEP]]
 [[PROMPT]]
 <h2>Commencez par une seule tâche</h2>
-<p>Choisissez le message que vous envoyez le plus souvent pendant votre mois le plus chargé. Montez-le une fois, mettez-le à l’essai sur des exemples fictifs et ne le gardez que s’il fait gagner du temps. L’analyse de faisabilité gratuite peut vous dire si cela en vaut la peine et quel forfait convient.</p>
+<p>Choisissez le message que vous envoyez le plus souvent pendant votre mois le plus chargé. Montez-le une fois, mettez-le à l’essai sur des exemples fictifs et ne le gardez que s’il fait gagner du temps. L’évaluation gratuite de faisabilité peut vous dire si cela en vaut la peine et quel forfait convient.</p>
 <p>Si vous souhaitez aller plus loin après un premier essai, le <a href="/fr/services/conseil-ia-petite-entreprise-montreal/">conseil en IA pour petites entreprises</a> vous aide à repérer les possibilités intéressantes, le <a href="/fr/services/conseil-chatgpt-gemini-copilot/">conseil sur ChatGPT, Gemini et Copilot</a> vous aide à choisir et à configurer un forfait, l’<a href="/fr/services/automatisation-flux-de-travail-ia/">automatisation de flux de travail</a> transforme une tâche qui fonctionne en un processus documenté et réutilisable, et la <a href="/fr/services/formation-pratique-ia-employes/">formation pratique en IA</a> aide votre équipe à utiliser l’IA avec plus d’assurance.</p>
 <p>Vous pouvez également consulter nos guides sur <a href="/fr/articles/ia-pour-cliniques-dentaires-physio-et-bien-etre-montreal/">l’IA pour les cliniques dentaires, de physiothérapie et de bien-être</a> et <a href="/fr/articles/ia-pour-courtiers-immobiliers-et-gestionnaires-de-condos-montreal/">l’IA pour les courtiers immobiliers et gestionnaires de copropriétés</a>.</p>
 <h2>Questions fréquentes</h2>
@@ -1704,7 +1704,7 @@ PAGES = [
 [[KEEP]]
 [[PROMPT]]
 <h2>Commencez par une seule tâche</h2>
-<p>Choisissez l’avis ou la description que vous écrivez le plus souvent. Montez-le une fois, mettez-le à l’essai sur un exemple fictif et gardez-le s’il vous fait gagner du temps. L’analyse de faisabilité gratuite peut confirmer si cela vaut la peine et quel forfait convient.</p>
+<p>Choisissez l’avis ou la description que vous écrivez le plus souvent. Montez-le une fois, mettez-le à l’essai sur un exemple fictif et gardez-le s’il vous fait gagner du temps. L’évaluation gratuite de faisabilité peut confirmer si cela vaut la peine et quel forfait convient.</p>
 <p>Si vous souhaitez aller plus loin après un premier essai, le <a href="/fr/services/conseil-ia-petite-entreprise-montreal/">conseil en IA pour petites entreprises</a> vous aide à repérer les possibilités intéressantes, le <a href="/fr/services/conseil-chatgpt-gemini-copilot/">conseil sur ChatGPT, Gemini et Copilot</a> vous aide à choisir et à configurer un forfait, l’<a href="/fr/services/automatisation-flux-de-travail-ia/">automatisation de flux de travail</a> transforme une tâche qui fonctionne en un processus documenté et réutilisable, et la <a href="/fr/services/formation-pratique-ia-employes/">formation pratique en IA</a> aide votre équipe à utiliser l’IA avec plus d’assurance.</p>
 <p>Vous pouvez également consulter nos guides sur <a href="/fr/articles/ia-pour-cliniques-dentaires-physio-et-bien-etre-montreal/">l’IA pour les cliniques dentaires, de physiothérapie et de bien-être</a> et <a href="/fr/articles/ia-pour-comptables-notaires-et-bureaux-professionnels-montreal/">l’IA pour les comptables, notaires et bureaux professionnels</a>.</p>
 <h2>Questions fréquentes</h2>
@@ -1767,7 +1767,7 @@ PAGES = [
   "fr": dict(
     slug="ia-petites-entreprises-montreal-guides",
     title="L’IA pour les petites entreprises de Montréal : guides par secteur et par où commencer",
-    desc="Plan des guides pratiques sur l’IA pour les petites entreprises de Montréal : cliniques, bureaux professionnels, immobilier et condos, Loi 25 et analyse de faisabilité.",
+    desc="Plan des guides pratiques sur l’IA pour les petites entreprises de Montréal : cliniques, bureaux professionnels, immobilier et condos, Loi 25 et évaluation de faisabilité.",
     h1="L’IA pour les petites entreprises de Montréal : par où commencer",
     intro="La plupart des petites entreprises de Montréal paient déjà pour un outil d’IA comme ChatGPT, Gemini ou Copilot et s’en servent surtout pour peaufiner des courriels. Cette page rassemble les guides de ce site pour que vous trouviez celui qui correspond à votre entreprise, en français ou en anglais.",
     body="""
@@ -1775,7 +1775,7 @@ PAGES = [
 [[FLOW]]
 <h2>Pour commencer</h2>
 <ul>
-<li><a href="/fr/articles/verification-faisabilite-ia-gratuite-petite-entreprise/">L’analyse de faisabilité gratuite en IA</a> : découvrez ce que votre forfait actuel peut et ne peut pas faire avant de dépenser quoi que ce soit.</li>
+<li><a href="/fr/articles/verification-faisabilite-ia-gratuite-petite-entreprise/">L’évaluation gratuite de faisabilité en IA</a> : découvrez ce que votre forfait actuel peut et ne peut pas faire avant de dépenser quoi que ce soit.</li>
 <li><a href="/fr/articles/quoi-ne-pas-coller-dans-ia-loi-25-quebec/">Quoi ne pas coller dans l’IA</a> : un guide simple de la Loi 25 pour les petites entreprises du Québec. Information générale, et non conseils juridiques.</li>
 </ul>
 <h2>Guides par secteur</h2>

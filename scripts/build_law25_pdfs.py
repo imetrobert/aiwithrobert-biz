@@ -21,30 +21,30 @@ LOGO = "data:image/png;base64," + base64.b64encode((ROOT / "logo.PNG").read_byte
 C={
 "en":dict(lang="en",title="Law 25 one-pager, English",tag="FOR BUSINESS",lab="QUÉBEC · LAW 25",h1="Law 25, in plain words",
  intro=("<b>What is Law 25?</b> Québec’s updated privacy law for businesses. Its main rule: if you collect, use or keep personal information about people in Québec, you must protect it, be open about how you use it, and answer for it. "
-        "<b>Why you’re hearing about AI:</b> typing a client’s or employee’s details into an AI tool is using that information, and the tool may send it outside Québec. The law applies to businesses of every size."),
+        "<b>Why you’re hearing about AI:</b> typing a client’s or employee’s details into an AI tool is using that information, and the tool may send it outside Québec. It applies to private-sector enterprises in Québec; there is no general exemption for small businesses, and sole proprietorships can be covered."),
  sub="What the law requires, and what to do about it",
  boxes=[("Be accountable","Name someone in charge of privacy (the owner, by default) and publish their title and contact details on your website."),
         ("Ask clearly, collect less","Tell people what you collect, why, and who gets it, including AI and other outside services. Get their consent and collect only what you need."),
-        ("Write it down","Write down how you handle personal information and publish the key points, in plain language, on your website. If you collect it by email, website or app, post a privacy policy too. Train your staff."),
+        ("Write it down","Write down how you handle personal information and publish the key points, in plain language, on your website. If you collect it by email, website or app, post a privacy policy too."),
         ("Handle incidents","Keep a register of every incident, such as an email to the wrong person or a hacked account. If serious harm is a real risk, notify the CAI and the people affected."),
         ("Assess before data goes out","Before personal information leaves Québec, or you adopt a new system that handles it, do a privacy impact assessment. An AI tool hosted outside Québec counts."),
         ("Be open about automated decisions","If a decision about a person is made only by automated processing, tell them, and let a human review it.")],
- band="<b style=\"color:#c9a227\">Using AI at work? Three habits.</b> Keep real personal information out of AI tools; use fictional examples or blank templates. Use a business plan and check its privacy settings. Write a one-page rule for staff. <b style=\"color:#c9a227\">Penalties:</b> up to $25 million or 4% of worldwide turnover (maximums, not typical).",
+ band="<b style=\"color:#c9a227\">Using AI at work? Three habits.</b> Keep real personal information out of AI tools; use fictional examples or blank templates. Use a business plan and check its privacy settings. Write a one-page rule for staff and train them on it. <b style=\"color:#c9a227\">Penalties:</b> up to $25 million or 4% of worldwide turnover (maximums, not typical).",
  cta="Not sure your AI plan fits these habits? Get a free feasibility check.",site="biz.aiwithrobert.com · biz@aiwithrobert.com",
- fine="General information, not legal advice and not a compliance certification. CAI = Commission d’accès à l’information; official guidance: cai.gouv.qc.ca. AI with Robert for Business is an independent practice of Robert Simon, Greater Montréal."),
+ fine="General information, not legal advice and not a compliance certification. CAI = Commission d’accès à l’information; official guidance: cai.gouv.qc.ca. AI With Robert for Business is an independent practice of Robert Simon, Greater Montréal."),
 "fr":dict(lang="fr",title="Aperçu d’une page sur la Loi 25, français",tag="POUR ENTREPRISES",lab="QUÉBEC · LOI 25",h1="La Loi 25, en mots simples",
  intro=("<b>C’est quoi, la Loi 25?</b> La loi québécoise modernisée sur la protection des renseignements personnels dans le secteur privé. Sa règle principale : si vous recueillez, utilisez ou conservez des renseignements personnels sur des personnes au Québec, vous devez les protéger, être transparent sur leur usage et en répondre. "
-        "<b>Pourquoi on vous parle d’IA :</b> inscrire les détails d’un client ou d’un employé dans un outil d’IA, c’est utiliser ces renseignements, et l’outil peut les envoyer hors Québec. La loi vise les entreprises de toute taille."),
+        "<b>Pourquoi on vous parle d’IA :</b> inscrire les détails d’un client ou d’un employé dans un outil d’IA, c’est utiliser ces renseignements, et l’outil peut les envoyer hors Québec. Aucune exemption générale pour les petites entreprises; les entreprises individuelles peuvent être visées."),
  sub="Ce que la loi exige, et quoi faire",
  boxes=[("Soyez responsable","Désignez un responsable de la protection des renseignements personnels (le dirigeant, par défaut) et publiez son titre et ses coordonnées sur votre site."),
         ("Soyez clair, recueillez peu","Dites aux gens ce que vous recueillez, pourquoi et qui y a accès, y compris l’IA et les autres services externes. Obtenez leur consentement et ne recueillez que le nécessaire."),
-        ("Mettez-le par écrit","Consignez votre façon de gérer les renseignements personnels et publiez l’essentiel sur votre site, en langage simple. Si vous en recueillez par courriel, site ou application, ajoutez une politique de confidentialité. Formez le personnel."),
+        ("Mettez-le par écrit","Consignez votre façon de gérer les renseignements personnels et publiez l’essentiel sur votre site, en langage simple. Si vous en recueillez par courriel, site ou application, ajoutez une politique de confidentialité."),
         ("Gérez les incidents","Tenez un registre de chaque incident, comme un courriel envoyé à la mauvaise personne ou un compte piraté. Si un préjudice sérieux est un risque réel, avisez la CAI et les personnes concernées."),
         ("Évaluez d’abord les risques","Avant que des renseignements quittent le Québec, ou que vous adoptiez un nouveau système qui les traite, faites une évaluation des facteurs relatifs à la vie privée. Un outil d’IA hébergé hors Québec compte."),
         ("Décisions automatisées","Si une décision sur une personne est prise uniquement par traitement automatisé, informez-la et permettez un examen par un humain.")],
- band="<b style=\"color:#c9a227\">L’IA au travail? Trois habitudes.</b> Gardez les vrais renseignements personnels hors des outils d’IA; utilisez des exemples fictifs ou des modèles vierges. Utilisez un forfait pour entreprise et vérifiez ses paramètres de confidentialité. Rédigez une règle d’une page pour le personnel. <b style=\"color:#c9a227\">Sanctions :</b> jusqu’à 25 M$ ou 4 % du chiffre d’affaires mondial (maximums, non habituels).",
- cta="Votre forfait d’IA convient-il à ces habitudes? Obtenez une vérification de faisabilité gratuite.",site="biz.aiwithrobert.com/fr/ · biz@aiwithrobert.com",
- fine="Information générale, et non un avis juridique ni une attestation de conformité. CAI = Commission d’accès à l’information; consultez cai.gouv.qc.ca. AI with Robert pour entreprises est une pratique indépendante de Robert Simon, Grand Montréal."),
+ band="<b style=\"color:#c9a227\">L’IA au travail? Trois habitudes.</b> Gardez les vrais renseignements personnels hors des outils d’IA; utilisez des exemples fictifs ou des modèles vierges. Utilisez un forfait pour entreprise et vérifiez ses paramètres de confidentialité. Rédigez une règle d’une page pour le personnel et formez-le. <b style=\"color:#c9a227\">Sanctions :</b> jusqu’à 25 M$ ou 4 % du chiffre d’affaires mondial (maximums, non habituels).",
+ cta="Votre forfait d’IA convient-il à ces habitudes? Obtenez une évaluation gratuite de faisabilité.",site="biz.aiwithrobert.com/fr/ · biz@aiwithrobert.com",
+ fine="Information générale, et non un avis juridique ni une attestation de conformité. CAI = Commission d’accès à l’information; consultez cai.gouv.qc.ca. AI With Robert pour entreprises est une pratique indépendante de Robert Simon, Grand Montréal."),
 }
 def box(i,t,b):
     hi = i in (3,5)
@@ -64,8 +64,8 @@ def page(c):
 <div style="width:816px;height:1056px;box-sizing:border-box;background:#ffffff;color:#11304c;display:flex;flex-direction:column;font-family:Inter,system-ui,sans-serif">
 <div style="background:#11304c;padding:18px 48px;display:flex;align-items:center;justify-content:space-between">
 <div style="display:flex;align-items:center;gap:12px">
-<div style="width:52px;height:52px;border-radius:10px;background:#ffffff;display:flex;align-items:center;justify-content:center"><img src="{LOGO}" alt="AI with Robert for Business logo" style="width:44px;height:44px;object-fit:contain"></div>
-<div style="color:#ffffff;font-weight:700;font-size:17px;line-height:1.15">AI with Robert<div style="color:#c9a227;font-weight:600;font-size:12px;letter-spacing:.04em">{c["tag"]}</div></div>
+<div style="width:52px;height:52px;border-radius:10px;background:#ffffff;display:flex;align-items:center;justify-content:center"><img src="{LOGO}" alt="AI With Robert for Business logo" style="width:44px;height:44px;object-fit:contain"></div>
+<div style="color:#ffffff;font-weight:700;font-size:17px;line-height:1.15">AI With Robert<div style="color:#c9a227;font-weight:600;font-size:12px;letter-spacing:.04em">{c["tag"]}</div></div>
 </div>
 <div style="color:#c9a227;font-weight:700;font-size:12px;letter-spacing:.08em">{c["lab"]}</div>
 </div>

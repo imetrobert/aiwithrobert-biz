@@ -31,7 +31,7 @@ UI = {
             area="Greater Montréal", audience="Small businesses and professional practices of about 5 to 20 people", kinds={"service": "Service", "article": "Article"}),
  "fr": dict(lang="fr", home="/fr/", tag="pour entreprises", back="← Retour à la page principale", related="À lire aussi",
             switch="English", sitename="AI with Robert pour entreprises", contact="/fr/#contact",
-            cta="Envie de savoir si votre forfait d’IA actuel peut le faire? Commencez par une vérification de faisabilité gratuite.", book="Obtenir une vérification de faisabilité gratuite", write="Écrire",
+            cta="Envie de savoir si votre forfait d’IA actuel peut le faire? Commencez par une évaluation gratuite de faisabilité.", book="Obtenir une évaluation gratuite de faisabilité", write="Écrire",
             indep="AI with Robert pour entreprises est une pratique indépendante de Robert Simon. Elle n’est affiliée à aucun employeur, ni commanditée ou approuvée par aucun d’eux, y compris Bell Canada.",
             byline="Par Robert Simon · Grand Montréal", home_label="AI with Robert pour entreprises — accueil", bc_home="Accueil",
             area="Grand Montréal", audience="Petites entreprises et pratiques professionnelles d’environ 5 à 20 personnes", kinds={"service": "Service", "article": "Article"}),
