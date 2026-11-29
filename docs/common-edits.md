@@ -64,6 +64,9 @@ Wording: `nav-insights`, `insights-*` keys (EN + FR, same rule as everything els
 09:41 UTC, or Actions > Sync insights > Run workflow right after an issue is approved). Never edit that block by hand. The blog is English only, so the
 FR page shows the English title (its label and note are French). If the blog moves or is renamed: change `FEED` / links in the script and the `utm_source=biz-site` links.
 
+## Change the Law 25 one-page overview (PDFs)
+The two PDFs (`downloads/law-25-overview-en.pdf`, `downloads/law-25-apercu-fr.pdf`) are built from `scripts/build_law25_pdfs.py`. Edit the wording in the dict `C` at the top of that file (English and French side by side: `intro`, the six `boxes`, `band`, `cta`, `fine`). Commit to main: the workflow **Build Law 25 PDFs** rebuilds both PDFs and commits them (about 2 minutes; or Actions > Build Law 25 PDFs > Run workflow). Each PDF must stay ONE page: if the text is too long the workflow fails with "page is ... px tall"; shorten the text. Keep it general information, not legal advice, no compliance claim, and check wording against cai.gouv.qc.ca. The guide links to the PDFs from `scripts/pages_data.py` (id `law25`). The logo comes from `logo.PNG`.
+
 ## After any content change
 Bump `<lastmod>` for `/` and `/fr/` in `sitemap.xml`. The IndexNow workflow pings search engines on push.
 
