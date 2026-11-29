@@ -5,11 +5,11 @@
 ## Business
 Name: AI with Robert for Business (business branch of AI with Robert)
 Owner: Robert Simon
-In one sentence: AI with Robert for Business is the consulting practice of Robert Simon, an independent AI consultant in Montréal, Quebec, who helps small businesses (about 5-20 people) get more from the AI tools they already pay for, in English or French.
+In one sentence: AI with Robert for Business is the consulting practice of Robert Simon, an independent AI consultant in Montréal, Quebec, who helps independent professionals and small businesses (up to 20 people) get more from the AI tools they already pay for, in English or French.
 Not to be confused with: other people or businesses using a similar name, including aiwithrobert.live.
-Type: Independent AI consulting and automation for small businesses and professional practices (about 5–20 people); platform-neutral
+Type: Independent AI consulting and automation for independent professionals, small businesses and professional practices (up to 20 people); platform-neutral
 Core idea: help small businesses and professional practices (any sector: professional services, trades, retail, health and wellness and more) get real value from AI — beginners are helped to choose tools that fit their needs and budget, and current subscribers (ChatGPT, Google Gemini, Microsoft Copilot, Claude, and other affordable tools) get more from what they already pay for. The core engagement is a scoped working session whose outcome is written documentation with prompts tailored to the client's tasks plus workflows configured around their recurring tasks, with a walkthrough so they can reuse them; follow-up sessions refine or expand and are scoped the same way. No enterprise platform and no custom software. AI agents are offered where they pay off, with human oversight
-Location: Montréal, Quebec, Canada (based in Côte Saint-Luc, H4W) — serves all of Greater Montréal, in person or online
+Location: Montréal, Quebec, Canada (based in Côte Saint-Luc, H4W) — serves Montréal’s West End first, from Côte-Saint-Luc to Pointe-Claire, and Greater Montréal, in person or online
 Languages: English and French
 Phone: 514-250-8491
 Email: biz@aiwithrobert.com
@@ -28,10 +28,11 @@ Discover (find repetitive, time-consuming work) → Design (practical solutions 
 First step for new clients: a free feasibility check on the home page (about two minutes). The visitor names the AI plan they pay for and up to three things they want it to do, and sees a preliminary Yes, Partly or No for each. A free 15-minute call to scope the work follows.
 
 ## Services
-- AI Opportunity Assessment: review existing AI subscriptions and processes, identify and prioritize repetitive tasks, estimate time savings and ROI, practical roadmap.
+- AI Consulting (AI Opportunity Assessment): review existing AI subscriptions and processes, identify and prioritize repetitive tasks, estimate time savings and ROI, practical roadmap.
+- ChatGPT, Gemini and Copilot Consulting: get more value from the affordable AI subscriptions already paid for, with platform-neutral advice on which tool fits which task and written setup notes.
 - AI Workflow Automation: incoming documents, extracting information from forms and emails, quotes and proposals, customer inquiry sorting, recurring reports, follow-ups.
 - AI Agents & Advanced Automation: AI assistants that perform defined tasks inside the client's own AI plan, research, AI-assisted customer support, human approval; limited to what the plan supports.
-- Practical AI Training & Enablement (for larger teams needing more than a working session): employee training on the AI tools and workflows in use, reusable workflows, responsible use (including Quebec Law 25 awareness; practical guidance, not legal advice).
+- Practical AI Training & Enablement (for independent professionals and small teams): staff training on the AI tools and workflows in use, reusable workflows, responsible use (including Quebec Law 25 awareness; practical guidance, not legal advice).
 - Speaking for business groups and networking organizations (e.g., BNI chapters, chambers).
 Capabilities vary by plan, tool and integration; extra services or paid APIs are explained up front.
 Pricing (CAD, before GST and QST; final scope and price confirmed in writing): AI Opportunity Assessment from $900 (up to 5 people; $1,800 for 6 to 20); AI Workflow Setup from $2,000 per workflow; Team Training Session $1,500 for up to 10 people (+$100 per extra person); Starter Bundle $3,950. Talks from $500; monthly support $300; extra help $150/hour. The client buys their own AI subscription directly from the vendor.
