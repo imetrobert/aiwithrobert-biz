@@ -480,7 +480,7 @@ PAGES = [
  },
 
  {
-  "id": "law25", "kind": "article", "related": ["training", "subs", "clinics", "offices", "realestate"],
+  "id": "law25", "kind": "article", "related": ["training", "subs", "clinics", "offices", "realestate", "montreal"],
   "en": dict(
     slug="what-not-to-paste-into-ai-quebec-law-25",
     title="What Not to Paste into AI: A Quebec Small-Business Guide to Law 25",
@@ -559,7 +559,7 @@ PAGES = [
   ),
  },
  {
-  "id": "clinics", "kind": "article", "related": ["law25", "training", "subs"],
+  "id": "clinics", "kind": "article", "related": ["law25", "training", "subs", "montreal"],
   "en": dict(
     slug="ai-for-dental-physio-and-wellness-clinics-montreal",
     title="AI for Montréal Clinics: Practical Uses for Dental, Physio and Wellness Offices",
@@ -585,7 +585,9 @@ PAGES = [
 <p>Pick the message your front desk writes most often. Write it down once, test it for a week and see whether it really saves time. If it does, add a second task. If you are not sure where to start, the free feasibility check tells you whether a task is worth doing and which plan fits.</p>
 """,
     faq=[("Can a clinic use AI without putting patient information in it?", "Yes. Reminders, new-patient sheets, closure notices and replies to general questions can all be written from your own wording and policies, with no patient names or health details. Staff should read every message before it is sent."),
-         ("Does this need to connect to my booking software?", "No. A low-cost plan works on text you paste in and copy out. Connecting to booking or billing software is a separate question and usually costs more, so test the simple version first.")],
+         ("Does this need to connect to my booking software?", "No. A low-cost plan works on text you paste in and copy out. Connecting to booking or billing software is a separate question and usually costs more, so test the simple version first."),
+         ("What can the front desk of a small clinic use AI for?", "Repeated writing: appointment reminders, recall messages, new-patient information sheets, closure notices and drafts of replies to common questions, all in English and French. Clinical decisions and anything involving patient details stay with your staff."),
+         ("How much does it cost to try AI in a small clinic?", "A business AI plan typically costs around $20 to $30 a month per user, paid by the clinic directly to the vendor. Start with one task and one plan, and keep it only if it saves your team time.")],
   ),
   "fr": dict(
     slug="ia-pour-cliniques-dentaires-physio-et-bien-etre-montreal",
@@ -612,11 +614,13 @@ PAGES = [
 <p>Choisissez le message que votre accueil écrit le plus souvent. Rédigez-le une fois, mettez-le à l’essai pendant une semaine et voyez s’il fait vraiment gagner du temps. Si oui, ajoutez une deuxième tâche. Si vous ne savez pas par où commencer, l’analyse de faisabilité gratuite vous dit si une tâche en vaut la peine et quel forfait convient.</p>
 """,
     faq=[("Une clinique peut-elle utiliser l’IA sans y mettre de renseignements sur les patients?", "Oui. Les rappels, les fiches pour nouveaux patients, les avis de fermeture et les réponses aux questions générales peuvent tous être rédigés à partir de vos propres textes et politiques, sans nom de patient ni détail de santé. Le personnel doit relire chaque message avant l’envoi."),
-         ("Faut-il la relier à mon logiciel de rendez-vous?", "Non. Un forfait abordable travaille sur du texte que vous collez et que vous copiez ensuite. Relier un logiciel de rendez-vous ou de facturation est une autre question, et cela coûte généralement plus cher; essayez d’abord la version simple.")],
+         ("Faut-il la relier à mon logiciel de rendez-vous?", "Non. Un forfait abordable travaille sur du texte que vous collez et que vous copiez ensuite. Relier un logiciel de rendez-vous ou de facturation est une autre question, et cela coûte généralement plus cher; essayez d’abord la version simple."),
+         ("À quoi le comptoir d’accueil d’une petite clinique peut-il servir l’IA?", "À la rédaction répétée : rappels de rendez-vous, messages de relance, fiches d’information pour nouveaux patients, avis de fermeture et brouillons de réponses aux questions courantes, en français et en anglais. Les décisions cliniques et tout ce qui touche les détails des patients restent entre les mains de votre personnel."),
+         ("Combien coûte un essai de l’IA dans une petite clinique?", "Un forfait d’IA pour entreprise coûte généralement de 20 à 30 $ par mois par utilisateur, payé directement au fournisseur par la clinique. Commencez par une tâche et un forfait, et ne le gardez que s’il fait gagner du temps à votre équipe.")],
   ),
  },
  {
-  "id": "offices", "kind": "article", "related": ["law25", "training", "subs"],
+  "id": "offices", "kind": "article", "related": ["law25", "training", "subs", "montreal"],
   "en": dict(
     slug="ai-for-accountants-notaries-and-professional-offices-montreal",
     title="AI for Montréal Accountants, Notaries and Professional Offices: Practical Uses",
@@ -642,7 +646,9 @@ PAGES = [
 <p>Choose the message you send most often in your busiest month. Build it once, test it on a few real cases with the names removed and keep it only if it saves time. The free feasibility check can tell you whether it is worth building and which plan fits.</p>
 """,
     faq=[("Can AI prepare tax returns or legal documents for my clients?", "This guide is about drafting and admin, not about preparing returns or legal documents. The professional stays responsible for the work, and every figure, rule and date should be checked against official sources."),
-         ("Can I paste client emails into an AI tool?", "Not as they are. Remove names, account numbers and identifying details first, or write from a template. Confidentiality and Law 25 apply to small offices, so ask your professional order or a qualified advisor about anything sensitive.")],
+         ("Can I paste client emails into an AI tool?", "Not as they are. Remove names, account numbers and identifying details first, or write from a template. Confidentiality and Law 25 apply to small offices, so ask your professional order or a qualified advisor about anything sensitive."),
+         ("What can a small accounting or notary office use AI for?", "Drafting and admin: requests for missing documents, deadline reminders, meeting recaps, plain-language explanations and first drafts from your own templates, in English and French. The professional reviews everything before it goes to a client."),
+         ("Can AI make mistakes with tax or legal details?", "Yes. It can state a rate, date or rule that is wrong or out of date. Always confirm figures and rules against Revenu Québec, the Canada Revenue Agency or your professional order before relying on them.")],
   ),
   "fr": dict(
     slug="ia-pour-comptables-notaires-et-bureaux-professionnels-montreal",
@@ -669,11 +675,13 @@ PAGES = [
 <p>Choisissez le message que vous envoyez le plus souvent pendant votre mois le plus chargé. Montez-le une fois, mettez-le à l’essai sur quelques cas réels sans les noms et ne le gardez que s’il fait gagner du temps. L’analyse de faisabilité gratuite peut vous dire si cela en vaut la peine et quel forfait convient.</p>
 """,
     faq=[("L’IA peut-elle préparer les déclarations de revenus ou les documents juridiques de mes clients?", "Ce guide porte sur la rédaction et l’administration, et non sur la préparation de déclarations ou de documents juridiques. Le professionnel reste responsable du travail, et chaque chiffre, règle et date doit être vérifié à des sources officielles."),
-         ("Puis-je coller des courriels de clients dans un outil d’IA?", "Pas tels quels. Retirez d’abord les noms, les numéros de compte et les détails identifiants, ou rédigez à partir d’un modèle. La confidentialité et la Loi 25 s’appliquent aux petits bureaux; demandez donc à votre ordre professionnel ou à un conseiller qualifié pour tout ce qui est sensible.")],
+         ("Puis-je coller des courriels de clients dans un outil d’IA?", "Pas tels quels. Retirez d’abord les noms, les numéros de compte et les détails identifiants, ou rédigez à partir d’un modèle. La confidentialité et la Loi 25 s’appliquent aux petits bureaux; demandez donc à votre ordre professionnel ou à un conseiller qualifié pour tout ce qui est sensible."),
+         ("À quoi un petit bureau de comptabilité ou de notariat peut-il servir l’IA?", "À la rédaction et à l’administration : demandes de documents manquants, rappels d’échéance, résumés de rencontre, explications en langage simple et premières versions à partir de vos propres modèles, en français et en anglais. Le professionnel relit tout avant l’envoi au client."),
+         ("L’IA peut-elle se tromper sur des détails fiscaux ou juridiques?", "Oui. Elle peut indiquer un taux, une date ou une règle erronés ou périmés. Confirmez toujours les chiffres et les règles auprès de Revenu Québec, de l’Agence du revenu du Canada ou de votre ordre professionnel avant de vous y fier.")],
   ),
  },
  {
-  "id": "realestate", "kind": "article", "related": ["law25", "training", "subs"],
+  "id": "realestate", "kind": "article", "related": ["law25", "training", "subs", "montreal"],
   "en": dict(
     slug="ai-for-real-estate-brokers-and-condo-managers-montreal",
     title="AI for Montréal Real Estate Brokers and Condo Managers: Practical Uses",
@@ -699,7 +707,9 @@ PAGES = [
 <p>Pick the notice or description you write most often. Build it once, test it on a real example and keep it if it saves you time. The free feasibility check can confirm whether it is worth setting up and which plan fits.</p>
 """,
     faq=[("Can AI write my listing descriptions in English and French?", "Yes, as a first draft from the facts you give it. You must check every statement, because AI can add details that are not true, and a listing has to follow your brokerage's and regulator's rules."),
-         ("Can AI replace the formal notices that tenants and co-owners must receive?", "No. It can help draft the plain message, but formal notices have legal requirements for content and delivery. Check those with a qualified advisor or the relevant authority.")],
+         ("Can AI replace the formal notices that tenants and co-owners must receive?", "No. It can help draft the plain message, but formal notices have legal requirements for content and delivery. Check those with a qualified advisor or the relevant authority."),
+         ("Can AI help with condo board meeting minutes?", "Yes, as a first draft. You paste your own notes, with personal details removed, and the AI drafts minutes in your usual format with the decisions and who does what. The board reviews and corrects them before they are final."),
+         ("What should I check before publishing an AI-written listing?", "Every statement of fact: size, renovations, features and location details. AI can add details that are not true. The listing must also follow your brokerage's and your regulator's rules.")],
   ),
   "fr": dict(
     slug="ia-pour-courtiers-immobiliers-et-gestionnaires-de-condos-montreal",
@@ -726,7 +736,82 @@ PAGES = [
 <p>Choisissez l’avis ou la description que vous écrivez le plus souvent. Montez-le une fois, mettez-le à l’essai sur un exemple réel et gardez-le s’il vous fait gagner du temps. L’analyse de faisabilité gratuite peut confirmer si cela vaut la peine et quel forfait convient.</p>
 """,
     faq=[("L’IA peut-elle rédiger mes descriptions d’annonces en français et en anglais?", "Oui, comme première version à partir des faits que vous lui donnez. Vous devez vérifier chaque énoncé, car l’IA peut ajouter des détails qui ne sont pas vrais, et une annonce doit respecter les règles de votre agence et de votre organisme de réglementation."),
-         ("L’IA peut-elle remplacer les avis formels que les locataires et les copropriétaires doivent recevoir?", "Non. Elle peut aider à rédiger le message simple, mais les avis formels ont des exigences légales de contenu et de remise. Vérifiez-les auprès d’un conseiller qualifié ou de l’autorité concernée.")],
+         ("L’IA peut-elle remplacer les avis formels que les locataires et les copropriétaires doivent recevoir?", "Non. Elle peut aider à rédiger le message simple, mais les avis formels ont des exigences légales de contenu et de remise. Vérifiez-les auprès d’un conseiller qualifié ou de l’autorité concernée."),
+         ("L’IA peut-elle aider avec les procès-verbaux d’un conseil de copropriété?", "Oui, comme première version. Vous collez vos propres notes, sans les détails personnels, et l’IA rédige un procès-verbal dans votre format habituel avec les décisions et qui fait quoi. Le conseil le révise et le corrige avant qu’il soit final."),
+         ("Que faut-il vérifier avant de publier une annonce rédigée avec l’IA?", "Chaque énoncé de fait : superficie, rénovations, caractéristiques et détails du quartier. L’IA peut ajouter des détails qui ne sont pas vrais. L’annonce doit aussi respecter les règles de votre agence et de votre organisme de réglementation.")],
+  ),
+ },
+ {
+  "id": "montreal", "kind": "article", "related": ["clinics", "offices", "realestate", "law25", "feasibility", "subs"],
+  "en": dict(
+    slug="ai-for-small-business-montreal-guides",
+    title="AI for Small Business in Montréal: Guides by Industry and Where to Start",
+    desc="A short map of practical AI guides for Montréal small businesses: clinics, professional offices, real estate and condo managers, Law 25, and a free feasibility check.",
+    h1="AI for small business in Montréal: where to start",
+    intro="Most small businesses in Montréal already pay for an AI tool such as ChatGPT, Gemini or Copilot and use it mainly to polish emails. This page gathers the guides on this site so you can find the one that matches your business, in English or French.",
+    body="""
+<h2>Start here</h2>
+<ul>
+<li><a href="/articles/free-ai-feasibility-check-small-business/">The free AI feasibility check</a>: find out what your current AI plan can and cannot do before you spend anything.</li>
+<li><a href="/articles/what-not-to-paste-into-ai-quebec-law-25/">What not to paste into AI</a>: a plain-language guide to Quebec's Law 25 for small businesses. General guidance, not legal advice.</li>
+</ul>
+<h2>Guides by industry</h2>
+<ul>
+<li><a href="/articles/ai-for-dental-physio-and-wellness-clinics-montreal/">Clinics</a>: dental, physiotherapy, optometry and wellness practices.</li>
+<li><a href="/articles/ai-for-accountants-notaries-and-professional-offices-montreal/">Professional offices</a>: accountants, bookkeepers, notaries, lawyers and advisors.</li>
+<li><a href="/articles/ai-for-real-estate-brokers-and-condo-managers-montreal/">Real estate and condo managers</a>: brokers, property managers and building administrators.</li>
+</ul>
+<h2>Choosing and using your tools</h2>
+<ul>
+<li><a href="/articles/chatgpt-vs-gemini-vs-copilot-small-business/">ChatGPT, Gemini or Copilot: which one for a small business?</a></li>
+<li><a href="/articles/get-more-from-your-ai-subscriptions/">Getting more from the AI subscriptions you already pay for</a></li>
+<li><a href="/articles/monthly-ai-briefing-small-canadian-businesses/">The monthly AI briefing for small Canadian businesses</a></li>
+</ul>
+<h2>Services</h2>
+<ul>
+<li><a href="/services/ai-consulting-small-business-montreal/">AI consulting for small businesses</a></li>
+<li><a href="/services/workflow-automation-small-business/">Workflow automation</a></li>
+<li><a href="/services/practical-ai-staff-training/">Practical AI training for your staff</a></li>
+</ul>
+<p>Starting prices are on the <a href="/">home page</a>. Your business buys its own AI subscription directly from the vendor, and everything offered here is limited to what that plan can do.</p>
+""",
+    faq=[("Where should a small business in Montréal start with AI?", "Start with one repeated task, such as a client email, a quote or a notice, and test it on the AI plan you already pay for. The free feasibility check tells you whether a task is worth building and which plan fits."),
+         ("Are these guides available in French?", "Yes. Every guide and service page on this site has a French version, and the French pages link to each other.")],
+  ),
+  "fr": dict(
+    slug="ia-petites-entreprises-montreal-guides",
+    title="L’IA pour les petites entreprises de Montréal : guides par secteur et par où commencer",
+    desc="Plan des guides pratiques sur l’IA pour les petites entreprises de Montréal : cliniques, bureaux professionnels, immobilier et condos, Loi 25 et analyse de faisabilité.",
+    h1="L’IA pour les petites entreprises de Montréal : par où commencer",
+    intro="La plupart des petites entreprises de Montréal paient déjà pour un outil d’IA comme ChatGPT, Gemini ou Copilot et s’en servent surtout pour peaufiner des courriels. Cette page rassemble les guides de ce site pour que vous trouviez celui qui correspond à votre entreprise, en français ou en anglais.",
+    body="""
+<h2>Pour commencer</h2>
+<ul>
+<li><a href="/fr/articles/verification-faisabilite-ia-gratuite-petite-entreprise/">L’analyse de faisabilité gratuite en IA</a> : découvrez ce que votre forfait actuel peut et ne peut pas faire avant de dépenser quoi que ce soit.</li>
+<li><a href="/fr/articles/quoi-ne-pas-coller-dans-ia-loi-25-quebec/">Quoi ne pas coller dans l’IA</a> : un guide simple de la Loi 25 pour les petites entreprises du Québec. Information générale, et non conseils juridiques.</li>
+</ul>
+<h2>Guides par secteur</h2>
+<ul>
+<li><a href="/fr/articles/ia-pour-cliniques-dentaires-physio-et-bien-etre-montreal/">Cliniques</a> : dentisterie, physiothérapie, optométrie et bien-être.</li>
+<li><a href="/fr/articles/ia-pour-comptables-notaires-et-bureaux-professionnels-montreal/">Bureaux professionnels</a> : comptables, teneurs de livres, notaires, avocats et conseillers.</li>
+<li><a href="/fr/articles/ia-pour-courtiers-immobiliers-et-gestionnaires-de-condos-montreal/">Immobilier et gestionnaires de condos</a> : courtiers, gestionnaires d’immeubles et administrateurs.</li>
+</ul>
+<h2>Choisir et utiliser vos outils</h2>
+<ul>
+<li><a href="/fr/articles/chatgpt-gemini-copilot-petite-entreprise/">ChatGPT, Gemini ou Copilot : lequel pour une petite entreprise?</a></li>
+<li><a href="/fr/articles/tirer-plus-de-vos-abonnements-ia/">Tirer plus des abonnements d’IA que vous payez déjà</a></li>
+<li><a href="/fr/articles/breve-mensuelle-ia-petites-entreprises-canadiennes/">La brève mensuelle sur l’IA pour les petites entreprises canadiennes</a></li>
+</ul>
+<h2>Services</h2>
+<ul>
+<li><a href="/fr/services/conseil-ia-petite-entreprise-montreal/">Conseil en IA pour petites entreprises</a></li>
+<li><a href="/fr/services/automatisation-flux-de-travail-ia/">Automatisation des flux de travail</a></li>
+<li><a href="/fr/services/formation-pratique-ia-employes/">Formation pratique en IA pour votre personnel</a></li>
+</ul>
+<p>Les prix de départ sont sur la <a href="/fr/">page d’accueil</a>. Votre entreprise achète son propre abonnement d’IA directement auprès du fournisseur, et tout ce qui est offert ici se limite à ce que ce forfait peut faire.</p>
+""",
+    faq=[("Par où une petite entreprise de Montréal devrait-elle commencer avec l’IA?", "Commencez par une tâche répétée, comme un courriel à un client, une soumission ou un avis, et mettez-la à l’essai avec le forfait d’IA que vous payez déjà. L’analyse de faisabilité gratuite vous dit si une tâche en vaut la peine et quel forfait convient."),
+         ("Ces guides existent-ils en français?", "Oui. Chaque guide et chaque page de service de ce site a une version française, et les pages françaises renvoient les unes aux autres.")],
   ),
  },
 ]
