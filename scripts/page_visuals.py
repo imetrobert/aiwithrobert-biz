@@ -236,26 +236,6 @@ VISUALS.update({
            ("Préparation et organisation avec l’aide de l’IA", "Les renseignements sont organisés, les informations manquantes repérées et un brouillon est préparé."),
            ("Vérification et approbation humaines", "Vous vérifiez et approuvez avant d’envoyer des communications importantes ou de modifier ou partager des renseignements.")]),
  },
- "training": {
-  "en": dict(note="", flow_title="How a training session works", hi=3,
-    steps=[("We talk", "About your team and your tools; I suggest a format."),
-           ("Built around your work", "Your own tasks and tools, not generic examples."),
-           ("You practise", "Reusable prompts and workflows, with privacy in mind."),
-           ("You maintain it", "Your team learns to improve the workflows itself.")],
-    pairs_title="Two ways to go further", left="Option", right="What it is",
-    rows=[("Scoped working session", "The core offer for a small team: it produces documentation and configured workflows"),
-          ("Employee training", "A separate, optional service for teams that want to go further"),
-          ("Language", "English, French, or both, to suit your team")]),
-  "fr": dict(note="", flow_title="Comment se déroule une formation", hi=3,
-    steps=[("Nous discutons", "De votre équipe et de vos outils; je propose un format."),
-           ("Conçue autour de votre travail", "Vos propres tâches et outils, pas des exemples génériques."),
-           ("Vous pratiquez", "Des requêtes et flux réutilisables, en pensant à la vie privée."),
-           ("Vous l’entretenez", "Votre équipe apprend à améliorer elle-même les flux de travail.")],
-    pairs_title="Deux façons d’aller plus loin", left="Option", right="En quoi cela consiste",
-    rows=[("Séance de travail ciblée", "L’offre de base pour une petite équipe : elle produit de la documentation et des flux configurés"),
-          ("Formation des employés", "Un service distinct et facultatif pour les équipes qui veulent aller plus loin"),
-          ("Langue", "Anglais, français ou les deux, selon votre équipe")]),
- },
 })
 
 # At a glance box on every article (token [[GLANCE]] at the top of each article body).

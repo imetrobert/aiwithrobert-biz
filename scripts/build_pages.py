@@ -81,6 +81,8 @@ COPY_JS = ("<script>document.querySelectorAll('.prompt button').forEach(function
 
 FLOW3_CSS = "@media(min-width:720px){.flow3{grid-template-columns:repeat(3,1fr);gap:1.2rem}.flow3 li{padding:2.8rem .9rem .9rem}.flow3 li:before{left:.9rem;top:.75rem}.flow3 li+li:after{left:-1.2rem;top:1.6rem;width:1.2rem;height:2px}}"  # only emitted on pages that use the three-stage diagram
 
+LABEL_CSS = ".svc-label{color:#8a6d0b;font-size:.9rem;font-weight:700;letter-spacing:.02em;margin:0 0 .2rem}"  # only emitted on pages that set the optional `label` field
+
 def visual_blocks(lang, pid):
     """Return ({token: html}, needs_copy_script) for one page and language."""
     v = VISUALS.get(pid, {}).get(lang)
@@ -124,6 +126,7 @@ def render(lang, p):
     here, there = url(lang, p), url(other, p)
     by_id = {x["id"]: x for x in PAGES}
     rel = "".join(f'<li><a href="{url(lang, by_id[i])}">{E(by_id[i][lang].get("name", by_id[i][lang]["h1"]))}</a></li>' for i in p["related"])
+    label_html = f'<p class="svc-label">{E(d["label"])}</p>\n' if d.get("label") else ""
     faq = [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": t}} for q, t in d["faq"]]
     if p["kind"] == "service":
         main = {"@type": "Service", "@id": here + "#service", "name": d.get("name", d["h1"]), "description": d["desc"], "url": here,
@@ -168,7 +171,7 @@ def render(lang, p):
 <script type="application/ld+json">
 {ld}
 </script>
-<style>{CSS}{FLOW3_CSS if 'flow flow3' in body else ''}</style>
+<style>{CSS}{FLOW3_CSS if 'flow flow3' in body else ''}{LABEL_CSS if d.get('label') else ''}</style>
 </head>
 <body>
 <header><div class="bar">
@@ -177,7 +180,7 @@ def render(lang, p):
 </div></header>
 <main>
 <p class="meta">{u['byline']}</p>
-<h1>{E(d['h1'])}</h1>
+{label_html}<h1>{E(d['h1'])}</h1>
 <p class="lead">{d['intro']}</p>
 {body}
 <div class="cta" data-cap="swap"><p>{u['cta']}</p>
