@@ -8,55 +8,187 @@ PAGES = [
   "id": "consulting", "kind": "service", "related": ["platforms", "subs"],
   "en": dict(
     slug="ai-consulting-small-business-montreal",
-    title="AI Consulting for Small Businesses in Montréal",
-    desc="Independent AI consulting for small businesses in Greater Montréal. Find where AI can save time, using the tools you already pay for.",
-    h1="AI consulting for small businesses in Montréal",
-    intro="AI with Robert for Business helps small businesses and professional practices of about 5 to 20 people find where AI can genuinely save time, and put it to work with the subscriptions they already have.",
+    title="AI Consulting for Small Businesses | Montréal",
+    desc="Practical AI consulting for small businesses in Montréal. Find useful AI opportunities, choose the right tools and plan your next steps.",
+    h1="Make AI useful in your business. Start with the right advice.",
+    name="AI consulting for small businesses in Montréal",
+    intro="Practical AI consulting for independent professionals and small businesses.",
     body="""
-[[FLOW]]
-<h2>What the work looks like</h2>
-<p>It starts with an AI Opportunity Assessment. We review the AI subscriptions you already pay for and how they are used, map your processes, and spot the repetitive tasks that cost the most time.</p>
+<p>There is no shortage of AI tools, platforms and advice. But figuring out what actually makes sense for your business is another matter.</p>
+<p>You might be wondering whether ChatGPT, Gemini, Microsoft Copilot or Claude could help your business. Perhaps you’re already paying for one or more AI subscriptions but aren’t getting much value from them. Or you have recurring tasks that take too much time and wonder whether AI could make them easier.</p>
+<p>I help independent professionals and small businesses understand where AI can make a practical difference, which tools are worth considering and what to do next.</p>
+<p>The goal isn’t to introduce AI for its own sake. It’s to find useful improvements that make sense for your business, your budget and the way you work.</p>
+<p data-cap="hide"><a class="btn" href="/#feas-check">Start with a free feasibility check</a></p>
+<h2>Where could AI help your business?</h2>
+<p>Every business is different. The right starting point is understanding how you work today and where time or effort is being wasted.</p>
+<p>I can help you explore opportunities such as:</p>
+<h3>Getting more from the AI tools you already have</h3>
+<p>Understand what ChatGPT, Gemini, Microsoft Copilot or Claude can do for your business. Identify features you may not be using and practical ways to get more value from existing subscriptions.</p>
+<h3>Reducing repetitive administrative work</h3>
+<p>Look at recurring tasks such as answering customer questions, preparing emails, organizing information, creating documents and following up with clients.</p>
+<h3>Improving customer communication</h3>
+<p>Explore how AI can help prepare responses, organize inquiries, draft customer updates and make routine communication more consistent, while keeping you in control.</p>
+<h3>Choosing the right tools and approach</h3>
+<p>Compare suitable AI platforms and solutions based on your actual needs, budget, privacy considerations and existing software.</p>
+<h3>Exploring automation and AI agents</h3>
+<p>Understand whether a task would benefit from a simple workflow, an automation or a more capable AI agent. Not every problem needs an agent or a new platform.</p>
+<h2>From questions to a practical plan</h2>
+<p>My approach starts with your business, not a predetermined technology solution.</p>
+<ol>
+<li><strong>Understand your business:</strong> We discuss how you work, the tools you use and the tasks that take up your time.</li>
+<li><strong>Identify opportunities:</strong> We look for practical ways AI could help, along with tasks where a simpler improvement might be better.</li>
+<li><strong>Evaluate the options:</strong> I help you understand suitable tools, potential costs, limitations and privacy considerations.</li>
+<li><strong>Agree on priorities:</strong> We identify what is worth doing first and what can wait.</li>
+<li><strong>Put the plan into action:</strong> If you want hands-on help, we can move into workflow automation, AI agents, platform configuration or practical staff training.</li>
+</ol>
+<p>You decide how far to take things. There is no obligation to proceed with implementation.</p>
 <h2>What you get</h2>
+<p>The outcome depends on your needs and the scope we agree on. It may include:</p>
 <ul>
-<li>A prioritized list of opportunities, with time savings and return on investment estimated where the numbers allow</li>
-<li>A practical roadmap you can follow on your own or with my help</li>
-<li>Written documentation in plain language, with prompts tailored to your tasks</li>
+<li>A clearer understanding of where AI could help your business.</li>
+<li>Recommendations tailored to your day-to-day work.</li>
+<li>Guidance on suitable AI platforms and tools.</li>
+<li>Opportunities to improve repetitive tasks and processes.</li>
+<li>An understanding of likely costs, limitations and practical considerations.</li>
+<li>Prioritized recommendations and clear next steps.</li>
+<li>Hands-on help with implementation, if agreed.</li>
 </ul>
-<h2>Independent and platform-neutral</h2>
-<p>I am not tied to any vendor. I recommend what suits your business, which may be ChatGPT, Google Gemini, Microsoft Copilot, Claude or another affordable tool. What is possible depends on your plan, connectors and integrations, so I confirm what your subscriptions can actually do before suggesting anything.</p>
-<h2>Who it is for</h2>
-<p>Professional services, trades, retail, health and wellness practices and other small teams in Greater Montréal. Beginners with no AI subscription yet are welcome too.</p>
-<h2>How we start</h2>
-<p>With a free discovery call. We look at the tools you use and the tasks that eat your time, and you decide whether to go further. Starting prices are on the home page, and each engagement is scoped up front.</p>
+<p>The aim is to leave you with practical direction, not another complicated technology project.</p>
+<h2>Advice that starts with what you already use</h2>
+<p>You may not need another subscription or an expensive new system.</p>
+<p>I take a platform-neutral approach and look at what you already have, including ChatGPT, Google Gemini, Microsoft Copilot and Claude.</p>
+<p>Where possible, we start with your existing tools and subscriptions. If another service, integration or paid solution would be useful, I’ll explain why, what it costs and what alternatives are available before you commit.</p>
+<p>I also take a practical approach to responsible AI use. Privacy, access to business information, accuracy and human review all matter. AI should support your decisions, not make important business decisions without appropriate oversight.</p>
+<h2>Practical advice. Hands-on experience.</h2>
+<p>I’m Robert Simon, an independent AI consultant serving the West Island and Greater Montréal.</p>
+<p>I bring more than 25 years of technology experience, including experience at Bell Canada, and a practical understanding of how technology moves from an idea to something people can actually use.</p>
+<p>I work directly with you to understand your business, explain the options and help you make informed decisions. If the right solution involves building or configuring something, I can help with that too.</p>
+<p>You get straightforward advice, clear expectations and a scope agreed upon before work begins.</p>
+<h2>Let’s figure out where AI could make a difference.</h2>
+<p>You don’t need to know which tool to use or have a detailed project in mind. Start by telling me a little about your business and what you’d like to improve.</p>
+<p>We’ll explore whether there is a practical opportunity and what a sensible next step might look like.</p>
+<p data-cap="hide"><a class="btn" href="/#feas-check">Start with a free feasibility check</a></p>
+<h2>Frequently asked questions</h2>
+<h3>Do I need to know a lot about AI before we start?</h3>
+<p>No. You don’t need technical knowledge or a defined AI project. We start with your business, the way you work and the challenges you’d like to address.</p>
+<h3>Is this just an AI assessment or report?</h3>
+<p>No. The objective is to give you useful advice and a practical direction. Depending on the agreed scope, this could include recommendations, tool comparisons, a prioritized plan or hands-on implementation.</p>
+<h3>Do I need to buy new AI software?</h3>
+<p>Not necessarily. We first look at the subscriptions and tools you already use. If something additional would help, we’ll discuss the costs and alternatives before making a decision.</p>
+<h3>Can you help me decide between ChatGPT, Gemini, Copilot and Claude?</h3>
+<p>Yes. I can help compare their capabilities and suitability based on your business needs, existing software, budget and how you intend to use them.</p>
+<h3>Can you help implement your recommendations?</h3>
+<p>Yes. Depending on the requirements, I can help configure AI tools, improve workflows, set up practical automations, develop AI agents or provide staff training. The work and cost are agreed upon separately.</p>
+<h3>How much does AI consulting cost?</h3>
+<p>It depends on the nature and scope of the work. We’ll discuss your needs and agree on the scope and cost before any paid work begins.</p>
+<h3>Is AI suitable for a very small business or someone working independently?</h3>
+<p>Absolutely. You don’t need a large team or an enterprise technology budget. Some of the most useful opportunities involve improving everyday tasks for a single person or a small team.</p>
+<h3>Will AI handle my business decisions or communicate with customers automatically?</h3>
+<p>Not unless that is specifically agreed upon and appropriate for the task. We consider accuracy, privacy and human approval when deciding how a solution should work.</p>
+<p><strong>AI With Robert for Business</strong></p>
+<p>Practical AI advice and hands-on solutions for independent professionals and small businesses.</p>
+<p>Serving the West Island and Greater Montréal in English and French.</p>
 """,
-    faq=[("What does an AI consultant do for a small business?", "An AI consultant reviews the tools and processes a business already has, finds the repetitive tasks where AI can save time, and sets up practical, documented ways to use it. AI with Robert for Business does this for small businesses in Greater Montréal."),
-         ("Do I need an AI subscription before I start?", "No. Businesses with no AI subscription are welcome, and so are those already paying for tools like ChatGPT, Gemini, Copilot or Claude.")],
+    faq=[("Do I need to know a lot about AI before we start?", "No. You don’t need technical knowledge or a defined AI project. We start with your business, the way you work and the challenges you’d like to address."),
+         ("Is this just an AI assessment or report?", "No. The objective is to give you useful advice and a practical direction. Depending on the agreed scope, this could include recommendations, tool comparisons, a prioritized plan or hands-on implementation."),
+         ("Do I need to buy new AI software?", "Not necessarily. We first look at the subscriptions and tools you already use. If something additional would help, we’ll discuss the costs and alternatives before making a decision."),
+         ("Can you help me decide between ChatGPT, Gemini, Copilot and Claude?", "Yes. I can help compare their capabilities and suitability based on your business needs, existing software, budget and how you intend to use them."),
+         ("Can you help implement your recommendations?", "Yes. Depending on the requirements, I can help configure AI tools, improve workflows, set up practical automations, develop AI agents or provide staff training. The work and cost are agreed upon separately."),
+         ("How much does AI consulting cost?", "It depends on the nature and scope of the work. We’ll discuss your needs and agree on the scope and cost before any paid work begins."),
+         ("Is AI suitable for a very small business or someone working independently?", "Absolutely. You don’t need a large team or an enterprise technology budget. Some of the most useful opportunities involve improving everyday tasks for a single person or a small team."),
+         ("Will AI handle my business decisions or communicate with customers automatically?", "Not unless that is specifically agreed upon and appropriate for the task. We consider accuracy, privacy and human approval when deciding how a solution should work.")],
   ),
   "fr": dict(
     slug="conseil-ia-petite-entreprise-montreal",
-    title="Conseil en IA pour petites entreprises à Montréal",
-    desc="Conseil en IA indépendant pour les petites entreprises du Grand Montréal. Repérez où l’IA peut vous faire gagner du temps avec les outils que vous payez déjà.",
-    h1="Conseil en IA pour petites entreprises à Montréal",
-    intro="AI with Robert pour entreprises aide les petites entreprises et pratiques professionnelles d’environ 5 à 20 personnes à repérer où l’IA peut réellement faire gagner du temps, puis à la mettre au travail avec les abonnements qu’elles ont déjà.",
+    title="Conseil en IA pour petites entreprises | Montréal",
+    desc="Des conseils pratiques en IA pour votre petite entreprise. Découvrez les possibilités, choisissez les bons outils et passez à l’action.",
+    h1="Faites de l’IA un outil utile pour votre entreprise. Commencez par les bons conseils.",
+    name="Conseil en IA pour petites entreprises à Montréal",
+    intro="Des conseils pratiques en intelligence artificielle pour les professionnels autonomes et les petites entreprises.",
     body="""
-[[FLOW]]
-<h2>En quoi consiste le travail</h2>
-<p>Tout commence par une évaluation des occasions d’IA. Nous passons en revue les abonnements d’IA que vous payez déjà et la façon dont ils sont utilisés, nous cartographions vos processus et nous repérons les tâches répétitives qui coûtent le plus de temps.</p>
+<p>Les outils d’IA, les plateformes et les conseils ne manquent pas. Mais savoir ce qui est réellement pertinent pour votre entreprise, c’est une autre histoire.</p>
+<p>Vous vous demandez peut-être si ChatGPT, Gemini, Microsoft Copilot ou Claude pourrait vous aider. Vous payez peut-être déjà un ou plusieurs abonnements à des outils d’IA sans en tirer pleinement profit. Ou encore, certaines tâches répétitives vous prennent trop de temps et vous aimeriez savoir si l’IA pourrait vous simplifier la vie.</p>
+<p>Je vous aide à déterminer où l’IA peut apporter une réelle valeur à votre entreprise, quels outils méritent votre attention et quelles étapes envisager.</p>
+<p>L’objectif n’est pas d’intégrer l’IA simplement pour suivre la tendance. Il s’agit de trouver des améliorations utiles qui correspondent à votre réalité, à votre budget et à votre façon de travailler.</p>
+<p data-cap="hide"><a class="btn" href="/fr/#feas-check">Commencez par une évaluation gratuite de faisabilité</a></p>
+<h2>Où l’IA pourrait-elle être utile dans votre entreprise?</h2>
+<p>Chaque entreprise est différente. Il faut d’abord comprendre votre façon de travailler et repérer les tâches qui demandent trop de temps ou d’efforts.</p>
+<p>Je peux vous aider à explorer des possibilités comme :</p>
+<h3>Mieux profiter des outils d’IA que vous utilisez déjà</h3>
+<p>Découvrez ce que ChatGPT, Gemini, Microsoft Copilot ou Claude peuvent faire pour votre entreprise. Repérez les fonctionnalités que vous pourriez mieux exploiter et les façons pratiques de tirer davantage profit de vos abonnements actuels.</p>
+<h3>Réduire les tâches administratives répétitives</h3>
+<p>Examinez les tâches qui reviennent régulièrement : répondre aux questions des clients, préparer des courriels, organiser des renseignements, créer des documents ou faire des suivis.</p>
+<h3>Améliorer les communications avec vos clients</h3>
+<p>Voyez comment l’IA peut vous aider à préparer des réponses, organiser les demandes, rédiger des suivis et rendre vos communications courantes plus cohérentes, tout en vous laissant le contrôle.</p>
+<h3>Choisir les bons outils et la bonne approche</h3>
+<p>Comparez les plateformes et les solutions d’IA en fonction de vos besoins, de votre budget, de vos considérations en matière de confidentialité et des logiciels que vous utilisez déjà.</p>
+<h3>Explorer l’automatisation et les agents d’IA</h3>
+<p>Déterminez si une tâche pourrait bénéficier d’un processus simplifié, d’une automatisation ou d’un agent d’IA plus avancé. Chaque problème ne nécessite pas un agent ou une nouvelle plateforme.</p>
+<h2>De vos questions à un plan concret</h2>
+<p>Mon approche commence par votre entreprise, et non par une solution technologique prédéterminée.</p>
+<ol>
+<li><strong>Comprendre votre entreprise :</strong> Nous discutons de votre façon de travailler, des outils que vous utilisez et des tâches qui vous prennent du temps.</li>
+<li><strong>Repérer les possibilités :</strong> Nous cherchons des façons pratiques dont l’IA pourrait vous aider, tout en considérant les améliorations plus simples lorsqu’elles sont préférables.</li>
+<li><strong>Évaluer les options :</strong> Je vous aide à comprendre les outils appropriés, les coûts possibles, les limites et les considérations liées à la confidentialité.</li>
+<li><strong>Établir les priorités :</strong> Nous déterminons ce qui mérite d’être fait en premier et ce qui peut attendre.</li>
+<li><strong>Passer à l’action :</strong> Si vous souhaitez un accompagnement concret, nous pouvons passer à l’automatisation de processus, aux agents d’IA, à la configuration d’outils ou à la formation pratique de votre équipe.</li>
+</ol>
+<p>C’est vous qui décidez jusqu’où aller. Vous n’avez aucune obligation de poursuivre avec une mise en œuvre.</p>
 <h2>Ce que vous obtenez</h2>
+<p>Le résultat dépend de vos besoins et de la portée du mandat convenu. Il peut comprendre :</p>
 <ul>
-<li>Une liste priorisée d’occasions, avec le temps gagné et le rendement estimés lorsque les chiffres le permettent</li>
-<li>Une feuille de route concrète, à appliquer seul ou avec mon aide</li>
-<li>De la documentation rédigée en langage clair, avec des requêtes adaptées à vos tâches</li>
+<li>Une meilleure compréhension des possibilités offertes par l’IA pour votre entreprise.</li>
+<li>Des recommandations adaptées à votre travail quotidien.</li>
+<li>Des conseils sur les plateformes et les outils d’IA appropriés.</li>
+<li>Des pistes pour améliorer les tâches et les processus répétitifs.</li>
+<li>Une meilleure compréhension des coûts, des limites et des éléments à considérer.</li>
+<li>Des recommandations classées par priorité et des prochaines étapes claires.</li>
+<li>Un accompagnement concret pour la mise en œuvre, si convenu.</li>
 </ul>
-<h2>Indépendant et neutre quant aux plateformes</h2>
-<p>Je ne suis lié à aucun fournisseur. Je recommande ce qui convient à votre entreprise : ChatGPT, Google Gemini, Microsoft Copilot, Claude ou un autre outil abordable. Ce qui est possible dépend de votre forfait, de vos connecteurs et de vos intégrations; je confirme donc ce que vos abonnements permettent réellement avant de proposer quoi que ce soit.</p>
-<h2>À qui s’adresse ce service</h2>
-<p>Services professionnels, métiers spécialisés, commerce de détail, cabinets de santé et de bien-être et autres petites équipes du Grand Montréal. Les débutants qui n’ont pas encore d’abonnement d’IA sont aussi les bienvenus.</p>
-<h2>Comment commencer</h2>
-<p>Par un appel découverte gratuit. Nous examinons les outils que vous utilisez et les tâches qui vous font perdre du temps, puis vous décidez si vous voulez aller plus loin. Les prix de départ sont sur la page d’accueil, et chaque mandat est défini à l’avance.</p>
+<p>L’objectif est de vous donner une direction pratique, pas de vous lancer dans un autre projet technologique compliqué.</p>
+<h2>Commençons par les outils que vous utilisez déjà</h2>
+<p>Vous n’avez peut-être pas besoin d’un nouvel abonnement ni d’un système coûteux.</p>
+<p>Mon approche est indépendante des plateformes. Nous examinons d’abord ce que vous utilisez déjà, notamment ChatGPT, Google Gemini, Microsoft Copilot et Claude.</p>
+<p>Dans la mesure du possible, nous commençons avec vos outils et abonnements actuels. Si un autre service, une intégration ou une solution payante peut vous être utile, je vous explique pourquoi, combien cela coûte et quelles sont les autres possibilités avant que vous preniez une décision.</p>
+<p>J’accorde également de l’importance à une utilisation responsable de l’IA. La confidentialité, l’accès aux renseignements de l’entreprise, l’exactitude des résultats et la vérification humaine sont essentiels. L’IA doit soutenir vos décisions, et non prendre des décisions importantes à votre place sans supervision appropriée.</p>
+<h2>Des conseils pratiques. Une expérience concrète.</h2>
+<p>Je suis Robert Simon, consultant indépendant en intelligence artificielle au service de l’Ouest-de-l’Île et du Grand Montréal.</p>
+<p>J’apporte plus de 25 ans d’expérience en technologie, notamment chez Bell Canada, ainsi qu’une compréhension pratique de ce qu’il faut pour passer d’une idée technologique à une solution réellement utile.</p>
+<p>Je travaille directement avec vous pour comprendre votre entreprise, vous expliquer les possibilités et vous aider à prendre des décisions éclairées. Si la bonne solution nécessite de configurer ou de mettre en place quelque chose, je peux également vous accompagner.</p>
+<p>Vous obtenez des conseils directs, des attentes claires et une portée de travail convenue avant le début du mandat.</p>
+<h2>Voyons où l’IA pourrait faire une différence.</h2>
+<p>Vous n’avez pas besoin de savoir quel outil utiliser ni d’avoir déjà défini un projet. Commencez simplement par me parler de votre entreprise et de ce que vous aimeriez améliorer.</p>
+<p>Nous examinerons s’il existe une possibilité concrète et quelle serait la prochaine étape la plus logique.</p>
+<p data-cap="hide"><a class="btn" href="/fr/#feas-check">Commencez par une évaluation gratuite de faisabilité</a></p>
+<h2>Questions fréquentes</h2>
+<h3>Dois-je déjà bien connaître l’IA pour commencer?</h3>
+<p>Non. Vous n’avez pas besoin de connaissances techniques ni d’un projet d’IA déjà défini. Nous commençons par votre entreprise, votre façon de travailler et les défis que vous souhaitez régler.</p>
+<h3>S’agit-il simplement d’une évaluation ou d’un rapport sur l’IA?</h3>
+<p>Non. L’objectif est de vous donner des conseils utiles et une orientation concrète. Selon la portée convenue, le travail peut comprendre des recommandations, une comparaison d’outils, un plan de priorités ou un accompagnement à la mise en œuvre.</p>
+<h3>Dois-je acheter de nouveaux logiciels d’IA?</h3>
+<p>Pas nécessairement. Nous examinons d’abord les abonnements et les outils que vous utilisez déjà. Si une solution supplémentaire peut vous être utile, nous discutons des coûts et des autres possibilités avant de prendre une décision.</p>
+<h3>Pouvez-vous m’aider à choisir entre ChatGPT, Gemini, Copilot et Claude?</h3>
+<p>Oui. Je peux comparer leurs fonctionnalités et leur pertinence en fonction de vos besoins, de vos logiciels actuels, de votre budget et de l’utilisation que vous souhaitez en faire.</p>
+<h3>Pouvez-vous mettre vos recommandations en pratique?</h3>
+<p>Oui. Selon les besoins, je peux vous aider à configurer des outils d’IA, améliorer des processus, mettre en place des automatisations, développer des agents d’IA ou former votre équipe. La portée et le coût de ce travail sont convenus séparément.</p>
+<h3>Combien coûtent les services de consultation en IA?</h3>
+<p>Le coût dépend de la nature et de la portée du travail. Nous discutons de vos besoins et convenons de la portée et du prix avant le début de tout mandat payant.</p>
+<h3>L’IA est-elle pertinente pour une très petite entreprise ou une personne qui travaille à son compte?</h3>
+<p>Absolument. Vous n’avez pas besoin d’une grande équipe ni d’un budget technologique d’entreprise. Certaines des possibilités les plus utiles consistent simplement à améliorer les tâches quotidiennes d’une personne ou d’une petite équipe.</p>
+<h3>L’IA prendra-t-elle des décisions ou communiquera-t-elle automatiquement avec mes clients?</h3>
+<p>Pas à moins que cela soit expressément convenu et approprié pour la tâche. Nous tenons compte de l’exactitude, de la confidentialité et de l’approbation humaine pour déterminer le fonctionnement d’une solution.</p>
+<p><strong>AI With Robert pour entreprises</strong></p>
+<p>Des conseils pratiques et des solutions concrètes en IA pour les professionnels autonomes et les petites entreprises.</p>
+<p>Au service de l’Ouest-de-l’Île et du Grand Montréal, en français et en anglais.</p>
 """,
-    faq=[("Que fait un consultant en IA pour une petite entreprise?", "Un consultant en IA passe en revue les outils et les processus d’une entreprise, repère les tâches répétitives où l’IA peut faire gagner du temps et met en place des façons pratiques et documentées de l’utiliser. AI with Robert pour entreprises offre ce service aux petites entreprises du Grand Montréal."),
-         ("Ai-je besoin d’un abonnement d’IA pour commencer?", "Non. Les entreprises sans abonnement d’IA sont les bienvenues, tout comme celles qui paient déjà pour des outils comme ChatGPT, Gemini, Copilot ou Claude.")],
+    faq=[("Dois-je déjà bien connaître l’IA pour commencer?", "Non. Vous n’avez pas besoin de connaissances techniques ni d’un projet d’IA déjà défini. Nous commençons par votre entreprise, votre façon de travailler et les défis que vous souhaitez régler."),
+         ("S’agit-il simplement d’une évaluation ou d’un rapport sur l’IA?", "Non. L’objectif est de vous donner des conseils utiles et une orientation concrète. Selon la portée convenue, le travail peut comprendre des recommandations, une comparaison d’outils, un plan de priorités ou un accompagnement à la mise en œuvre."),
+         ("Dois-je acheter de nouveaux logiciels d’IA?", "Pas nécessairement. Nous examinons d’abord les abonnements et les outils que vous utilisez déjà. Si une solution supplémentaire peut vous être utile, nous discutons des coûts et des autres possibilités avant de prendre une décision."),
+         ("Pouvez-vous m’aider à choisir entre ChatGPT, Gemini, Copilot et Claude?", "Oui. Je peux comparer leurs fonctionnalités et leur pertinence en fonction de vos besoins, de vos logiciels actuels, de votre budget et de l’utilisation que vous souhaitez en faire."),
+         ("Pouvez-vous mettre vos recommandations en pratique?", "Oui. Selon les besoins, je peux vous aider à configurer des outils d’IA, améliorer des processus, mettre en place des automatisations, développer des agents d’IA ou former votre équipe. La portée et le coût de ce travail sont convenus séparément."),
+         ("Combien coûtent les services de consultation en IA?", "Le coût dépend de la nature et de la portée du travail. Nous discutons de vos besoins et convenons de la portée et du prix avant le début de tout mandat payant."),
+         ("L’IA est-elle pertinente pour une très petite entreprise ou une personne qui travaille à son compte?", "Absolument. Vous n’avez pas besoin d’une grande équipe ni d’un budget technologique d’entreprise. Certaines des possibilités les plus utiles consistent simplement à améliorer les tâches quotidiennes d’une personne ou d’une petite équipe."),
+         ("L’IA prendra-t-elle des décisions ou communiquera-t-elle automatiquement avec mes clients?", "Pas à moins que cela soit expressément convenu et approprié pour la tâche. Nous tenons compte de l’exactitude, de la confidentialité et de l’approbation humaine pour déterminer le fonctionnement d’une solution.")],
   ),
  },
  {

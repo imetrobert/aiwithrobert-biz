@@ -226,18 +226,6 @@ VISUALS.update({
 # Service pages: process strips and cards that restate only what each page already says.
 # note="" hides the "Illustration..." line (these show a process, not an example).
 VISUALS.update({
- "consulting": {
-  "en": dict(note="", flow_title="How the assessment works", hi=3,
-    steps=[("We review", "The AI subscriptions you pay for and how they are used."),
-           ("We map", "Your processes, and the repetitive tasks that cost the most time."),
-           ("You receive", "A prioritized list of opportunities and a practical roadmap."),
-           ("You decide", "Whether to go further, on your own or with my help.")]),
-  "fr": dict(note="", flow_title="Comment se déroule l’évaluation", hi=3,
-    steps=[("Nous passons en revue", "Les abonnements d’IA que vous payez et leur usage."),
-           ("Nous cartographions", "Vos processus et les tâches répétitives qui coûtent le plus de temps."),
-           ("Vous recevez", "Une liste priorisée d’occasions et une feuille de route pratique."),
-           ("Vous décidez", "D’aller plus loin, seul ou avec mon aide.")]),
- },
  "platforms": {
   "en": dict(note="", flow_title="From your tools to your workflows", hi=3,
     steps=[("We look", "At your real tools and tasks first."),
