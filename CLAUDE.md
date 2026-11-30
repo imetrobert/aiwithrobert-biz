@@ -35,7 +35,7 @@ with the gold logo).
 If something breaks (red check, wrong result, no access): `docs/if-something-breaks.md` (open it first).
 
 ## PROTECTED FUNCTIONALITY (read before any change)
-- Never change feasibility, Supabase, capacity/waitlist, testimonials, Briefing sync, analytics, blog integrations, pricing or shared assets without Robert's explicit approval.
+- Never change feasibility, Supabase, capacity/waitlist, testimonials, Briefing sync, analytics, blog integrations, pricing or shared assets without Robert's explicit approval. These are done, not refused: follow the five steps in `docs/CAREFUL-LANE.md` of imetrobert/aiwithrobert-root (https://raw.githubusercontent.com/imetrobert/aiwithrobert-root/main/docs/CAREFUL-LANE.md).
 - Copy edits must not change scripts, forms, navigation, IDs, URLs or page structure.
 - Preserve English/French parity, source-generation rules and structured data.
 - Never edit generated files when an authoritative source and build process exist.
