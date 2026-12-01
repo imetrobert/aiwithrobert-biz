@@ -1,0 +1,21 @@
+# History and decisions (for free Claude)
+
+Read this only to learn WHY something is the way it is, or before reversing a decision. The current rules and recipes are in `CLAUDE.md` and `docs/common-edits.md`; always open the real file before editing. Condensed on 2026-12-01 from Robert's working notes. This repo is public, so no personal, financial or account details are kept here. When a significant change is made, add one dated line at the end.
+
+## What this is
+biz.aiwithrobert.com, bilingual static site for AI with Robert for Business (same architecture as the Seniors repo). Edit only `index.html` and `js/i18n.js`; generated files are rebuilt by CI.
+
+## Decisions and why
+- Prices (CAD before tax, published 2026-11-11): Assessment from $900 (up to 5 people; $1,800 for 6-20), Workflow Setup from $2,000 per workflow (+$500 per condition), Team Training $1,500 up to 10 people (+$100 each extra), Starter Bundle $3,950, talks from $500, monthly support $300, extra help $150/hour. Keep equal in index.html, i18n.js (en+fr), llms.txt, the FAQ cost answer, ba-math-text, the toolkit's FX_PRICE and the invoicing app's BUSINESS_SERVICES.
+- Delivery rule: the client must own or buy a paid AI tool (about $30/month per user) and everything sold must be doable on it; wording is limited to what a low-cost plan supports. No "runs by itself" claims.
+- Brand casing (2026-11-29): "AI With Robert", "AI With Robert for Business", French "AI With Robert pour entreprises". "AI with Robert for Seniors" and hub references stay lowercase on purpose. Never a blind replace.
+- Free feasibility check (js/feascheck.js) replaced the discovery call on 2026-11-12: the only form on the site, automatic on-screen verdicts, no prices or how-to; saves via submit_inquiry (and join_waitlist at capacity). Booking link appears only on the result. Keep the `#feas-check` anchor, field names and utm tags.
+- Phone is not advertised prominently (small grey link; stays in JSON-LD). Service area: Montreal's West End first, Greater Montreal second, never "West Island-only". Directories: city level only, no street address or phone.
+- Standing rules: automated functionality must not be disrupted (copy and SEO only unless he approves); nothing pushed or deployed without his approval; protect the blog feed, feasibility logic, capacity mode, testimonials, analytics, Supabase, pricing.
+- Testimonials come only from the toolkit (daily sync workflow). The Briefing section is baked daily from the blog by scripts/sync_insights.py.
+- Guides and service pages are generated from scripts/pages_data.py and page_visuals.py (visible FAQ HTML and FAQPage JSON-LD must both change, EN and FR). Law 25 PDFs are built by scripts/build_law25_pdfs.py.
+- Analytics: shared GA4 property with Seniors, split by custom dimension Site; events feasibility_submit, phone_click, email_click, booking_click; anonymous counters via js/hits.js.
+- Deliberate quirks: FR real-estate slug contains "condos", FR feasibility slug "verification"; no Google Business Profile for Business.
+
+## Free-Claude notes
+Free Claude reads only full raw.githubusercontent.com links; add `?r=N` to bypass a stale cache within about 15 minutes of a merge. pages_data.py is about 233 KB and fetches truncate near 100 KB (still worked). Rehearsal jobs 18-20 in the hub's FREE-CLAUDE-REHEARSAL.md passed on free Claude.
