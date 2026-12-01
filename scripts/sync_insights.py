@@ -2,7 +2,7 @@
 """Bake the latest blog issue (title, link, date) into the Insights section of index.html.
 
 Reads https://www.imetrobert.com/blog/feed.xml (public RSS, newest first) and rewrites the text between
-<!-- INSIGHTS:START --> and <!-- INSIGHTS:END -->. Run daily by .github/workflows/sync-insights.yml; commits only on change.
+<!-- INSIGHTS:START --> and <!-- INSIGHTS:END -->. Run every 30 minutes by .github/workflows/sync-insights.yml; commits only on change.
 If the feed cannot be read the page is left as it is (a stale title is better than a broken section).
 The blog is English only, so the French page shows the same English title; its label and note are i18n keys.
 Usage: python3 scripts/sync_insights.py [--feed FILE_OR_URL]

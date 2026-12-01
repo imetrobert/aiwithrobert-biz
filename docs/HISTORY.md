@@ -12,10 +12,12 @@ biz.aiwithrobert.com, bilingual static site for AI with Robert for Business (sam
 - Free feasibility check (js/feascheck.js) replaced the discovery call on 2026-11-12: the only form on the site, automatic on-screen verdicts, no prices or how-to; saves via submit_inquiry (and join_waitlist at capacity). Booking link appears only on the result. Keep the `#feas-check` anchor, field names and utm tags.
 - Phone is not advertised prominently (small grey link; stays in JSON-LD). Service area: Montreal's West End first, Greater Montreal second, never "West Island-only". Directories: city level only, no street address or phone.
 - Standing rules: automated functionality must not be disrupted (copy and SEO only unless he approves); nothing pushed or deployed without his approval; protect the blog feed, feasibility logic, capacity mode, testimonials, analytics, Supabase, pricing.
-- Testimonials come only from the toolkit (daily sync workflow). The Briefing section is baked daily from the blog by scripts/sync_insights.py.
+- Testimonials come only from the toolkit (daily sync workflow). The Briefing section is baked from the blog every 30 minutes by scripts/sync_insights.py.
 - Guides and service pages are generated from scripts/pages_data.py and page_visuals.py (visible FAQ HTML and FAQPage JSON-LD must both change, EN and FR). Law 25 PDFs are built by scripts/build_law25_pdfs.py.
 - Analytics: shared GA4 property with Seniors, split by custom dimension Site; events feasibility_submit, phone_click, email_click, booking_click; anonymous counters via js/hits.js.
 - Deliberate quirks: FR real-estate slug contains "condos", FR feasibility slug "verification"; no Google Business Profile for Business.
 
 ## Free-Claude notes
 Free Claude reads only full raw.githubusercontent.com links; add `?r=N` to bypass a stale cache within about 15 minutes of a merge. pages_data.py is about 233 KB and fetches truncate near 100 KB (still worked). Rehearsal jobs 18-20 in the hub's FREE-CLAUDE-REHEARSAL.md passed on free Claude.
+
+- 2026-12-01: the Briefing section did not show the December issue for hours after it was published, because the sync ran only once a day (09:41 UTC) and the issue was approved later. sync-insights.yml now runs every 30 minutes (cron 11,41); it commits only when the feed title changed. A GitHub token to trigger it from the blog repo was avoided on purpose (phone-only upkeep). To force it: Actions, Sync insights, Run workflow.

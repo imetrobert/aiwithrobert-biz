@@ -11,7 +11,7 @@ as the home page: no prices beyond the home-page starting prices, no invented cl
 ## (from CLAUDE.md) The Briefing section (blog link)
 
 `#insights` + nav item link to the Business-branded blog (www.imetrobert.com/blog/). The latest-issue line is baked by `scripts/sync_insights.py`
-(daily workflow `sync-insights.yml`); keys `nav-insights`, `insights-*`. See `docs/common-edits.md`.
+(workflow every 30 minutes: `sync-insights.yml`); keys `nav-insights`, `insights-*`. See `docs/common-edits.md`.
 
 ## (from CLAUDE.md) Contact form: removed (history)
 
