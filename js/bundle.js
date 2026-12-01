@@ -679,12 +679,15 @@ const sections = document.querySelectorAll('section, .hero');
 const navLinks  = document.querySelectorAll('nav a');
 
 function highlightNav() {
-  let cur = '';
+  // Active item = the last section WITH an id whose top is above the reading line. Sections without an id
+  // (the two quick-facts blocks under the hero) used to leave nothing highlighted, which hid the Home/Accueil
+  // tab on the French page whenever the line fell in one of them or the page loaded before the French text
+  // had settled. Fall back to 'home' near the top.
+  let cur = 'home';
   const sp = window.scrollY + 250;
   sections.forEach(s => {
-    if (sp >= s.offsetTop && sp < s.offsetTop + s.clientHeight) {
-      cur = s.getAttribute('id');
-    }
+    const id = s.getAttribute('id');
+    if (id && s.clientHeight > 0 && sp >= s.offsetTop) cur = id; // hidden sections (testimonials, capacity) have no height and must be skipped
   });
 
   const changed = cur !== highlightNav.lastActive;
@@ -713,6 +716,8 @@ function highlightNav() {
 }
 
 window.addEventListener('scroll', highlightNav, { passive: true });
+// Run again once fonts, images and the language swap have settled the layout (the first call happens before that).
+window.addEventListener('load', highlightNav);
 
 /* ── Corrective anchor scroll ──
    Why this is needed: when a link like index.html?lang=fr#pricing loads,
