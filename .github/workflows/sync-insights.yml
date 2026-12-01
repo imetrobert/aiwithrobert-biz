@@ -1,11 +1,11 @@
 name: Sync insights
 
 # Bakes the latest issue of the blog (www.imetrobert.com/blog/feed.xml) into the "The Briefing" section, so the home page always
-# names the newest issue without anyone editing it. Runs every morning (the blog publishes on the last day of the month) and on demand.
+# names the newest issue without anyone editing it. Runs every 30 minutes (so a newly approved issue shows within about half an hour of publishing, with nobody doing anything; it commits only when the title changed) and on demand.
 
 on:
   schedule:
-    - cron: '41 9 * * *'
+    - cron: '11,41 * * * *'
   workflow_dispatch:
 
 jobs:
