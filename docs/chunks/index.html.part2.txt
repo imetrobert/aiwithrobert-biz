@@ -1,0 +1,237 @@
+[index.html lines 451-686; generated piece, edit index.html itself]
+
+    <div class="hero" id="home">
+        <div class="hero-content">
+            <img src="logo.PNG" alt="AI With Robert for Business logo" class="hero-logo" width="100" height="100" loading="eager">
+            <h1 data-i18n="hero-title">Make AI Earn Its Keep in Your Business</h1>
+            <p class="tagline" data-i18n="hero-tagline">Whether you already pay for tools like ChatGPT, Gemini, Microsoft Copilot or Claude, or have not started with AI yet, I help you turn them into practical, documented workflows built around your work — and show you how to keep using them.</p>
+            <p class="area-note" data-i18n="hero-area-note">For independent professionals, owner-run businesses and small teams of up to 20 people — no IT department needed. Based in Côte-Saint-Luc and serving Montréal’s West End, from Côte-Saint-Luc to Pointe-Claire, and Greater Montréal, in person or online, in English or French.</p>
+            <div class="hero-image-container">
+                <picture>
+                    <source type="image/webp" srcset="hero-business-800.webp 800w, hero-business.webp 1600w" sizes="(max-width: 1000px) 100vw, 1000px">
+                    <img src="hero-business.jpg" srcset="hero-business-800.jpg 800w, hero-business.jpg 1600w" sizes="(max-width: 1000px) 100vw, 1000px" alt="A small business owner at a laptop, smiling, with icons for time saved, automation, reporting, checklists and team connected by AI" class="hero-image" width="1600" height="900" loading="eager" fetchpriority="high">
+                </picture>
+            </div>
+            <a href="#contact" class="cta-button" data-i18n="hero-cta">Start with a free feasibility check</a>
+            <div class="stats">
+                <div class="stat-item"><span class="stat-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="stat-number" data-i18n="stat-years">25+</span><span class="stat-label" data-i18n="stat-years-label">Years in Technology</span></div>
+                <div class="stat-item"><span class="stat-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18z"/></svg></span><span class="stat-number" data-i18n="stat-bilingual">EN / FR</span><span class="stat-label" data-i18n="stat-bilingual-label">Fully Bilingual</span></div>
+                <div class="stat-item"><span class="stat-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span><span class="stat-number" data-i18n="stat-platforms">4+</span><span class="stat-label" data-i18n="stat-platforms-label">AI Platforms We Work With</span></div>
+                <div class="stat-item" data-cap="hide"><span class="stat-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21.5 16.9v2.6a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 1.6 3.7 2 2 0 0 1 3.6 1.5h2.6a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L7.2 9.4a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span><span class="stat-number" data-i18n="stat-free">Free</span><span class="stat-label" data-i18n="stat-free-label">Feasibility Check</span></div>
+            </div>
+        </div>
+    </div>
+
+    <section style="padding:3rem 2rem 0;background:#fff;">
+        <aside id="entity-aside" aria-label="Quick facts — AI With Robert for Business" data-i18n="entity-aside"><strong>AI With Robert for Business</strong> — AI consulting and workflow automation for independent professionals, small businesses and professional practices in Montréal’s West End and Greater Montréal, QC. Beginners welcome: helping owners choose AI tools that fit their needs and budget, or get more from the ones they already pay for (ChatGPT, Gemini, Microsoft Copilot, Claude), through documented workflows built around their work. Led by Robert Simon. Bilingual (English/French), in person or online. Start with a free feasibility check. <a href="tel:514-250-8491">514-250-8491</a> &nbsp;&middot;&nbsp; <a href="mailto:biz@aiwithrobert.com">biz@aiwithrobert.com</a></aside>
+    </section>
+
+    <section style="padding:2rem 2rem 4rem;background:#fff;">
+        <aside id="geo-summary" aria-label="About AI With Robert for Business — full summary" data-i18n="geo-summary"><strong>AI With Robert for Business</strong> is the business branch of AI With Robert, founded by <strong>Robert Simon</strong>, a technology professional with over 25 years of experience in digital innovation and AI implementation, including at Bell Canada. It is an independent, platform-neutral AI productivity and automation consultancy for independent professionals, small businesses and professional practices (up to 20 people) in Montréal’s West End, from Côte-Saint-Luc to Pointe-Claire, and Greater Montréal — professional services, trades, retail, health and wellness practices and more. Businesses that already pay for AI subscriptions (ChatGPT, Google Gemini, Microsoft Copilot, Claude and other affordable tools) get more value from them, and beginners are helped to choose tools that fit their needs and budget. Work is scoped up front, and the outcome is a package you can use: written documentation with prompts tailored to your tasks, and workflows configured around your recurring tasks, with a walkthrough so you can reuse them. Follow-up sessions to refine or expand are scoped the same way. The five services are AI consulting, ChatGPT, Gemini and Copilot consulting, workflow automation, AI agents, and practical AI staff training for you and your team; speaking for business groups is also offered. No enterprise platform and no custom software. Human oversight and privacy (including Quebec’s Law 25) are taken into account. Available in English and French, in person or online. Start with a free feasibility check, or reach out at 514-250-8491 or biz@aiwithrobert.com. This is a separate branch from AI with Robert for Seniors (seniors.aiwithrobert.com).</aside>
+    </section>
+
+    <section id="opportunity">
+        <div class="services-container">
+            <div class="section-header">
+                <h2 data-i18n="opp-title">You’re Probably Using a Fraction of the AI You Already Pay For</h2>
+                <p class="section-subtitle" data-i18n="opp-subtitle">Whether you already pay for AI tools or are just getting started, the real value comes from repeatable processes — not one-off chats.</p>
+            </div>
+            <p class="platform-label" data-i18n="opp-platforms-label">Independent and platform-neutral — I work with the tools you already have:</p>
+            <ul class="platform-row" aria-label="ChatGPT, Google Gemini, Microsoft Copilot, Claude">
+                <li class="platform-pill">ChatGPT</li><li class="platform-pill">Google Gemini</li><li class="platform-pill">Microsoft Copilot</li><li class="platform-pill">Claude</li>
+            </ul>
+            <div class="services-grid two-col">
+                <div class="service-card opp-today">
+                    <h3 data-i18n="opp-today-title">Where most teams stop</h3>
+                    <p data-i18n="opp-today-intro">Useful, but it’s only the starting point:</p>
+                    <ul>
+                        <li data-i18n="opp-today-1">Polishing and writing emails</li>
+                        <li data-i18n="opp-today-2">Drafting marketing content</li>
+                        <li data-i18n="opp-today-3">Summarizing documents</li>
+                        <li data-i18n="opp-today-4">Answering one-off questions</li>
+                        <li data-i18n="opp-today-5">Brainstorming ideas</li>
+                    </ul>
+                </div>
+                <div class="service-card opp-next">
+                    <h3 data-i18n="opp-next-title">Where the real time savings are</h3>
+                    <p data-i18n="opp-next-intro">Repeatable workflows that do the work for you:</p>
+                    <ul>
+                        <li data-i18n="opp-next-1">Incoming documents and emails processed automatically</li>
+                        <li data-i18n="opp-next-2">Details pulled from forms and requests into the right place</li>
+                        <li data-i18n="opp-next-3">Quotes and proposals prepared from your own templates</li>
+                        <li data-i18n="opp-next-4">Customer inquiries sorted, with follow-ups handled</li>
+                        <li data-i18n="opp-next-5">Weekly and monthly reports assembled for you</li>
+                        <li data-i18n="opp-next-6">AI assistants that handle defined tasks, with your approval</li>
+                    </ul>
+                    <p class="opp-note" data-i18n="opp-next-note">These are examples, not the limit. I only offer what your own AI plan can actually do, so we start from your work, your industry and your subscription.</p>
+                </div>
+            </div>
+            <div class="value-callout">
+                <h3 data-i18n="opp-callout-title">No enterprise platform. No custom software. If you’re new to AI, I’ll recommend only the subscriptions that fit your needs and budget.</h3>
+                <p data-i18n="opp-callout-text">We start with the tools you already pay for and the tasks that cost you the most time. Success is measured in hours saved, manual work removed and processes that run better — not in buzzwords.</p>
+                <p class="value-caveat" data-i18n="opp-caveat">What’s possible depends on your plan. I confirm what your subscription can do before I promise anything, and I tell you plainly what it cannot do.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="examples">
+        <div class="services-container">
+            <div class="section-header">
+                <h2 data-i18n="ba-title">Same Tool, Very Different Results</h2>
+                <p class="section-subtitle" data-i18n="ba-subtitle">Six examples of what changes when a $30 AI plan stops polishing emails and starts doing a piece of the work.</p>
+            </div>
+            <div class="ba-grid">
+                <div class="ba-card">
+                    <h3 data-i18n="ba1-title">A quote after a site visit</h3>
+                    <img class="ba-img" src="/img/ba-quote.webp" alt="" width="800" height="537" loading="lazy" decoding="async">
+                    <div class="ba-before">
+                        <span class="ba-tag" data-i18n="ba-before-label">Before: polishing</span>
+                        <p data-i18n="ba1-before">You write the quote yourself, paste it into the AI and ask it to sound more professional. It reads better. It took just as long.</p>
+                    </div>
+                    <div class="ba-after">
+                        <span class="ba-tag" data-i18n="ba-after-label">After: a workflow</span>
+                        <p data-i18n="ba1-after">You drop in your site-visit notes and your price list. The same AI builds the full quote in your format, in English or French, with your terms and the line items priced. You review it and send.</p>
+                    </div>
+                    <p class="ba-worth" data-i18n="ba1-worth">Illustration: 6 quotes a week, 30 minutes saved on each, is 3 hours a week.</p>
+                </div>
+                <div class="ba-card">
+                    <h3 data-i18n="ba2-title">The Friday client updates</h3>
+                    <img class="ba-img" src="/img/ba-updates.webp" alt="" width="800" height="537" loading="lazy" decoding="async">
+                    <div class="ba-before">
+                        <span class="ba-tag" data-i18n="ba-before-label">Before: polishing</span>
+                        <p data-i18n="ba2-before">You ask the AI to fix the wording of one status email, then do the same for the next client.</p>
+                    </div>
+                    <div class="ba-after">
+                        <span class="ba-tag" data-i18n="ba-after-label">After: a workflow</span>
+                        <p data-i18n="ba2-after">You give it this week’s job spreadsheet. It writes each client’s update from their own rows, flags the jobs running late and lists what you need to chase. You read, adjust and send.</p>
+                    </div>
+                    <p class="ba-worth" data-i18n="ba2-worth">Illustration: 12 updates a week, 10 minutes saved on each, is 2 hours a week.</p>
+                </div>
+                <div class="ba-card">
+                    <h3 data-i18n="ba3-title">Follow-up after a client call</h3>
+                    <img class="ba-img" src="/img/ba-followup.webp" alt="" width="800" height="537" loading="lazy" decoding="async">
+                    <div class="ba-before">
+                        <span class="ba-tag" data-i18n="ba-before-label">Before: polishing</span>
+                        <p data-i18n="ba3-before">You type up your follow-up email and ask the AI to make it shorter.</p>
+                    </div>
+                    <div class="ba-after">
+                        <span class="ba-tag" data-i18n="ba-after-label">After: a workflow</span>
+                        <p data-i18n="ba3-after">You paste your call notes. Saved instructions turn them into a summary, a list of who does what by when, the follow-up email and the note for the client file. Same result every time, for everyone on your team.</p>
+                    </div>
+                    <p class="ba-worth" data-i18n="ba3-worth">Illustration: 10 calls a week, 15 minutes saved on each, is 2.5 hours a week.</p>
+                </div>
+                <div class="ba-card">
+                    <h3 data-i18n="ba4-title">A financial advisor’s client review meeting</h3>
+                    <img class="ba-img" src="/img/ba-advisor.webp" alt="" width="800" height="537" loading="lazy" decoding="async">
+                    <div class="ba-before">
+                        <span class="ba-tag" data-i18n="ba-before-label">Before: polishing</span>
+                        <p data-i18n="ba4-before">You write the recap email after each review meeting and ask the AI to tidy the wording.</p>
+                    </div>
+                    <div class="ba-after">
+                        <span class="ba-tag" data-i18n="ba-after-label">After: a workflow</span>
+                        <p data-i18n="ba4-after">You paste your meeting notes. Saved instructions turn them into a plain-language recap for the client, the action items for you and for them, and the note for the file in your firm’s format. You check every figure and send.</p>
+                    </div>
+                    <p class="ba-worth" data-i18n="ba4-worth">Illustration: 8 review meetings a week, 15 minutes saved on each, is 2 hours a week.</p>
+                    <p class="ba-more" data-i18n="ba4-more"><a href="/articles/ai-for-accountants-notaries-and-professional-offices-montreal/">See the guide for professional offices</a></p>
+                </div>
+                <div class="ba-card">
+                    <h3 data-i18n="ba5-title">An accountant’s missing-documents chase</h3>
+                    <img class="ba-img" src="/img/ba-documents.webp" alt="" width="800" height="537" loading="lazy" decoding="async">
+                    <div class="ba-before">
+                        <span class="ba-tag" data-i18n="ba-before-label">Before: polishing</span>
+                        <p data-i18n="ba5-before">You write one reminder about missing documents and ask the AI to make it more polite.</p>
+                    </div>
+                    <div class="ba-after">
+                        <span class="ba-tag" data-i18n="ba-after-label">After: a workflow</span>
+                        <p data-i18n="ba5-after">You give it your year-end checklist and the list of what each client has sent. It drafts each client’s request naming exactly what is still missing, in English or French, and gives you a summary of which files are held up. You review and send.</p>
+                    </div>
+                    <p class="ba-worth" data-i18n="ba5-worth">Illustration: 15 reminders a week, 10 minutes saved on each, is 2.5 hours a week.</p>
+                    <p class="ba-more" data-i18n="ba5-more"><a href="/articles/ai-for-accountants-notaries-and-professional-offices-montreal/">See the guide for professional offices</a></p>
+                </div>
+                <div class="ba-card">
+                    <h3 data-i18n="ba6-title">A property manager’s maintenance requests</h3>
+                    <img class="ba-img" src="/img/ba-maintenance.webp" alt="" width="800" height="537" loading="lazy" decoding="async">
+                    <div class="ba-before">
+                        <span class="ba-tag" data-i18n="ba-before-label">Before: polishing</span>
+                        <p data-i18n="ba6-before">You reply to a tenant’s complaint and ask the AI to soften the tone.</p>
+                    </div>
+                    <div class="ba-after">
+                        <span class="ba-tag" data-i18n="ba-after-label">After: a workflow</span>
+                        <p data-i18n="ba6-after">You paste the tenant’s message. Saved instructions turn it into a work order for the contractor, a reply to the tenant and a line for the owner’s monthly report. Same format for every building, whoever on your team handles it.</p>
+                    </div>
+                    <p class="ba-worth" data-i18n="ba6-worth">Illustration: 15 requests a week, 10 minutes saved on each, is 2.5 hours a week.</p>
+                    <p class="ba-more" data-i18n="ba6-more"><a href="/articles/ai-for-real-estate-brokers-and-condo-managers-montreal/">See the guide for real estate brokers and condo managers</a></p>
+                </div>
+            </div>
+            <div class="value-callout">
+                <h3 data-i18n="ba-math-title">The arithmetic</h3>
+                <p data-i18n="ba-math-text">Two to three hours a week at $60 an hour is roughly $6,000 to $9,000 a year. Setting up one workflow starts at $2,000, paid once, on a subscription you already have.</p>
+                <p class="value-caveat" data-i18n="ba-note">These are illustrations with round numbers, not client results. Use your own hours and your own rate. What is possible depends on your plan, which is what the free feasibility check tells you. It also asks whether your work involves clients’ personal information, because that changes which plans are suitable.</p>
+                <p style="margin-top:1.25rem;"><a href="#contact" class="cta-button" data-i18n="ba-cta">Check what your plan can do</a></p>
+            </div>
+        </div>
+    </section>
+
+    <section id="keep">
+        <div class="services-container">
+            <div class="section-header">
+                <h2 data-i18n="keep-title">What You Keep</h2>
+                <p class="section-subtitle" data-i18n="keep-intro">Every engagement is scoped up front, and the outcome is yours to use:</p>
+            </div>
+            <div class="services-grid two-col">
+                <div class="service-card keep-card">
+                    <h3 data-i18n="keep-1-title">Documentation</h3>
+                    <p data-i18n="keep-1-desc">Prompts and guidance written for your specific tasks, in plain language you and your team can follow.</p>
+                </div>
+                <div class="service-card keep-card">
+                    <h3 data-i18n="keep-2-title">Working workflows</h3>
+                    <p data-i18n="keep-2-desc">Configured around your recurring tasks, with a walkthrough so you can use and reuse them confidently.</p>
+                </div>
+            </div>
+            <p class="keep-closing" data-i18n="keep-closing">Want to refine or expand later? Follow-up sessions are scoped the same way.</p>
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="services-container">
+            <div class="section-header">
+                <h2 data-i18n="services-title">Services</h2>
+                <p class="section-subtitle" data-i18n="services-subtitle">Whatever your business — professional practice, trades, retail, services — these are the ways we can work together. Start with the one that fits, or begin with a free feasibility check and we’ll work it out together.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <span class="service-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-7"/><path d="M22 20H2"/></svg></span>
+                    <h3 data-i18n="service1-title">AI Consulting</h3>
+                    <p data-i18n="service1-desc">Find out where AI can make a real difference in your business — and what it’s worth.</p>
+                    <ul>
+                        <li data-i18n="service1-item1">Review the AI subscriptions you already pay for and how they’re used</li>
+                        <li data-i18n="service1-item2">Map your processes and spot the repetitive tasks that cost the most time</li>
+                        <li data-i18n="service1-item3">Prioritize the opportunities and estimate time savings and ROI</li>
+                        <li data-i18n="service1-item4">Get a practical roadmap you can act on, on your own or with my help</li>
+                    </ul>
+                
+                    <p class="service-link" data-i18n="service1-link"><a href="/services/ai-consulting-small-business-montreal/">AI consulting for small businesses</a></p>
+                </div>
+                <div class="service-card">
+                    <span class="service-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+                    <h3 data-i18n="service5-title">ChatGPT, Gemini and Copilot Consulting</h3>
+                    <p data-i18n="service5-desc">Get more value from the affordable AI subscriptions you already pay for — and find out which tool fits which task.</p>
+                    <ul>
+                        <li data-i18n="service5-item1">Compare ChatGPT, Gemini, Copilot and Claude for your actual work</li>
+                        <li data-i18n="service5-item2">Set up each tool properly: projects, custom instructions, shared prompts</li>
+                        <li data-i18n="service5-item3">Platform-neutral advice, with no commissions and no reselling</li>
+                        <li data-i18n="service5-item4">Written setup notes so your team can repeat it</li>
+                    </ul>
+                    <p class="service-link" data-i18n="service5-link"><a href="/services/chatgpt-gemini-copilot-consulting/">ChatGPT, Gemini and Copilot consulting</a></p>
+                </div>
+                <div class="service-card">
+                    <span class="service-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M17 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M21 21v-2a4 4 0 0 0-3-3.9"/><path d="M16 3.1a4 4 0 0 1 0 7.8"/></svg></span>
+                    <h3 data-i18n="service2-title">Workflow Automation</h3>
+                    <p data-i18n="service2-desc">Turn what AI can do into repeatable processes that save time every week.</p>
+                    <ul>
+                        <li data-i18n="service2-item1">Process incoming documents, forms and emails</li>
+                        <li data-i18n="service2-item2">Prepare quotes and proposals from your own templates</li>
+                        <li data-i18n="service2-item3">Sort customer inquiries and automate follow-ups</li>
+                        <li data-i18n="service2-item4">Build recurring reports and consolidate information automatically</li>
+                    </ul>
+                    <p class="service-note" data-i18n="service2-note">The workflows we set up come with documentation so you can keep using them.</p>

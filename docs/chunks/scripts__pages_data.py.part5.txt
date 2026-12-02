@@ -1,0 +1,260 @@
+[scripts/pages_data.py lines 1070-1328; generated piece, edit scripts/pages_data.py itself]
+  ),
+ },
+ {
+  "id": "compare", "kind": "article", "related": ["platforms", "subs"],
+  "en": dict(
+    slug="chatgpt-vs-gemini-vs-copilot-small-business",
+    title="ChatGPT vs Gemini vs Copilot for a Small Business",
+    desc="Comparing ChatGPT, Google Gemini and Microsoft Copilot for a team of 5 to 20: the questions that matter more than feature lists.",
+    h1="ChatGPT vs Gemini vs Copilot for a small business",
+    intro="There is no single winner. For a team of about 5 to 20 people, the better question is which tool fits the way you already work. Here are the questions that decide it.",
+    body="""
+[[GLANCE]]
+[[FLOW]]
+<h2>1. Where does your team already work?</h2>
+<p>If your documents, email and calendar live in Microsoft 365, Copilot is built to work alongside them. If you live in Google Workspace, Gemini is the natural neighbour. If your work is mostly in a browser and a mix of tools, a general assistant such as ChatGPT or Claude may fit better. What is available to you depends on your plan.</p>
+[[PAIRS]]
+<h2>2. What tasks do you want help with?</h2>
+<p>Drafting, summarizing, researching, preparing quotes and organizing information are common. A tool that handles your top two or three tasks well is worth more than one with a long feature list.</p>
+<h2>3. What can your plan actually do?</h2>
+<p>Features vary by plan, connectors, API access and third-party services. Check what your own subscription includes before assuming a capability, and before buying another.</p>
+<h2>4. How will you handle privacy?</h2>
+<p>Decide what staff may and may not enter into any assistant, and check the privacy settings of the plan you use. This is practical housekeeping, not legal advice.</p>
+<h2>5. Who will keep it going?</h2>
+<p>A tool only pays off if people use it. Tailored prompts, a short written guide and a walkthrough matter more than the logo on the tool.</p>
+<h2>A sensible way to decide</h2>
+<p>Pick two or three real tasks, try them in the tools you already have access to, and compare the results. I help teams do exactly that, and I do not sell any of these platforms.</p>
+<h2>Frequently asked questions</h2>
+<h3>Which is better for a small business, ChatGPT, Gemini or Copilot?</h3>
+<p>There is no single winner. It depends on where your team already works, which tasks you want help with and what your plan includes. Copilot is built to work alongside Microsoft 365 and Gemini alongside Google Workspace, while a general assistant such as ChatGPT or Claude may fit better if your work is mostly in a browser and a mix of tools. What is available to you depends on your plan.</p>
+<h3>How should a small business choose an AI tool?</h3>
+<p>Pick two or three real tasks, try them in the tools you already have access to, and compare the results. Check what your plan includes and decide what staff may and may not enter into the tool.</p>
+""",
+    faq=[("Which is better for a small business, ChatGPT, Gemini or Copilot?", "There is no single winner. It depends on where your team already works, which tasks you want help with and what your plan includes. Copilot is built to work alongside Microsoft 365 and Gemini alongside Google Workspace, while a general assistant such as ChatGPT or Claude may fit better if your work is mostly in a browser and a mix of tools. What is available to you depends on your plan."),
+         ("How should a small business choose an AI tool?", "Pick two or three real tasks, try them in the tools you already have access to, and compare the results. Check what your plan includes and decide what staff may and may not enter into the tool.")],
+  ),
+  "fr": dict(
+    slug="chatgpt-gemini-copilot-petite-entreprise",
+    title="ChatGPT, Gemini ou Copilot pour une petite entreprise?",
+    desc="Comparer ChatGPT, Google Gemini et Microsoft Copilot pour une équipe de 5 à 20 personnes : les questions qui comptent plus que les listes de fonctions.",
+    h1="ChatGPT, Gemini ou Copilot pour une petite entreprise?",
+    intro="Il n’y a pas de gagnant unique. Pour une équipe d’environ 5 à 20 personnes, la bonne question est plutôt : quel outil convient à votre façon de travailler? Voici les questions qui tranchent.",
+    body="""
+[[GLANCE]]
+[[FLOW]]
+<h2>1. Où votre équipe travaille-t-elle déjà?</h2>
+<p>Si vos documents, vos courriels et votre calendrier sont dans Microsoft 365, Copilot est conçu pour travailler à leurs côtés. Si vous êtes dans Google Workspace, Gemini est le voisin naturel. Si votre travail se fait surtout dans un navigateur et avec un mélange d’outils, un assistant généraliste comme ChatGPT ou Claude peut mieux convenir. Ce qui vous est offert dépend de votre forfait.</p>
+[[PAIRS]]
+<h2>2. Pour quelles tâches voulez-vous de l’aide?</h2>
+<p>Rédiger, résumer, faire de la recherche, préparer des soumissions et organiser l’information sont des cas courants. Un outil qui réussit bien vos deux ou trois principales tâches vaut mieux qu’un outil à la longue liste de fonctions.</p>
+<h2>3. Que permet réellement votre forfait?</h2>
+<p>Les fonctions varient selon le forfait, les connecteurs, l’accès aux API et les services tiers. Vérifiez ce que comprend votre propre abonnement avant de supposer une capacité, et avant d’en acheter un autre.</p>
+<h2>4. Comment gérerez-vous la vie privée?</h2>
+<p>Décidez ce que le personnel peut ou ne peut pas saisir dans un assistant, et vérifiez les paramètres de confidentialité du forfait utilisé. Ce sont des mesures pratiques, et non des conseils juridiques.</p>
+<h2>5. Qui maintiendra l’élan?</h2>
+<p>Un outil ne rapporte que si les gens s’en servent. Des requêtes adaptées, un court guide écrit et une démonstration comptent plus que le logo de l’outil.</p>
+<h2>Une façon sensée de décider</h2>
+<p>Choisissez deux ou trois tâches réelles, essayez-les dans les outils auxquels vous avez déjà accès et comparez les résultats. J’aide les équipes à faire exactement cela, et je ne vends aucune de ces plateformes.</p>
+<h2>Questions fréquentes</h2>
+<h3>Quel est le meilleur choix pour une petite entreprise\u00a0: ChatGPT, Gemini ou Copilot?</h3>
+<p>Il n’y a pas de gagnant unique. Cela dépend de l’endroit où votre équipe travaille déjà, des tâches visées et de ce que comprend votre forfait. Copilot est conçu pour travailler aux côtés de Microsoft 365 et Gemini aux côtés de Google Workspace, tandis qu’un assistant généraliste comme ChatGPT ou Claude peut mieux convenir si votre travail se fait surtout dans un navigateur et avec un mélange d’outils. Ce qui vous est offert dépend de votre forfait.</p>
+<h3>Comment une petite entreprise devrait-elle choisir un outil d’IA?</h3>
+<p>Choisissez deux ou trois tâches réelles, essayez-les dans les outils auxquels vous avez déjà accès et comparez les résultats. Vérifiez ce que comprend votre forfait et décidez ce que le personnel peut et ne peut pas saisir dans l’outil.</p>
+""",
+    faq=[("Quel est le meilleur choix pour une petite entreprise\u00a0: ChatGPT, Gemini ou Copilot?", "Il n’y a pas de gagnant unique. Cela dépend de l’endroit où votre équipe travaille déjà, des tâches visées et de ce que comprend votre forfait. Copilot est conçu pour travailler aux côtés de Microsoft 365 et Gemini aux côtés de Google Workspace, tandis qu’un assistant généraliste comme ChatGPT ou Claude peut mieux convenir si votre travail se fait surtout dans un navigateur et avec un mélange d’outils. Ce qui vous est offert dépend de votre forfait."),
+         ("Comment une petite entreprise devrait-elle choisir un outil d’IA?", "Choisissez deux ou trois tâches réelles, essayez-les dans les outils auxquels vous avez déjà accès et comparez les résultats. Vérifiez ce que comprend votre forfait et décidez ce que le personnel peut et ne peut pas saisir dans l’outil.")],
+  ),
+ },
+ {
+  "id": "subs", "kind": "article", "related": ["platforms", "consulting", "law25"],
+  "en": dict(
+    slug="get-more-from-your-ai-subscriptions",
+    title="Getting More From the AI Subscriptions You Already Pay For",
+    desc="Many small teams use only a fraction of their AI subscription. Five practical steps to get more value from what you already pay for.",
+    h1="Getting more from the AI subscriptions you already pay for",
+    intro="Many small businesses pay for an AI assistant and use it for a few occasional questions. Before buying another tool, it is worth checking how much of the one you have is actually working for you.",
+    body="""
+[[GLANCE]]
+[[FLOW]]
+<h2>1. List what you pay for</h2>
+<p>Write down every AI subscription across the team, who uses it and how often. Overlap is common, and so are licences that nobody opens.</p>
+<h2>2. Name the repetitive tasks</h2>
+<p>Look for tasks that recur every week: answering similar emails, preparing quotes, summarizing documents, writing reports. These are the best candidates.</p>
+<h2>3. Turn good prompts into shared ones</h2>
+<p>When someone gets a good result, write the prompt down in a shared place, with a fictional example of a good input and output, never real client, patient or employee information. Reusable prompts are the cheapest improvement available. For what to keep out of a prompt, read <a href="/articles/what-not-to-paste-into-ai-quebec-law-25/">what not to paste into AI under Quebec’s Law 25</a>.</p>
+<h2>4. Check what your plan can do</h2>
+<p>Features differ by plan, connectors, API access and third-party services. Confirm what your subscription includes, and note anything that would need an extra service.</p>
+<h2>5. Add human review where it matters</h2>
+<p>Keep a person in the loop for anything that goes to a client or involves a decision. AI drafts quickly; people stay accountable.</p>
+[[PROMPT]]
+<h2>When to ask for help</h2>
+<p>If this feels like a lot, a scoped working session can do it with you: review your subscriptions, document tailored prompts and configure workflows around recurring tasks, with a walkthrough. Beginners with no subscription yet are welcome too.</p>
+<h2>Frequently asked questions</h2>
+<h3>Should we buy another AI tool?</h3>
+<p>Not before checking how much of your current subscription is working for you. Many teams use only a small part of it. If you test prompts along the way, use fictional examples and never real client, patient or employee information, even with names removed.</p>
+""",
+    faq=[("Should we buy another AI tool?", "Not before checking how much of your current subscription is working for you. Many teams use only a small part of it. If you test prompts along the way, use fictional examples and never real client, patient or employee information, even with names removed.")],
+  ),
+  "fr": dict(
+    slug="tirer-plus-de-vos-abonnements-ia",
+    title="Tirer plus des abonnements d’IA que vous payez déjà",
+    desc="Beaucoup de petites équipes n’utilisent qu’une fraction de leur abonnement d’IA. Cinq étapes pratiques pour tirer plus de valeur de ce que vous payez déjà.",
+    h1="Tirer plus des abonnements d’IA que vous payez déjà",
+    intro="Beaucoup de petites entreprises paient pour un assistant d’IA et s’en servent pour quelques questions occasionnelles. Avant d’acheter un autre outil, il vaut la peine de vérifier ce que celui que vous avez fait réellement pour vous.",
+    body="""
+[[GLANCE]]
+[[FLOW]]
+<h2>1. Dressez la liste de ce que vous payez</h2>
+<p>Notez chaque abonnement d’IA de l’équipe, qui l’utilise et à quelle fréquence. Les chevauchements sont courants, tout comme les licences que personne n’ouvre.</p>
+<h2>2. Nommez les tâches répétitives</h2>
+<p>Cherchez les tâches qui reviennent chaque semaine : répondre à des courriels semblables, préparer des soumissions, résumer des documents, rédiger des rapports. Ce sont les meilleures candidates.</p>
+<h2>3. Transformez les bonnes requêtes en requêtes partagées</h2>
+<p>Quand quelqu’un obtient un bon résultat, notez la requête dans un endroit partagé, avec un exemple fictif d’entrée et de résultat réussis, jamais de vrais renseignements sur des clients, des patients ou des employés. Les requêtes réutilisables sont l’amélioration la plus économique qui soit. Pour savoir quoi garder hors d’une requête, consultez <a href="/fr/articles/quoi-ne-pas-coller-dans-ia-loi-25-quebec/">quoi ne pas coller dans l’IA selon la Loi 25 du Québec</a>.</p>
+<h2>4. Vérifiez ce que permet votre forfait</h2>
+<p>Les fonctions diffèrent selon le forfait, les connecteurs, l’accès aux API et les services tiers. Confirmez ce que comprend votre abonnement et notez tout ce qui exigerait un service additionnel.</p>
+<h2>5. Ajoutez une révision humaine là où c’est important</h2>
+<p>Gardez une personne dans la boucle pour tout ce qui part chez un client ou qui comporte une décision. L’IA rédige vite; les gens restent responsables.</p>
+[[PROMPT]]
+<h2>Quand demander de l’aide</h2>
+<p>Si cela semble beaucoup, une séance de travail définie peut le faire avec vous : examen de vos abonnements, documentation de requêtes adaptées et configuration de flux autour des tâches récurrentes, avec une démonstration. Les débutants sans abonnement sont aussi les bienvenus.</p>
+<h2>Questions fréquentes</h2>
+<h3>Devrions-nous acheter un autre outil d’IA?</h3>
+<p>Pas avant d’avoir vérifié ce que votre abonnement actuel fait réellement pour vous. Beaucoup d’équipes n’en utilisent qu’une petite partie. Si vous mettez des requêtes à l’essai en chemin, utilisez des exemples fictifs et jamais de vrais renseignements sur des clients, des patients ou des employés, même sans les noms.</p>
+""",
+    faq=[("Devrions-nous acheter un autre outil d’IA?", "Pas avant d’avoir vérifié ce que votre abonnement actuel fait réellement pour vous. Beaucoup d’équipes n’en utilisent qu’une petite partie. Si vous mettez des requêtes à l’essai en chemin, utilisez des exemples fictifs et jamais de vrais renseignements sur des clients, des patients ou des employés, même sans les noms.")],
+  ),
+ },
+
+ {
+  "id": "feasibility", "kind": "article", "published": "2026-11-24", "related": ["consulting", "subs"],
+  "en": dict(
+    slug="free-ai-feasibility-check-small-business",
+    title="Free AI Feasibility Check for a Small Business in Canada",
+    desc="Not sure whether your AI plan can do the job you have in mind? A free feasibility check tells you, task by task, before you spend on another tool.",
+    h1="Free AI feasibility check for a small business",
+    intro="Before buying another AI tool or booking any work, it helps to know whether the plan you already pay for can do the job. A feasibility check answers that question for each task you name, quickly and at no cost.",
+    body="""
+[[GLANCE]]
+[[FLOW]]
+<h2>What a feasibility check is</h2>
+<p>It is a short check, not a sales call. You say which AI tools your team already uses, how large the team is, whether personal information is involved, and up to three jobs you would like AI to do. You get a verdict for each job.</p>
+<h2>What it looks at</h2>
+<ul>
+<li>The plan you actually have: what an assistant can do depends on the plan, connectors, API access and third-party services</li>
+<li>The kind of job: writing, working with files, reusing the same instructions, using your own documents, scheduling, research and similar tasks</li>
+<li>Whether personal or client information is involved, because that changes what is sensible</li>
+</ul>
+<h2>What it does not do</h2>
+<p>It gives verdicts only. It does not promise savings, compare vendors or quote a price. If a job needs something your plan does not include, the verdict says so, and you decide whether to go further.</p>
+[[KEEP]]
+<h2>Why check first</h2>
+<p>Many small teams pay for a capable assistant and use a fraction of it, or buy a second tool for something the first one already does. Checking first avoids both.</p>
+<h2>After the check</h2>
+<p>If you would like a second opinion or help putting a job into practice, you can book a free discovery call. Robert Simon is independent and does not sell any of the platforms.</p>
+<h2>Frequently asked questions</h2>
+<h3>What is an AI feasibility check?</h3>
+<p>A short check of whether the AI plan you already have can do the jobs you want help with. You name up to three jobs and get a verdict for each. It is a short check, not a sales call. Start with a free feasibility check.</p>
+<h3>Does the feasibility check cost anything?</h3>
+<p>No. The check is free. It gives a verdict for each job. It does not include a price quote, a vendor comparison or promised savings.</p>
+""",
+    faq=[("What is an AI feasibility check?", "A short check of whether the AI plan you already have can do the jobs you want help with. You name up to three jobs and get a verdict for each. It is a short check, not a sales call. Start with a free feasibility check."),
+         ("Does the feasibility check cost anything?", "No. The check is free. It gives a verdict for each job. It does not include a price quote, a vendor comparison or promised savings.")],
+  ),
+  "fr": dict(
+    slug="verification-faisabilite-ia-gratuite-petite-entreprise",
+    title="Évaluation gratuite de faisabilité en IA pour une petite entreprise",
+    desc="Votre forfait d’IA peut-il faire le travail que vous avez en tête? Une évaluation gratuite de faisabilité vous le dit, tâche par tâche, avant d’acheter un autre outil.",
+    h1="Évaluation gratuite de faisabilité en IA pour une petite entreprise",
+    intro="Avant d’acheter un autre outil d’IA ou de réserver du travail, il est utile de savoir si le forfait que vous payez déjà peut faire le travail. Une évaluation de faisabilité répond à cette question pour chaque tâche que vous nommez, rapidement et sans frais.",
+    body="""
+[[GLANCE]]
+[[FLOW]]
+<h2>En quoi consiste une évaluation de faisabilité</h2>
+<p>C’est une courte vérification, et non un appel de vente. Vous indiquez quels outils d’IA votre équipe utilise déjà, la taille de l’équipe, si des renseignements personnels sont en jeu et jusqu’à trois tâches que l’IA pourrait faire. Vous obtenez un verdict pour chacune.</p>
+<h2>Ce qu’elle examine</h2>
+<ul>
+<li>Le forfait que vous avez réellement : ce qu’un assistant peut faire dépend du forfait, des connecteurs, de l’accès aux API et des services tiers</li>
+<li>Le type de tâche : rédaction, travail sur des fichiers, réutilisation des mêmes consignes, utilisation de vos propres documents, planification, recherche et tâches semblables</li>
+<li>La présence de renseignements personnels ou de clients, car cela change ce qui est judicieux</li>
+</ul>
+<h2>Ce qu’elle ne fait pas</h2>
+<p>Elle donne seulement des verdicts. Elle ne promet pas d’économies, ne compare pas les fournisseurs et ne donne pas de prix. Si une tâche exige quelque chose que votre forfait ne comprend pas, le verdict le dit, et vous décidez d’aller plus loin ou non.</p>
+[[KEEP]]
+<h2>Pourquoi vérifier d’abord</h2>
+<p>Beaucoup de petites équipes paient pour un assistant capable et n’en utilisent qu’une fraction, ou achètent un deuxième outil pour quelque chose que le premier fait déjà. Vérifier d’abord évite les deux.</p>
+<h2>Après la vérification</h2>
+<p>Si vous souhaitez un second avis ou de l’aide pour mettre une tâche en pratique, vous pouvez réserver un appel découverte gratuit. Robert Simon est indépendant et ne vend aucune de ces plateformes.</p>
+<h2>Questions fréquentes</h2>
+<h3>Qu’est-ce qu’une évaluation de faisabilité de l’IA?</h3>
+<p>Une courte évaluation pour savoir si le forfait d’IA que vous avez déjà peut faire les tâches pour lesquelles vous voulez de l’aide. Vous nommez jusqu’à trois tâches et obtenez un verdict pour chacune. C’est une courte évaluation, et non un appel de vente. Commencez par une évaluation gratuite de faisabilité.</p>
+<h3>L’évaluation de faisabilité est-elle payante?</h3>
+<p>Non. Elle est gratuite. Elle donne un verdict pour chaque tâche. Elle ne comprend ni prix, ni comparaison de fournisseurs, ni économies promises.</p>
+""",
+    faq=[("Qu’est-ce qu’une évaluation de faisabilité de l’IA?", "Une courte évaluation pour savoir si le forfait d’IA que vous avez déjà peut faire les tâches pour lesquelles vous voulez de l’aide. Vous nommez jusqu’à trois tâches et obtenez un verdict pour chacune. C’est une courte évaluation, et non un appel de vente. Commencez par une évaluation gratuite de faisabilité."),
+         ("L’évaluation de faisabilité est-elle payante?", "Non. Elle est gratuite. Elle donne un verdict pour chaque tâche. Elle ne comprend ni prix, ni comparaison de fournisseurs, ni économies promises.")],
+  ),
+ },
+ {
+  "id": "briefing", "kind": "article", "published": "2026-11-24", "related": ["subs", "compare"],
+  "en": dict(
+    slug="monthly-ai-briefing-small-canadian-businesses",
+    title="A Monthly AI Briefing for Small Canadian Businesses",
+    desc="What the low-cost AI plans can do, explained once a month for small Canadian businesses: The Briefing, with each issue ending in one practical next step.",
+    h1="A monthly AI briefing for small Canadian businesses",
+    intro="AI plans and features change every month, and most small business owners do not have time to follow them. The Briefing is a monthly issue written for owners and managers of small Canadian businesses, focused on what the low-cost AI plans can actually do.",
+    body="""
+[[GLANCE]]
+[[FLOW]]
+<h2>What each issue covers</h2>
+<ul>
+<li>The month’s AI developments that matter to a small business, in plain language</li>
+<li>What the low-cost plans of the main assistants can and cannot do, so you know before you pay</li>
+<li>Canadian context: the news and the brands readers already know</li>
+</ul>
+<h2>Who it is for</h2>
+<p>Owners and managers of small Canadian businesses and professional practices of about 5 to 20 people, including those who have no AI subscription yet.</p>
+<h2>How it ends</h2>
+<p>Every issue closes with one practical step: a free feasibility check of whether your own plan can do a job you have in mind.</p>
+<h2>Where to read it</h2>
+<p>The issues are published on the blog at <a href="https://www.imetrobert.com/blog/">imetrobert.com/blog</a>. Robert Simon writes them as an independent consultant, not on behalf of any vendor or employer.</p>
+<h2>Frequently asked questions</h2>
+<h3>What is The Briefing?</h3>
+<p>A monthly issue written for owners and managers of small Canadian businesses, focused on what the low-cost AI plans can and cannot do. Each issue ends with one practical next step: a free feasibility check of a job you have in mind.</p>
+<h3>Who writes The Briefing?</h3>
+<p>Robert Simon writes it as an independent consultant, not on behalf of any vendor or employer.</p>
+""",
+    faq=[("What is The Briefing?", "A monthly issue written for owners and managers of small Canadian businesses, focused on what the low-cost AI plans can and cannot do. Each issue ends with one practical next step: a free feasibility check of a job you have in mind."),
+         ("Who writes The Briefing?", "Robert Simon writes it as an independent consultant, not on behalf of any vendor or employer.")],
+  ),
+  "fr": dict(
+    slug="breve-mensuelle-ia-petites-entreprises-canadiennes",
+    title="Une revue mensuelle de l’IA pour les petites entreprises canadiennes",
+    desc="Ce que les forfaits d’IA à faible coût peuvent faire, expliqué chaque mois aux petites entreprises canadiennes : The Briefing, qui se termine par une étape pratique.",
+    h1="Une revue mensuelle de l’IA pour les petites entreprises canadiennes",
+    intro="Les forfaits et les fonctions d’IA changent chaque mois, et la plupart des propriétaires de petites entreprises n’ont pas le temps de suivre. The Briefing est un numéro mensuel écrit pour les propriétaires et gestionnaires de petites entreprises canadiennes, centré sur ce que les forfaits d’IA à faible coût peuvent réellement faire.",
+    body="""
+[[GLANCE]]
+[[FLOW]]
+<h2>Ce que couvre chaque numéro</h2>
+<ul>
+<li>Les nouveautés du mois en IA qui comptent pour une petite entreprise, en langage clair</li>
+<li>Ce que les forfaits à faible coût des principaux assistants peuvent et ne peuvent pas faire, pour que vous le sachiez avant de payer</li>
+<li>Le contexte canadien : les nouvelles et les marques que les lecteurs connaissent déjà</li>
+</ul>
+<h2>À qui il s’adresse</h2>
+<p>Aux propriétaires et gestionnaires de petites entreprises et pratiques professionnelles canadiennes d’environ 5 à 20 personnes, y compris ceux qui n’ont pas encore d’abonnement d’IA.</p>
+<h2>Comment il se termine</h2>
+<p>Chaque numéro se conclut par une étape pratique : une évaluation gratuite de faisabilité pour savoir si votre propre forfait peut faire une tâche que vous avez en tête.</p>
+<h2>Où le lire</h2>
+<p>Les numéros sont publiés sur le blogue à l’adresse <a href="https://www.imetrobert.com/blog/">imetrobert.com/blog</a>. Robert Simon les rédige à titre de consultant indépendant, et non pour le compte d’un fournisseur ou d’un employeur.</p>
+<h2>Questions fréquentes</h2>
+<h3>Qu’est-ce que The Briefing?</h3>
+<p>Un numéro mensuel écrit pour les propriétaires et gestionnaires de petites entreprises canadiennes, centré sur ce que les forfaits d’IA à faible coût peuvent et ne peuvent pas faire. Chaque numéro se termine par une étape pratique\u00a0: une évaluation gratuite de faisabilité d’une tâche que vous avez en tête.</p>
+<h3>Qui rédige The Briefing?</h3>
+<p>Robert Simon le rédige à titre de consultant indépendant, et non pour le compte d’un fournisseur ou d’un employeur.</p>
+""",
+    faq=[("Qu’est-ce que The Briefing?", "Un numéro mensuel écrit pour les propriétaires et gestionnaires de petites entreprises canadiennes, centré sur ce que les forfaits d’IA à faible coût peuvent et ne peuvent pas faire. Chaque numéro se termine par une étape pratique\u00a0: une évaluation gratuite de faisabilité d’une tâche que vous avez en tête."),
+         ("Qui rédige The Briefing?", "Robert Simon le rédige à titre de consultant indépendant, et non pour le compte d’un fournisseur ou d’un employeur.")],
+  ),
+ },

@@ -1,0 +1,236 @@
+[scripts/pages_data.py lines 835-1069; generated piece, edit scripts/pages_data.py itself]
+<p>Je privilégie les solutions qui répondent à de vrais besoins d’affaires, qui utilisent des outils adaptés et dont la complexité correspond à la taille de votre entreprise.</p>
+<p>Vous n’avez pas besoin d’investir dans un grand projet technologique. Nous pouvons commencer par évaluer une seule tâche pour déterminer si un agent IA en vaut la peine.</p>
+<p data-cap="hide"><a class="btn" href="/fr/#feas-check">Commencez par une évaluation gratuite de faisabilité</a></p>
+<h2>Questions fréquentes</h2>
+<h3>Un agent IA, est-ce la même chose qu’un robot conversationnel?</h3>
+<p>Pas nécessairement. Un robot conversationnel répond généralement à des questions ou à des consignes. Un agent IA peut être configuré pour accomplir plusieurs étapes vers un objectif précis, en utilisant des renseignements et des outils approuvés. Certains agents possèdent aussi une interface conversationnelle.</p>
+<h3>Ai-je besoin d’un agent IA ou une simple consigne suffit-elle?</h3>
+<p>Cela dépend de la tâche. Pour une question ponctuelle ou la rédaction d’un texte, une consigne peut suffire. Si la tâche comporte des étapes récurrentes, différentes situations ou l’utilisation d’outils, un agent pourrait être intéressant. Nous vous aidons à comparer les options.</p>
+<h3>Un agent IA peut-il envoyer des courriels ou modifier les systèmes de mon entreprise?</h3>
+<p>Certains agents peuvent effectuer des actions à l’aide d’outils connectés, si ces outils le permettent et si l’agent dispose des autorisations nécessaires. D’autres configurations servent uniquement à préparer des renseignements ou des ébauches. Les actions importantes peuvent être soumises à votre approbation.</p>
+<h3>Dois-je avoir des compétences techniques pour utiliser un agent IA?</h3>
+<p>Pas nécessairement. L’agent peut être configuré pour une tâche précise et son fonctionnement peut être expliqué en termes simples. Les outils utilisés pour le créer et l’entretenir peuvent toutefois présenter différents niveaux de complexité.</p>
+<h3>Dois-je payer pour des logiciels d’IA supplémentaires?</h3>
+<p>Pas toujours. Nous commençons par examiner les abonnements d’IA et les outils que vous utilisez déjà. Certaines solutions peuvent nécessiter des fonctions supplémentaires, des services ou des frais d’utilisation. Nous en discutons avant d’aller de l’avant.</p>
+<h3>Un agent IA peut-il utiliser les documents et les renseignements de mon entreprise?</h3>
+<p>Selon la plateforme, il peut être possible de lui donner accès à certains documents ou à des sources d’information approuvées. Les autorisations d’accès, les conditions de confidentialité et le traitement des données doivent être examinés avant la mise en œuvre.</p>
+<h3>Un agent peut-il fonctionner sans supervision?</h3>
+<p>Cela dépend de la tâche et de sa configuration. Certains agents peuvent effectuer de façon autonome des étapes à faible risque, dans des limites définies. D’autres devraient préparer le travail pour que vous puissiez le vérifier. Nous établissons les points d’approbation appropriés plutôt que de présumer qu’une autonomie complète est souhaitable.</p>
+<h3>Combien coûte la création d’un agent IA?</h3>
+<p>Le coût dépend de la tâche, de sa complexité, des outils, des intégrations et des essais nécessaires. Nous commençons par une évaluation de faisabilité et convenons de la portée et du prix avant le début de tout travail de mise en œuvre payant.</p>
+<p><strong>AI With Robert pour entreprises</strong></p>
+<p>Des conseils pratiques en IA, de l’automatisation des flux de travail et des agents IA pour les professionnels autonomes et les petites entreprises de l’ouest de Montréal, de Côte-Saint-Luc à Pointe-Claire, et du Grand Montréal.</p>
+<p>Services offerts en français et en anglais, à distance ou en personne.</p>
+""",
+    faq=[("Un agent IA, est-ce la même chose qu’un robot conversationnel?", "Pas nécessairement. Un robot conversationnel répond généralement à des questions ou à des consignes. Un agent IA peut être configuré pour accomplir plusieurs étapes vers un objectif précis, en utilisant des renseignements et des outils approuvés. Certains agents possèdent aussi une interface conversationnelle."),
+         ("Ai-je besoin d’un agent IA ou une simple consigne suffit-elle?", "Cela dépend de la tâche. Pour une question ponctuelle ou la rédaction d’un texte, une consigne peut suffire. Si la tâche comporte des étapes récurrentes, différentes situations ou l’utilisation d’outils, un agent pourrait être intéressant. Nous vous aidons à comparer les options."),
+         ("Un agent IA peut-il envoyer des courriels ou modifier les systèmes de mon entreprise?", "Certains agents peuvent effectuer des actions à l’aide d’outils connectés, si ces outils le permettent et si l’agent dispose des autorisations nécessaires. D’autres configurations servent uniquement à préparer des renseignements ou des ébauches. Les actions importantes peuvent être soumises à votre approbation."),
+         ("Dois-je avoir des compétences techniques pour utiliser un agent IA?", "Pas nécessairement. L’agent peut être configuré pour une tâche précise et son fonctionnement peut être expliqué en termes simples. Les outils utilisés pour le créer et l’entretenir peuvent toutefois présenter différents niveaux de complexité."),
+         ("Dois-je payer pour des logiciels d’IA supplémentaires?", "Pas toujours. Nous commençons par examiner les abonnements d’IA et les outils que vous utilisez déjà. Certaines solutions peuvent nécessiter des fonctions supplémentaires, des services ou des frais d’utilisation. Nous en discutons avant d’aller de l’avant."),
+         ("Un agent IA peut-il utiliser les documents et les renseignements de mon entreprise?", "Selon la plateforme, il peut être possible de lui donner accès à certains documents ou à des sources d’information approuvées. Les autorisations d’accès, les conditions de confidentialité et le traitement des données doivent être examinés avant la mise en œuvre."),
+         ("Un agent peut-il fonctionner sans supervision?", "Cela dépend de la tâche et de sa configuration. Certains agents peuvent effectuer de façon autonome des étapes à faible risque, dans des limites définies. D’autres devraient préparer le travail pour que vous puissiez le vérifier. Nous établissons les points d’approbation appropriés plutôt que de présumer qu’une autonomie complète est souhaitable."),
+         ("Combien coûte la création d’un agent IA?", "Le coût dépend de la tâche, de sa complexité, des outils, des intégrations et des essais nécessaires. Nous commençons par une évaluation de faisabilité et convenons de la portée et du prix avant le début de tout travail de mise en œuvre payant.")],
+  ),
+ },
+ {
+  "id": "training", "kind": "service", "related": ["subs", "consulting", "law25", "clinics", "offices"],
+  "en": dict(
+    slug="practical-ai-staff-training",
+    title="Practical AI Staff Training for Small Businesses | Montréal",
+    desc="Hands-on AI training for small businesses. Help your team use ChatGPT, Gemini, Copilot and Claude more effectively in everyday work.",
+    h1="Help your team put AI to work.",
+    name="Practical AI staff training",
+    label="Practical AI staff training",
+    intro="Practical, hands-on AI training built around the tools and tasks your business actually uses.",
+    body="""
+<p>Your business may already have access to ChatGPT, Google Gemini, Microsoft Copilot or Claude. But having access to AI doesn’t automatically mean your team knows how to use it effectively.</p>
+<figure style="margin:1.4rem 0"><img src="/img/svc-training.webp" width="800" height="537" alt="" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<p>People may be experimenting with prompts, using AI to rewrite emails or trying to summarize documents, without knowing what else is possible or how to get consistent results.</p>
+<p>I provide practical AI training for independent professionals and small businesses. We work with the tools you already use and explore how AI can help with everyday tasks, communication and administration.</p>
+<p>The goal is simple: help people feel more confident using AI and apply what they learn to their actual work.</p>
+<p data-cap="hide"><a class="btn" href="/#feas-check">Start with a free feasibility check</a></p>
+<p>AI training helps you and your team use AI more effectively in everyday work. If you need help identifying opportunities, choosing AI platforms or automating business tasks, explore our <a href="/services/ai-consulting-small-business-montreal/">consulting</a> and <a href="/services/workflow-automation-small-business/">workflow automation</a> services.</p>
+<h2>Training built around your business</h2>
+<p>Generic AI presentations can explain what artificial intelligence is, but your team needs to know what it can do in their own work.</p>
+<p>Training can be adapted to your business, the AI tools you use and the experience of the people taking part.</p>
+<p>Depending on your needs, we can cover:</p>
+<h3>Getting started with AI</h3>
+<p>Understand what tools such as ChatGPT, Gemini, Copilot and Claude can do, where they differ and how to use them for common business tasks.</p>
+<h3>Writing and communication</h3>
+<p>Use AI to help draft and improve customer emails, responses to enquiries, proposals, website content and other business communications.</p>
+<h3>Working with documents and information</h3>
+<p>Explore how AI can help summarize documents, organize information, extract key points and prepare first drafts.</p>
+<h3>Better prompts and reusable instructions</h3>
+<p>Learn how to give AI clearer instructions, provide the right context and create reusable prompts for tasks that come up regularly.</p>
+<h3>Everyday administrative tasks</h3>
+<p>Identify opportunities to reduce repetitive work, organize information and make routine processes easier to manage.</p>
+<h3>Responsible and secure use</h3>
+<p>Understand the limitations of AI, check its output, protect confidential information and recognize when human review is essential.</p>
+<h2>Practical examples, not just theory</h2>
+<p>The most useful training starts with work your team already does.</p>
+<p>For example:</p>
+<ul>
+<li>Preparing a customer email or responding to a common enquiry.</li>
+<li>Turning rough notes into a clear summary.</li>
+<li>Drafting a proposal or organizing information for an estimate.</li>
+<li>Creating a first draft of a newsletter or website update.</li>
+<li>Comparing information or summarizing research.</li>
+<li>Developing reusable instructions for recurring tasks.</li>
+</ul>
+<p>Participants can work through examples relevant to their roles and learn how to adapt the techniques to other situations.</p>
+<p>We focus on realistic applications rather than promising that AI will do everyone’s job or automatically produce perfect results.</p>
+<h2>How the training works</h2>
+<ol>
+<li><strong>Understand your needs</strong><br>We discuss your business, the tools your team already uses, their experience with AI and the tasks they would like help with.</li>
+<li><strong>Agree on the training focus</strong><br>We select practical topics and examples relevant to your business. The format and scope are agreed before the training begins.</li>
+<li><strong>Learn by doing</strong><br>Participants work through demonstrations and hands-on exercises using appropriate AI tools. The emphasis is on applying what they learn, not memorizing technical terminology.</li>
+<li><strong>Take useful practices back to work</strong><br>The training includes practical instructions, examples and reusable prompts where appropriate, so participants can continue applying what they learned.</li>
+<li><strong>Review and identify next steps</strong><br>We discuss what worked, where additional support may help and whether any recurring task could benefit from a more structured workflow or AI solution.</li>
+</ol>
+<p>Training can be delivered remotely or in person, depending on the agreed arrangement.</p>
+<h2>Help your team use AI responsibly</h2>
+<p>AI can produce inaccurate information, misunderstand instructions or include details that should not be trusted without verification.</p>
+<p>Training covers practical safeguards, including:</p>
+<ul>
+<li>Checking AI-generated facts, figures and recommendations.</li>
+<li>Avoiding the entry of confidential or personal information unless the tool and its approved settings permit it.</li>
+<li>Understanding that AI tools and subscription plans have different features and privacy terms.</li>
+<li>Reviewing important customer communications and business documents before using them.</li>
+<li>Keeping people responsible for decisions that require judgment.</li>
+</ul>
+<p>The objective is to help your team use AI thoughtfully and effectively, not to encourage unrestricted use.</p>
+<h2>Why train with AI With Robert?</h2>
+<p>I’m an independent AI consultant serving Montréal’s West End, from Côte-Saint-Luc to Pointe-Claire, and Greater Montréal. I bring more than 25 years of technology experience, including experience at Bell Canada, to practical AI guidance for independent professionals and small businesses.</p>
+<p>My approach is straightforward: understand how your business works, use tools that make sense for your needs and teach people through examples they can apply immediately.</p>
+<p>Training is tailored to your team, your current tools and your level of experience. There is no requirement to purchase a new AI platform or commit to a larger technology project.</p>
+<p data-cap="hide"><a class="btn" href="/#feas-check">Start with a free feasibility check</a></p>
+<h2>Frequently asked questions</h2>
+<h3>Who is this AI training for?</h3>
+<p>It is designed for independent professionals, business owners and small teams who want to make better use of AI in their everyday work. No previous AI experience is required.</p>
+<h3>Which AI tools do you cover?</h3>
+<p>Training can include ChatGPT, Google Gemini, Microsoft Copilot and Claude. We focus on the tools your business already uses or is considering, rather than trying to teach every platform.</p>
+<h3>Do participants need to know how to use AI already?</h3>
+<p>No. Training can start with the basics or build on existing experience. We adapt the material to the participants and their familiarity with AI.</p>
+<h3>Is the training hands-on?</h3>
+<p>Yes. The emphasis is on demonstrations, practical examples and exercises related to everyday business tasks. The exact format depends on the training scope we agree on.</p>
+<h3>Can you customize training for our industry or business?</h3>
+<p>Yes. We can use examples relevant to your services, customers and recurring tasks, while respecting confidentiality and avoiding the use of sensitive business information inappropriately.</p>
+<h3>How many people can participate?</h3>
+<p>Training is intended for independent professionals and small teams. The appropriate group size and format depend on the topics, participants and level of interaction required.</p>
+<h3>Do we need paid AI subscriptions?</h3>
+<p>Not necessarily. We start by reviewing the tools and subscriptions you already have. Some demonstrations or features may require a particular plan, and we’ll clarify that before the session.</p>
+<h3>How much does AI staff training cost?</h3>
+<p>The cost depends on the number of participants, preparation, topics, format and duration. We discuss your needs and agree on the scope and price before booking paid training.</p>
+<p><strong>AI With Robert for Business</strong></p>
+<p>Practical AI consulting, workflow automation, AI agents and hands-on training for independent professionals and small businesses across Montréal’s West End, from Côte-Saint-Luc to Pointe-Claire, and Greater Montréal.</p>
+<p>Services available in English and French, remotely or in person.</p>
+""",
+    faq=[("Who is this AI training for?", "It is designed for independent professionals, business owners and small teams who want to make better use of AI in their everyday work. No previous AI experience is required."),
+         ("Which AI tools do you cover?", "Training can include ChatGPT, Google Gemini, Microsoft Copilot and Claude. We focus on the tools your business already uses or is considering, rather than trying to teach every platform."),
+         ("Do participants need to know how to use AI already?", "No. Training can start with the basics or build on existing experience. We adapt the material to the participants and their familiarity with AI."),
+         ("Is the training hands-on?", "Yes. The emphasis is on demonstrations, practical examples and exercises related to everyday business tasks. The exact format depends on the training scope we agree on."),
+         ("Can you customize training for our industry or business?", "Yes. We can use examples relevant to your services, customers and recurring tasks, while respecting confidentiality and avoiding the use of sensitive business information inappropriately."),
+         ("How many people can participate?", "Training is intended for independent professionals and small teams. The appropriate group size and format depend on the topics, participants and level of interaction required."),
+         ("Do we need paid AI subscriptions?", "Not necessarily. We start by reviewing the tools and subscriptions you already have. Some demonstrations or features may require a particular plan, and we’ll clarify that before the session."),
+         ("How much does AI staff training cost?", "The cost depends on the number of participants, preparation, topics, format and duration. We discuss your needs and agree on the scope and price before booking paid training.")],
+  ),
+  "fr": dict(
+    slug="formation-pratique-ia-employes",
+    title="Formation pratique en IA pour petites entreprises | Montréal",
+    desc="Formation pratique en IA pour petites entreprises. Aidez votre équipe à mieux utiliser ChatGPT, Gemini, Copilot et Claude au quotidien.",
+    h1="Aidez votre équipe à mettre l’IA au travail.",
+    name="Formation pratique en IA pour les employés",
+    label="Formation pratique en IA",
+    intro="Une formation pratique en IA adaptée aux outils et aux tâches que votre entreprise utilise réellement.",
+    body="""
+<p>Votre entreprise a peut-être déjà accès à ChatGPT, Google Gemini, Microsoft Copilot ou Claude. Mais avoir accès à l’IA ne signifie pas automatiquement que votre équipe sait l’utiliser efficacement.</p>
+<figure style="margin:1.4rem 0"><img src="/img/svc-training.webp" width="800" height="537" alt="" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<p>Certaines personnes expérimentent avec des consignes, utilisent l’IA pour reformuler des courriels ou essaient de résumer des documents, sans savoir ce qu’elles pourraient faire de plus ni comment obtenir des résultats constants.</p>
+<p>J’offre de la formation pratique en IA aux professionnels autonomes et aux petites entreprises. Nous travaillons avec les outils que vous utilisez déjà et explorons comment l’IA peut vous aider dans vos tâches quotidiennes, vos communications et votre travail administratif.</p>
+<p>L’objectif est simple : aider les gens à utiliser l’IA avec plus d’assurance et à appliquer ce qu’ils apprennent dans leur travail.</p>
+<p data-cap="hide"><a class="btn" href="/fr/#feas-check">Commencez par une évaluation gratuite de faisabilité</a></p>
+<p>La formation vous aide, vous et votre équipe, à mieux utiliser l’IA dans votre travail quotidien. Si vous souhaitez repérer des possibilités, choisir des outils d’IA ou automatiser certaines tâches, découvrez nos services de <a href="/fr/services/conseil-ia-petite-entreprise-montreal/">conseil</a> et d’<a href="/fr/services/automatisation-flux-de-travail-ia/">automatisation</a>.</p>
+<h2>Une formation adaptée à votre entreprise</h2>
+<p>Une présentation générale peut expliquer ce qu’est l’intelligence artificielle, mais votre équipe a surtout besoin de comprendre comment elle peut l’utiliser dans son propre travail.</p>
+<p>La formation peut être adaptée à votre entreprise, aux outils d’IA que vous utilisez et à l’expérience des participants.</p>
+<p>Selon vos besoins, nous pouvons aborder les sujets suivants :</p>
+<h3>Découvrir les outils d’IA</h3>
+<p>Comprendre ce que ChatGPT, Gemini, Copilot et Claude peuvent faire, en quoi ils se distinguent et comment les utiliser pour des tâches courantes.</p>
+<h3>Rédaction et communications</h3>
+<p>Utiliser l’IA pour préparer et améliorer des courriels aux clients, des réponses aux demandes de renseignements, des propositions, du contenu Web et d’autres communications professionnelles.</p>
+<h3>Documents et information</h3>
+<p>Découvrir comment l’IA peut aider à résumer des documents, organiser l’information, en extraire les éléments importants et préparer des premières ébauches.</p>
+<h3>Mieux formuler ses consignes</h3>
+<p>Apprendre à donner des instructions plus claires à l’IA, à lui fournir le bon contexte et à créer des consignes réutilisables pour les tâches qui reviennent régulièrement.</p>
+<h3>Tâches administratives courantes</h3>
+<p>Repérer les possibilités de réduire le travail répétitif, d’organiser l’information et de simplifier les processus habituels.</p>
+<h3>Utilisation responsable et sécuritaire</h3>
+<p>Comprendre les limites de l’IA, vérifier ses réponses, protéger les renseignements confidentiels et savoir quand une vérification humaine est essentielle.</p>
+<h2>Des exemples pratiques, pas seulement de la théorie</h2>
+<p>La formation la plus utile part du travail que votre équipe accomplit déjà.</p>
+<p>Par exemple :</p>
+<ul>
+<li>Préparer un courriel à un client ou répondre à une demande courante.</li>
+<li>Transformer des notes prises rapidement en un résumé clair.</li>
+<li>Préparer une proposition ou organiser les renseignements nécessaires à une estimation.</li>
+<li>Rédiger une première version d’un bulletin d’information ou d’une mise à jour du site Web.</li>
+<li>Comparer des renseignements ou résumer des recherches.</li>
+<li>Créer des consignes réutilisables pour les tâches récurrentes.</li>
+</ul>
+<p>Les participants peuvent travailler sur des exemples liés à leurs responsabilités et apprendre à adapter les méthodes à d’autres situations.</p>
+<p>Nous privilégions les applications réalistes, sans prétendre que l’IA peut remplacer le travail de chacun ou produire automatiquement des résultats parfaits.</p>
+<h2>Comment se déroule la formation</h2>
+<ol>
+<li><strong>Comprendre vos besoins</strong><br>Nous discutons de votre entreprise, des outils que votre équipe utilise déjà, de son expérience avec l’IA et des tâches pour lesquelles elle souhaite obtenir de l’aide.</li>
+<li><strong>Définir le contenu de la formation</strong><br>Nous choisissons des sujets et des exemples pratiques qui correspondent à votre entreprise. Le format et la portée sont convenus avant le début de la formation.</li>
+<li><strong>Apprendre en pratiquant</strong><br>Les participants suivent des démonstrations et réalisent des exercices pratiques avec des outils d’IA appropriés. L’accent est mis sur l’application concrète, et non sur la mémorisation de termes techniques.</li>
+<li><strong>Repartir avec des méthodes utiles</strong><br>La formation comprend des instructions pratiques, des exemples et, lorsque c’est pertinent, des consignes réutilisables pour continuer à appliquer les apprentissages au travail.</li>
+<li><strong>Faire le point et déterminer la suite</strong><br>Nous discutons de ce qui a fonctionné, des besoins de soutien supplémentaires et des tâches récurrentes qui pourraient bénéficier d’un flux de travail plus structuré ou d’une solution d’IA.</li>
+</ol>
+<p>La formation peut être offerte à distance ou en personne, selon les modalités convenues.</p>
+<h2>Aider votre équipe à utiliser l’IA de façon responsable</h2>
+<p>L’IA peut fournir des renseignements inexacts, mal comprendre une instruction ou produire du contenu qui doit être vérifié avant d’être utilisé.</p>
+<p>La formation aborde des mesures de prudence concrètes, notamment :</p>
+<ul>
+<li>Vérifier les faits, les chiffres et les recommandations générés par l’IA.</li>
+<li>Éviter de saisir des renseignements confidentiels ou personnels, à moins que l’outil et ses paramètres approuvés le permettent.</li>
+<li>Comprendre que les outils d’IA et les abonnements offrent des fonctions et des conditions de confidentialité différentes.</li>
+<li>Vérifier les communications importantes avec les clients et les documents professionnels avant de les utiliser.</li>
+<li>Garder les décisions qui nécessitent du jugement sous la responsabilité d’une personne.</li>
+</ul>
+<p>L’objectif est d’aider votre équipe à utiliser l’IA de manière réfléchie et efficace, et non de l’encourager à l’utiliser sans limites.</p>
+<h2>Pourquoi suivre une formation avec AI With Robert?</h2>
+<p>Je suis consultant indépendant en IA et j’accompagne les professionnels autonomes et les petites entreprises de l’ouest de Montréal, de Côte-Saint-Luc à Pointe-Claire, et du Grand Montréal. J’apporte plus de 25 ans d’expérience en technologie, notamment chez Bell Canada, à des conseils pratiques en IA.</p>
+<p>Mon approche est simple : comprendre le fonctionnement de votre entreprise, choisir des outils adaptés à vos besoins et enseigner à partir d’exemples que les participants peuvent appliquer immédiatement.</p>
+<p>La formation est adaptée à votre équipe, à vos outils actuels et à son niveau d’expérience. Vous n’avez pas à acheter une nouvelle plateforme d’IA ni à vous engager dans un projet technologique plus vaste.</p>
+<p data-cap="hide"><a class="btn" href="/fr/#feas-check">Commencez par une évaluation gratuite de faisabilité</a></p>
+<h2>Questions fréquentes</h2>
+<h3>À qui s’adresse cette formation en IA?</h3>
+<p>Elle s’adresse aux professionnels autonomes, aux propriétaires d’entreprise et aux petites équipes qui souhaitent mieux utiliser l’IA dans leur travail quotidien. Aucune expérience préalable en IA n’est nécessaire.</p>
+<h3>Quels outils d’IA sont abordés?</h3>
+<p>La formation peut porter sur ChatGPT, Google Gemini, Microsoft Copilot et Claude. Nous nous concentrons sur les outils que votre entreprise utilise déjà ou envisage d’utiliser, plutôt que d’essayer d’enseigner toutes les plateformes.</p>
+<h3>Les participants doivent-ils déjà savoir utiliser l’IA?</h3>
+<p>Non. La formation peut commencer par les notions de base ou approfondir des connaissances existantes. Le contenu est adapté aux participants et à leur expérience de l’IA.</p>
+<h3>La formation comprend-elle des exercices pratiques?</h3>
+<p>Oui. L’accent est mis sur des démonstrations, des exemples concrets et des exercices liés aux tâches quotidiennes de l’entreprise. Le format exact dépend de la portée de la formation convenue.</p>
+<h3>Pouvez-vous adapter la formation à notre secteur ou à notre entreprise?</h3>
+<p>Oui. Nous pouvons utiliser des exemples liés à vos services, à vos clients et à vos tâches récurrentes, tout en respectant la confidentialité et en évitant l’utilisation inappropriée de renseignements sensibles.</p>
+<h3>Combien de personnes peuvent participer?</h3>
+<p>La formation s’adresse aux professionnels autonomes et aux petites équipes. Le nombre de participants et le format appropriés dépendent des sujets abordés, des participants et du niveau d’interaction souhaité.</p>
+<h3>Avons-nous besoin d’abonnements payants aux outils d’IA?</h3>
+<p>Pas nécessairement. Nous commençons par examiner les outils et les abonnements que vous possédez déjà. Certaines démonstrations ou fonctions peuvent nécessiter un forfait particulier. Nous le préciserons avant la séance.</p>
+<h3>Combien coûte une formation pratique en IA?</h3>
+<p>Le coût dépend du nombre de participants, de la préparation, des sujets, du format et de la durée. Nous discutons de vos besoins et convenons de la portée et du prix avant de réserver une formation payante.</p>
+<p><strong>AI With Robert pour entreprises</strong></p>
+<p>Des conseils pratiques en IA, de l’automatisation des flux de travail, des agents IA et de la formation pratique pour les professionnels autonomes et les petites entreprises de l’ouest de Montréal, de Côte-Saint-Luc à Pointe-Claire, et du Grand Montréal.</p>
+<p>Services offerts en français et en anglais, à distance ou en personne.</p>
+""",
+    faq=[("À qui s’adresse cette formation en IA?", "Elle s’adresse aux professionnels autonomes, aux propriétaires d’entreprise et aux petites équipes qui souhaitent mieux utiliser l’IA dans leur travail quotidien. Aucune expérience préalable en IA n’est nécessaire."),
+         ("Quels outils d’IA sont abordés?", "La formation peut porter sur ChatGPT, Google Gemini, Microsoft Copilot et Claude. Nous nous concentrons sur les outils que votre entreprise utilise déjà ou envisage d’utiliser, plutôt que d’essayer d’enseigner toutes les plateformes."),
+         ("Les participants doivent-ils déjà savoir utiliser l’IA?", "Non. La formation peut commencer par les notions de base ou approfondir des connaissances existantes. Le contenu est adapté aux participants et à leur expérience de l’IA."),
+         ("La formation comprend-elle des exercices pratiques?", "Oui. L’accent est mis sur des démonstrations, des exemples concrets et des exercices liés aux tâches quotidiennes de l’entreprise. Le format exact dépend de la portée de la formation convenue."),
+         ("Pouvez-vous adapter la formation à notre secteur ou à notre entreprise?", "Oui. Nous pouvons utiliser des exemples liés à vos services, à vos clients et à vos tâches récurrentes, tout en respectant la confidentialité et en évitant l’utilisation inappropriée de renseignements sensibles."),
+         ("Combien de personnes peuvent participer?", "La formation s’adresse aux professionnels autonomes et aux petites équipes. Le nombre de participants et le format appropriés dépendent des sujets abordés, des participants et du niveau d’interaction souhaité."),
+         ("Avons-nous besoin d’abonnements payants aux outils d’IA?", "Pas nécessairement. Nous commençons par examiner les outils et les abonnements que vous possédez déjà. Certaines démonstrations ou fonctions peuvent nécessiter un forfait particulier. Nous le préciserons avant la séance."),
+         ("Combien coûte une formation pratique en IA?", "Le coût dépend du nombre de participants, de la préparation, des sujets, du format et de la durée. Nous discutons de vos besoins et convenons de la portée et du prix avant de réserver une formation payante.")],

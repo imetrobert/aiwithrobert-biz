@@ -1,0 +1,233 @@
+[index.html lines 687-918; generated piece, edit index.html itself]
+                
+                    <p class="service-link" data-i18n="service2-link"><a href="/services/workflow-automation-small-business/">AI workflow automation for small businesses</a></p>
+                </div>
+                <div class="service-card">
+                    <span class="service-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>
+                    <h3 data-i18n="service3-title">AI Agents</h3>
+                    <p data-i18n="service3-desc">For businesses ready to go further: AI assistants set up inside the AI plan you already pay for to carry out a defined job, with you in control. I only recommend it when your plan supports it and it pays off.</p>
+                    <ul>
+                        <li data-i18n="service3-item1">AI assistants that handle a defined job, such as research or first-line customer replies</li>
+                        <li data-i18n="service3-item2">Multi-step workflows using the connections your plan includes</li>
+                        <li data-i18n="service3-item3">Human approval built in wherever it matters</li>
+                        <li data-i18n="service3-item4">Limited to what your plan can do, confirmed before we start</li>
+                    </ul>
+                
+                    <p class="service-link" data-i18n="service3-link"><a href="/services/ai-agents-for-small-teams/">AI agents for small businesses</a></p>
+                </div>
+                <div class="service-card">
+                    <span class="service-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3l8 3v6c0 5-3.5 8-8 9c-4.5-1-8-4-8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
+                    <h3 data-i18n="service4-title">Practical AI Staff Training</h3>
+                    <p data-i18n="service4-desc">Hands-on training for independent professionals and small teams: get confident with the AI tools and workflows you already use, and keep the results going.</p>
+                    <ul>
+                        <li data-i18n="service4-item1">Get more from the subscriptions you already have</li>
+                        <li data-i18n="service4-item2">Build reusable prompts and workflows for everyday tasks</li>
+                        <li data-i18n="service4-item3">Spot where automation fits, and use AI responsibly with privacy (including Quebec’s Law 25) in mind</li>
+                        <li data-i18n="service4-item4">Learn to maintain and improve your new workflows yourselves</li>
+                    </ul>
+                
+                    <p class="service-link" data-i18n="service4-link"><a href="/services/practical-ai-staff-training/">Practical AI staff training</a></p>
+                </div>
+            </div>
+            <div class="guides-band" id="guides">
+                <h3 data-i18n="guides-title">Guides by industry</h3>
+                <p class="guides-intro" data-i18n="guides-intro">Plain-language guides for the kinds of practice I work with most.</p>
+                <ul class="guides-list">
+                    <li data-i18n="guides-item1"><a href="/articles/ai-for-dental-physio-and-wellness-clinics-montreal/">AI for clinics and wellness practices</a></li>
+                    <li data-i18n="guides-item2"><a href="/articles/ai-for-accountants-notaries-and-professional-offices-montreal/">AI for accountants, notaries and professional offices</a></li>
+                    <li data-i18n="guides-item3"><a href="/articles/ai-for-real-estate-brokers-and-condo-managers-montreal/">AI for real estate professionals and condominium managers</a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="process">
+        <div class="services-container">
+            <div class="section-header">
+                <h2 data-i18n="process-title">How It Works</h2>
+                <p class="section-subtitle" data-i18n="process-subtitle">Four connected steps, from first conversation to results you can measure — with time saved and return on investment in view throughout.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <span class="service-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span>
+                    <h3 data-i18n="step1-title">1. Discover</h3>
+                    <p data-i18n="step1-desc">We talk about your tools, your team and the tasks that eat up your time, and spot where AI and automation could help most.</p>
+                </div>
+                <div class="service-card">
+                    <span class="service-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span>
+                    <h3 data-i18n="step2-title">2. Design</h3>
+                    <p data-i18n="step2-desc">I design practical solutions around your existing subscriptions and what your plan can do.</p>
+                </div>
+                <div class="service-card">
+                    <span class="service-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 15c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.8.7-2.1-.1-2.9s-2.1-.8-2.9-.1z"/><path d="M12 15l-3-3a22 22 0 0 1 2-4 12 12 0 0 1 11-6c0 3-1 8-6 11a22 22 0 0 1-4 2z"/></svg></span>
+                    <h3 data-i18n="step3-title">3. Implement</h3>
+                    <p data-i18n="step3-desc">I set up the workflows, automations and assistants, with human approval and oversight wherever it matters.</p>
+                </div>
+                <div class="service-card">
+                    <span class="service-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 8 5-3 5 3-1.5-8"/></svg></span>
+                    <h3 data-i18n="step4-title">4. Enable</h3>
+                    <p data-i18n="step4-desc">You learn to run, understand and maintain what we’ve set up, and you keep the documentation and prompts — so the value lasts.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing">
+        <div class="services-container">
+            <div class="section-header">
+                <h2 data-i18n="pricing-title">Clear Starting Prices</h2>
+                <p class="section-subtitle" data-i18n="pricing-subtitle">Fixed fees, confirmed in writing before any work begins. Prices are in Canadian dollars, before GST and QST. You buy your own AI subscription directly from the vendor, and I confirm what it can do before we start.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card price-card">
+                    <h3 data-i18n="price1-title">AI Opportunity Assessment</h3>
+                    <p class="price-amt" data-i18n="price1-amt">From $900</p>
+                    <p class="price-unit" data-i18n="price1-unit">Up to 5 people. $1,800 for 6 to 20 people.</p>
+                    <ul>
+                        <li data-i18n="price1-i1">Your needs checked against the AI plan you use or plan to buy</li>
+                        <li data-i18n="price1-i2">A written assessment of what works, what has conditions and what does not</li>
+                        <li data-i18n="price1-i3">A shortlist of workflows with estimated time savings</li>
+                        <li data-i18n="price1-i4">A clear proposal for the next step</li>
+                    </ul>
+                </div>
+                <div class="service-card price-card">
+                    <h3 data-i18n="price2-title">AI Workflow Setup</h3>
+                    <p class="price-amt" data-i18n="price2-amt">From $2,000</p>
+                    <p class="price-unit" data-i18n="price2-unit">Per workflow. Conditions that need extra setup on your plan are quoted up front at $500 each.</p>
+                    <ul>
+                        <li data-i18n="price2-i1">A workflow document written for your business</li>
+                        <li data-i18n="price2-i2">Saved instructions set up inside your own AI account</li>
+                        <li data-i18n="price2-i3">Tested on a real example of yours</li>
+                        <li data-i18n="price2-i4">A handover so your team can keep using it</li>
+                    </ul>
+                </div>
+                <div class="service-card price-card">
+                    <h3 data-i18n="price3-title">Team Training Session</h3>
+                    <p class="price-amt" data-i18n="price3-amt">$1,500</p>
+                    <p class="price-unit" data-i18n="price3-unit">Up to 10 people, 3 hours. $100 for each additional person.</p>
+                    <ul>
+                        <li data-i18n="price3-i1">Live, hands-on session in English or French</li>
+                        <li data-i18n="price3-i2">Workbook and slides built for your business</li>
+                        <li data-i18n="price3-i3">Take-home handout with your own prompts</li>
+                        <li data-i18n="price3-i4">Feedback survey to guide next steps</li>
+                    </ul>
+                </div>
+                <div class="service-card price-card price-feature">
+                    <h3 data-i18n="price4-title">Starter Bundle</h3>
+                    <p class="price-amt" data-i18n="price4-amt">$3,950</p>
+                    <p class="price-unit" data-i18n="price4-unit">Instead of $4,400 when bought separately.</p>
+                    <ul>
+                        <li data-i18n="price4-i1">An assessment for up to 5 people</li>
+                        <li data-i18n="price4-i2">One workflow set up and tested</li>
+                        <li data-i18n="price4-i3">One training session for up to 10 people</li>
+                        <li data-i18n="price4-i4">It starts with the assessment, so nothing is promised that your plan cannot do</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="price-also" data-i18n="pricing-also">Also available: talks for business groups from $500, monthly support at $300 a month (about 2 hours), and extra help at $150 an hour. AI agents are quoted after an assessment, and only where your plan supports them.</p>
+            <p class="price-note" data-i18n="pricing-note">These are starting prices. Final scope and price are always confirmed in writing before any work begins.</p>
+            <p style="text-align:center;margin-top:1.5rem;"><a href="#contact" class="cta-button" data-i18n="pricing-cta">Start with a free feasibility check</a></p>
+        </div>
+    </section>
+
+    <section id="speaking">
+        <div class="services-container">
+            <div class="section-header">
+                <h2 data-i18n="speaking-title">Speaking for Business Groups</h2>
+                <p class="section-subtitle" data-i18n="speaking-subtitle">Practical, hands-on AI sessions for networking groups, chambers and associations — no hype, real takeaways.</p>
+            </div>
+            <div class="service-card" style="max-width:900px;margin:0 auto;text-align:center;">
+                <span class="service-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v4"/></svg></span>
+                <p data-i18n="speaking-p1">Your members want to use AI in their own businesses tomorrow morning, not sit through another hype-filled keynote. I deliver short, interactive talks and live demonstrations tailored to your group, in English or French, in person across Greater Montréal or online.</p>
+                <a href="mailto:biz@aiwithrobert.com?subject=Speaking%20request" class="cta-button" data-i18n="speaking-cta">Ask About Speaking</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials">
+        <div class="services-container">
+            <div class="section-header">
+                <h2 data-i18n="testimonials-title">What Clients Are Saying</h2>
+                <p class="section-subtitle" data-i18n="testimonials-subtitle">Feedback from workshops and sessions with business and community groups.</p>
+            </div>
+            <div class="testimonials-container"><!-- TESTIMONIALS:START --><figure class="testimonial-card" data-published="1"><span class="testimonial-quote-mark" aria-hidden="true">&#8220;</span><blockquote class="testimonial-quote" lang="en">What stood out most was Robert&#x27;s ability to adapt the workshop to the experience level of the audience. Participants who were already somewhat comfortable with AI asked thoughtful, in-depth questions, and Robert responded with clear, patient, and detailed explanations. He skillfully guided discussions on topics such as AI neutrality, chatbots, and responsible use, keeping conversations informative and respectful.</blockquote><figcaption class="testimonial-author"><span class="testimonial-context">Community workshop on AI for a public library audience</span></figcaption></figure><!-- TESTIMONIALS:END --><!--TESTIMONIALS_FR:<figure class="testimonial-card" data-published="1"><p class="testimonial-original">Témoignage dans sa langue d’origine (anglais)</p><span class="testimonial-quote-mark" aria-hidden="true">&#8220;</span><blockquote class="testimonial-quote" lang="en">What stood out most was Robert&#x27;s ability to adapt the workshop to the experience level of the audience. Participants who were already somewhat comfortable with AI asked thoughtful, in-depth questions, and Robert responded with clear, patient, and detailed explanations. He skillfully guided discussions on topics such as AI neutrality, chatbots, and responsible use, keeping conversations informative and respectful.</blockquote><figcaption class="testimonial-author"><span class="testimonial-context">Community workshop on AI for a public library audience</span></figcaption></figure>:TESTIMONIALS_FR--></div>
+        </div>
+    </section>
+
+    <section id="video">
+        <div class="services-container">
+            <div class="section-header">
+                <h2 data-i18n="video-title">See How It Works</h2>
+                <p class="section-subtitle" data-i18n="video-subtitle">A 40-second introduction to AI With Robert for Business in Montréal.</p>
+            </div>
+            <div style="max-width:900px;margin:0 auto;position:relative;padding-bottom:min(56.25%,506px);height:0;overflow:hidden;border-radius:12px;">
+                <iframe src="https://www.youtube-nocookie.com/embed/zf5sDZHzZmo" title="AI With Robert for Business, Montréal" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"></iframe>
+            </div>
+            <p style="text-align:center;margin-top:1rem;"><a href="https://www.youtube.com/@aiwithrobert-biz" rel="noopener" data-i18n="video-channel">Watch on our YouTube channel</a></p>
+            <details lang="en" style="max-width:900px;margin:1rem auto 0;">
+                <summary style="cursor:pointer;font-weight:600;">Read the video transcript</summary>
+                <p style="margin-top:.75rem;line-height:1.6;">AI With Robert for Business. Montréal. Already paying for ChatGPT, Gemini, Copilot or Claude? Most businesses use only a fraction of what they offer. Make AI earn its keep, with practical, documented workflows built around your own recurring tasks. You get documented prompts, configured workflows, and team training. I'm Robert Simon, an independent AI consultant for small businesses across Greater Montréal, in English or French. Start with a free feasibility check at biz.aiwithrobert.com.</p>
+            </details>
+        </div>
+    </section>
+
+    <section id="insights">
+        <div class="services-container">
+            <div class="section-header">
+                <h2 data-i18n="insights-title">The Briefing: AI News for Canadian Business</h2>
+                <p class="section-subtitle" data-i18n="insights-subtitle">A monthly plain-language read on what your AI subscription can do now, and what to try next.</p>
+            </div>
+            <div class="service-card" style="max-width:900px;margin:0 auto;text-align:center;">
+                <p class="insights-label" data-i18n="insights-latest">Latest issue</p>
+                <p class="insights-issue"><!-- INSIGHTS:START --><a href="https://www.imetrobert.com/blog/posts/2026-12-01-chatgpts-new-accounting-plugin-can-reconcile-transactions-what-it.html?utm_source=biz-site&amp;utm_campaign=insights-latest" rel="noopener" class="insights-title-link">ChatGPT&#x27;s new Accounting plugin can reconcile transactions: what it means for small bookkeeping firms</a><span class="insights-date">December 2026</span><!-- INSIGHTS:END --></p>
+                <p data-i18n="insights-note">Published monthly on imetrobert.com, in English. Each issue ends with a free feasibility check you can run on your own business.</p>
+                <a href="https://www.imetrobert.com/blog/?utm_source=biz-site&amp;utm_campaign=insights-section" rel="noopener" class="cta-button" data-i18n="insights-all">Browse all issues</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div style="text-align:center;margin-bottom:4rem;">
+            <h2 data-i18n="about-title">About Robert</h2>
+            <p class="section-subtitle" style="max-width:800px;margin:1rem auto 0;" data-i18n="about-subtitle">Practical technology leadership for Montréal business owners.</p>
+        </div>
+        <div class="about-container">
+            <div class="about-photo">
+                <picture>
+                    <source srcset="profile.webp" type="image/webp">
+                    <img src="profile.jpg" alt="Robert Simon — AI consultant and trainer for businesses in Montréal" width="892" height="910" loading="lazy">
+                </picture>
+            </div>
+            <div class="about-text">
+                <h3 data-i18n="about-heading">Meet Robert Simon</h3>
+                <p data-i18n="about-p1">I’m an independent AI thought leader and digital transformation expert with over 25 years of experience in digital innovation and AI implementation, including at Bell Canada. I now focus on helping small businesses and professional practices get real, everyday value from AI.</p>
+                <p data-i18n="about-p2">My approach is practical and zero-hype: use the tools you already pay for, start with the tasks that cost you the most time, measure the savings, and keep your data private. No agency jargon — just clear guidance from someone who understands how small businesses actually run.</p>
+                <p class="about-disclaimer" data-i18n="about-disclaimer">AI With Robert for Business is an independent practice of Robert Simon. Mentions of his experience describe his background only; the business is not affiliated with, sponsored by or endorsed by any employer, including Bell Canada.</p>
+                <aside id="about-summary" aria-label="Robert Simon quick facts" data-i18n="about-summary"><strong>Quick facts about Robert Simon:</strong> Based in Côte-Saint-Luc, QC, serving independent professionals and small businesses in Montréal’s West End and across Greater Montréal. Over 25 years in technology and AI, including Bell Canada. Helps small businesses and professional practices get real value from AI — whether or not they already pay for AI tools — through AI consulting, platform consulting, workflow automation, AI agents and practical staff training. Bilingual (English/French). Start with a free feasibility check. Phone: 514-250-8491. Email: biz@aiwithrobert.com.</aside>
+                <p style="margin-top:1.5rem;">
+                    <a href="https://www.imetrobert.com" target="_blank" rel="noopener noreferrer" style="color:#1b4469;text-decoration:none;font-weight:600;font-size:1.1rem;display:inline-flex;align-items:center;gap:0.5rem;padding:0.8rem 1.5rem;background:#fbf6e6;border-radius:10px;border:2px solid #1b4469;" data-i18n="about-personal-link">Robert’s Personal Site &amp; AI Insights Blog</a>
+                </p>
+                <div class="experience-grid">
+                    <div class="experience-item"><span class="experience-item-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div class="experience-item-text" data-i18n="exp-years">25+ Years in Technology</div></div>
+                    <div class="experience-item"><span class="experience-item-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10 21a2 2 0 0 0 4 0"/></svg></span><div class="experience-item-text" data-i18n="exp-bell">Bell Canada Experience</div></div>
+                    <div class="experience-item"><span class="experience-item-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18z"/></svg></span><div class="experience-item-text" data-i18n="exp-bilingual">Bilingual EN / FR</div></div>
+                    <div class="experience-item"><span class="experience-item-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 8 5-3 5 3-1.5-8"/></svg></span><div class="experience-item-text" data-i18n="exp-workshops">Hands-On Workshops</div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="contact-container">
+            <div class="section-header">
+                <h2 data-i18n="contact-title">Let’s Find Where AI Can Save Your Business Time and Money</h2>
+                <p class="section-subtitle" data-i18n="contact-subtitle">Start with a free feasibility check: answer a few questions and see right away whether your current AI plan can do what you need.</p>
+            </div>
+            <div id="feas-check" class="feas-box">
+                <h3 data-i18n="feas-title">Free Feasibility Check</h3>
+                <p data-i18n="feas-intro">It takes about two minutes. Tell me which AI plan you pay for and up to three things you would like it to do. You get a preliminary Yes, Partly or No for each one on screen, free and with no obligation.</p>
+                <noscript><p data-i18n="feas-noscript">The feasibility check needs JavaScript. You can also email biz@aiwithrobert.com.</p></noscript>
+            </div>
+            <p class="contact-other" style="text-align:center;font-size:1.05rem;color:#4b5563;max-width:720px;margin:0 auto;" data-i18n="contact-other">Speaking for a group, or another question? Email <a href="mailto:biz@aiwithrobert.com" style="color:#1b4469;font-weight:600;">biz@aiwithrobert.com</a>.</p>
+        </div>
+    </section>

@@ -1,0 +1,21 @@
+[js/i18n.js lines 487-506; generated piece, edit js/i18n.js itself]
+    'faq-q-law25': 'Quel est le lien avec la Loi 25 du Québec?',
+    'faq-a-law25': 'La Loi 25 encadre la gestion des renseignements personnels. Je vous aide à configurer vos outils d’IA et à rédiger des lignes directrices pour votre personnel en tenant compte de ces exigences. Il s’agit de conseils pratiques, pas de conseils juridiques — pour toute question juridique, consultez votre avocat.',
+    'faq-q-technical': 'Avons-nous besoin de compétences techniques ou d’un spécialiste TI?',
+    'faq-a-technical': 'Non. Je travaille avec des dirigeants et du personnel sans formation technique. Si vous savez utiliser le courriel et un navigateur, vous pouvez utiliser ces solutions.',
+    'faq-q-inperson': 'Travaillez-vous en personne ou en ligne?',
+    'faq-a-inperson': 'Les deux. J’anime des ateliers et des rencontres en personne dans le Grand Montréal, ainsi que des séances virtuelles.',
+    'faq-q-results': 'En combien de temps verrons-nous des résultats?',
+    'faq-a-results': 'La formation donne à votre équipe des compétences utilisables dès le lendemain. Les projets de flux de travail commencent généralement à faire gagner du temps en quelques semaines, selon l’ampleur.',
+    'faq-q-french': 'Les services sont-ils offerts en français?',
+    'faq-a-french': 'Oui. La formation, l’accompagnement, les politiques et les documents sont offerts en français et en anglais.',
+    'footer-tagline': 'Aider les petites entreprises de Montréal à tirer plus de l’IA qu’elles paient déjà',
+    'footer-services': 'Évaluation des occasions &bull; Automatisation des flux de travail &bull; Agents IA &bull; Formation pratique',
+    'footer-serving': 'Au service de l’ouest de Montréal et du Grand Montréal — en français et en anglais',
+    'footer-pages': '<strong>En savoir plus :</strong> <a href="/fr/articles/ia-petites-entreprises-montreal-guides/">Tous les guides par secteur</a> · <a href="/fr/services/conseil-ia-petite-entreprise-montreal/">Conseil en IA</a> · <a href="/fr/services/conseil-chatgpt-gemini-copilot/">ChatGPT, Gemini et Copilot</a> · <a href="/fr/services/automatisation-flux-de-travail-ia/">Automatisation</a> · <a href="/fr/services/agents-ia-petites-equipes/">Agents IA</a> · <a href="/fr/services/formation-pratique-ia-employes/">Formation</a> · <a href="/fr/articles/chatgpt-gemini-copilot-petite-entreprise/">Quel outil d’IA?</a> · <a href="/fr/articles/tirer-plus-de-vos-abonnements-ia/">Vos abonnements d’IA</a> · <a href="/fr/articles/quoi-ne-pas-coller-dans-ia-loi-25-quebec/">Loi 25 et IA</a> · <a href="/fr/articles/ia-pour-cliniques-dentaires-physio-et-bien-etre-montreal/">Pour les cliniques</a> · <a href="/fr/articles/ia-pour-comptables-notaires-et-bureaux-professionnels-montreal/">Pour les bureaux professionnels</a> · <a href="/fr/articles/ia-pour-courtiers-immobiliers-et-gestionnaires-de-condos-montreal/">Pour l’immobilier et les condos</a>',
+    'footer-seniors-link': 'Vous cherchez de l’aide en IA pour aînés? Visitez AI with Robert pour aînés',
+    'footer-rights': 'Tous droits réservés.',
+    'footer-hub-link': 'Site principal AI with Robert',
+  }
+
+}; // end translations

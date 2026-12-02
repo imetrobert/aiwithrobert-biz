@@ -1,0 +1,281 @@
+[scripts/pages_data.py lines 555-834; generated piece, edit scripts/pages_data.py itself]
+<p>Voyons quelles tâches votre entreprise pourrait simplifier.</p>
+<p data-cap="hide"><a class="btn" href="/fr/#feas-check">Commencez par une évaluation gratuite de faisabilité</a></p>
+<h2>Quelles tâches pourriez-vous automatiser?</h2>
+<p>Dans la plupart des entreprises, certaines tâches reviennent régulièrement et suivent toujours à peu près les mêmes étapes. C’est souvent là qu’il est intéressant de commencer.</p>
+<h3>Questions des clients et suivis</h3>
+<p>Passez moins de temps à préparer des réponses semblables et à faire les suivis manuellement.</p>
+<ul>
+<li>Organiser les demandes reçues des clients.</li>
+<li>Préparer des réponses à partir des renseignements de votre entreprise.</li>
+<li>Rédiger des messages de suivi.</li>
+<li>Aider à ne pas oublier certaines demandes.</li>
+</ul>
+<h3>Soumissions, estimations et propositions</h3>
+<p>Réduisez le travail répétitif nécessaire à la préparation de documents pour vos clients.</p>
+<ul>
+<li>Organiser les renseignements recueillis lors des échanges avec les clients.</li>
+<li>Transformer des notes en brouillons structurés de soumissions ou de propositions.</li>
+<li>Réutiliser des modèles cohérents.</li>
+<li>Préparer les renseignements pour votre vérification avant l’envoi.</li>
+</ul>
+<h3>Documents et administration</h3>
+<p>Simplifiez la gestion des tâches administratives récurrentes.</p>
+<ul>
+<li>Extraire et organiser des renseignements provenant de documents.</li>
+<li>Préparer des résumés et des dossiers structurés.</li>
+<li>Rédiger des communications courantes.</li>
+<li>Organiser les renseignements nécessaires aux rapports périodiques.</li>
+</ul>
+<h3>Rendez-vous, rappels et mises à jour</h3>
+<p>Consacrez moins de temps aux communications de routine.</p>
+<ul>
+<li>Préparer des rappels de rendez-vous.</li>
+<li>Rédiger des mises à jour destinées aux clients.</li>
+<li>Créer des listes de suivi.</li>
+<li>Organiser les renseignements nécessaires aux communications régulières.</li>
+</ul>
+<p>La bonne solution dépend de vos outils actuels, de la tâche à accomplir et du niveau de vérification humaine nécessaire.</p>
+<h2>D’une tâche répétitive à un processus réutilisable</h2>
+<p>Je ne commence pas par vous recommander un logiciel. Je commence par comprendre votre façon de travailler.</p>
+[[FLOW]]
+<h3>1. Comprendre la tâche</h3>
+<p>Nous examinons une activité récurrente, la façon dont vous la gérez aujourd’hui, le temps qu’elle demande et ce qui la rend fastidieuse.</p>
+<h3>2. Repérer les possibilités</h3>
+<p>J’évalue si l’IA, l’automatisation ou une simple amélioration du processus constitue la meilleure solution. Parfois, l’IA n’est même pas nécessaire.</p>
+<h3>3. Mettre en place le processus</h3>
+<p>Je configure une solution pratique à l’aide des outils appropriés, en privilégiant autant que possible les abonnements et logiciels que vous utilisez déjà.</p>
+<h3>4. Faire des essais ensemble</h3>
+<p>Nous travaillons avec des exemples concrets, vérifions les résultats et apportons les ajustements nécessaires. Vous gardez le contrôle des décisions qui nécessitent votre jugement ou votre approbation.</p>
+<h3>5. Documenter et vous montrer comment l’utiliser</h3>
+<p>Vous recevez des explications claires sur le fonctionnement du processus, son utilisation et les mesures à prendre lorsqu’une situation demande votre attention.</p>
+<h2>Ce que vous recevez</h2>
+<p>Chaque mandat est défini en fonction de la tâche que nous voulons améliorer.</p>
+<p>Selon le projet, les livrables peuvent comprendre :</p>
+<ul>
+<li>Une évaluation du processus actuel.</li>
+<li>Un processus assisté par l’IA ou une automatisation configurée.</li>
+<li>Des consignes, modèles ou instructions réutilisables.</li>
+<li>Des étapes de vérification et d’approbation humaine, lorsque nécessaire.</li>
+<li>Des essais à partir d’exemples représentatifs.</li>
+<li>De la documentation et une démonstration pratique.</li>
+</ul>
+<p>Le résultat doit être une solution que vous pouvez réellement utiliser, et non une simple démonstration.</p>
+<h2>Commencez avec les outils que vous utilisez déjà</h2>
+<p>Vous avez peut-être déjà accès à des fonctions d’IA utiles grâce à des abonnements comme ChatGPT, Gemini, Microsoft Copilot ou Claude.</p>
+<p>Lorsque c’est possible, je cherche d’abord à tirer davantage de valeur des outils que vous payez déjà, avant de recommander de nouveaux logiciels.</p>
+<p>Certains processus peuvent être réalisés avec vos abonnements actuels. D’autres peuvent nécessiter des outils supplémentaires, des intégrations ou des services payants. Je vous expliquerai les besoins et les coûts éventuels avant de commencer.</p>
+<p>Je travaille de façon indépendante et ne suis affilié à aucune plateforme d’IA en particulier.</p>
+<h2>Une automatisation pratique et responsable</h2>
+<p>L’automatisation doit simplifier le travail sans créer de risques inutiles.</p>
+<p>Selon le processus, nous pouvons prévoir :</p>
+<ul>
+<li>Une vérification humaine avant l’envoi de communications importantes.</li>
+<li>Une approbation avant de modifier ou de partager des renseignements.</li>
+<li>Des permissions d’accès appropriées.</li>
+<li>Une gestion claire des erreurs et des situations inhabituelles.</li>
+<li>Une attention particulière à la confidentialité des renseignements de l’entreprise et de ses clients.</li>
+</ul>
+<p>Les résultats produits par l’IA peuvent contenir des erreurs. Les renseignements importants doivent être vérifiés, particulièrement lorsqu’ils touchent les clients, les finances ou les décisions d’affaires.</p>
+<h2>Un exemple concret</h2>
+<p>Imaginez une petite entreprise de gestion immobilière qui reçoit chaque jour des demandes d’entretien semblables.</p>
+<p>Aujourd’hui, une personne doit lire chaque courriel, identifier l’immeuble et le problème, copier les renseignements dans un tableau et préparer une réponse.</p>
+<p>Un processus adapté pourrait organiser les renseignements reçus, repérer les informations manquantes, préparer un brouillon de réponse et créer une fiche structurée à vérifier.</p>
+<p>Le gestionnaire immobilier conserve le contrôle de la suite des opérations. Le travail répétitif de préparation devient simplement plus facile à gérer.</p>
+<p>C’est le genre d’amélioration pratique qui mérite d’être explorée.</p>
+<h2>Voyons quelle tâche pourrait être simplifiée.</h2>
+<p>Vous n’avez pas besoin d’un plan technique détaillé ni d’un grand projet d’IA pour commencer.</p>
+<p>Parlez-moi simplement d’une tâche qui vous prend trop de temps. Nous examinerons votre façon de faire actuelle, les améliorations possibles et ce qu’une solution pratique pourrait nécessiter.</p>
+<p>La portée et le coût du mandat seront convenus avant le début des travaux.</p>
+<p><strong>AI With Robert pour entreprises</strong></p>
+<p>Des conseils pratiques et des solutions concrètes en IA pour les professionnels autonomes et les petites entreprises.</p>
+<p>Au service de l’ouest de Montréal, de Côte-Saint-Luc à Pointe-Claire, et du Grand Montréal, en français et en anglais.</p>
+<p data-cap="hide"><a class="btn" href="/fr/#feas-check">Commencez par une évaluation gratuite de faisabilité</a></p>
+<h2>Questions fréquentes</h2>
+<h3>Dois-je avoir des connaissances techniques pour utiliser un processus automatisé?</h3>
+<p>Non. La solution doit être conçue en fonction de votre façon de travailler. Je vous expliquerai comment l’utiliser et vous fournirai de la documentation pour que vous ne soyez pas laissé à vous débrouiller seul.</p>
+<h3>Dois-je acheter de nouveaux logiciels d’IA?</h3>
+<p>Pas nécessairement. Je commence par examiner les outils et les abonnements que vous utilisez déjà. Si un logiciel supplémentaire est nécessaire, je vous expliquerai pourquoi et quels coûts peuvent s’appliquer avant de poursuivre.</p>
+<h3>Pouvez-vous automatiser un processus d’affaires au complet?</h3>
+<p>Certains processus peuvent être largement automatisés, tandis que d’autres nécessitent l’intervention d’une personne à certaines étapes importantes. Nous déterminerons ce qui convient à votre situation.</p>
+<h3>L’IA peut-elle envoyer des messages ou prendre des décisions sans mon approbation?</h3>
+<p>Pas à moins que cela ait été expressément convenu et que ce soit approprié pour le processus. Des étapes de vérification et d’approbation humaine peuvent être intégrées.</p>
+<h3>Combien coûte un projet d’automatisation?</h3>
+<p>Le coût dépend de la tâche, de sa complexité, des outils nécessaires et du travail de configuration. La portée et le prix sont convenus avant le début du mandat.</p>
+<h3>Pouvez-vous travailler avec les logiciels que j’utilise déjà?</h3>
+<p>Souvent, oui. Nous examinerons vos outils actuels pour déterminer lesquels peuvent être connectés ou utilisés ensemble. Certaines intégrations peuvent toutefois avoir des limites techniques ou nécessiter des abonnements particuliers.</p>
+<h3>Que se passe-t-il une fois le processus mis en place?</h3>
+<p>Je vous montrerai comment il fonctionne et vous remettrai de la documentation. Tout entretien continu ou travail supplémentaire pourra être discuté séparément.</p>
+""",
+    faq=[("Dois-je avoir des connaissances techniques pour utiliser un processus automatisé?", "Non. La solution doit être conçue en fonction de votre façon de travailler. Je vous expliquerai comment l’utiliser et vous fournirai de la documentation pour que vous ne soyez pas laissé à vous débrouiller seul."),
+         ("Dois-je acheter de nouveaux logiciels d’IA?", "Pas nécessairement. Je commence par examiner les outils et les abonnements que vous utilisez déjà. Si un logiciel supplémentaire est nécessaire, je vous expliquerai pourquoi et quels coûts peuvent s’appliquer avant de poursuivre."),
+         ("Pouvez-vous automatiser un processus d’affaires au complet?", "Certains processus peuvent être largement automatisés, tandis que d’autres nécessitent l’intervention d’une personne à certaines étapes importantes. Nous déterminerons ce qui convient à votre situation."),
+         ("L’IA peut-elle envoyer des messages ou prendre des décisions sans mon approbation?", "Pas à moins que cela ait été expressément convenu et que ce soit approprié pour le processus. Des étapes de vérification et d’approbation humaine peuvent être intégrées."),
+         ("Combien coûte un projet d’automatisation?", "Le coût dépend de la tâche, de sa complexité, des outils nécessaires et du travail de configuration. La portée et le prix sont convenus avant le début du mandat."),
+         ("Pouvez-vous travailler avec les logiciels que j’utilise déjà?", "Souvent, oui. Nous examinerons vos outils actuels pour déterminer lesquels peuvent être connectés ou utilisés ensemble. Certaines intégrations peuvent toutefois avoir des limites techniques ou nécessiter des abonnements particuliers."),
+         ("Que se passe-t-il une fois le processus mis en place?", "Je vous montrerai comment il fonctionne et vous remettrai de la documentation. Tout entretien continu ou travail supplémentaire pourra être discuté séparément.")],
+  ),
+ },
+ {
+  "id": "agents", "kind": "service", "related": ["automation", "platforms"],
+  "en": dict(
+    slug="ai-agents-for-small-teams",
+    title="AI Agents for Small Businesses | Montréal",
+    desc="Practical AI agents for small businesses. Automate multi-step tasks with hands-on guidance from an independent Montréal AI consultant.",
+    h1="Give AI more than a question to answer.",
+    name="AI agents for small teams",
+    intro="Practical AI agents that help handle multi-step business tasks, with people staying in control.",
+    body="""
+<p>AI can do more than answer questions or help write an email. With the right setup, an AI agent can work through a series of steps, use information you provide, and help complete a defined business task.</p>
+<figure style="margin:1.4rem 0"><img src="/img/svc-agents.webp" width="800" height="537" alt="" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<p>For an independent professional or small business, that might mean organizing incoming customer requests, preparing information for a quote, reviewing documents, or helping manage recurring administrative work.</p>
+<p>You don’t need a complicated AI system to get started. The important thing is finding a task where an agent can make a useful difference.</p>
+<p data-cap="hide"><a class="btn" href="/#feas-check">Start with a free feasibility check</a></p>
+<h2>What is an AI agent?</h2>
+<p>A regular AI prompt asks a question or gives an instruction and receives a response.</p>
+<p>A workflow follows a defined sequence of steps. The same process generally happens in the same order.</p>
+<p>An AI agent can work toward a goal by deciding which permitted step to take next, using available information and tools within its configured limits. Depending on how it is built, it may handle different situations rather than simply following one fixed sequence.</p>
+<p>The distinction matters because not every business task needs an agent. Sometimes a reusable prompt or straightforward automation is simpler, less expensive and more reliable.</p>
+<h2>Where could an AI agent help your business?</h2>
+<p>Here are some practical possibilities:</p>
+<h3>Customer enquiries</h3>
+<p>An agent could organize incoming enquiries, identify the type of request, find relevant information in approved sources and prepare a suggested response for your review.</p>
+<h3>Quotes and estimates</h3>
+<p>An agent could gather details from a customer request, organize the information needed for an estimate and prepare a draft for you to check.</p>
+<h3>Document preparation</h3>
+<p>An agent could review supplied documents, extract relevant details, summarize information and organize it into a consistent format.</p>
+<h3>Customer follow-ups</h3>
+<p>An agent could identify requests that need attention, prepare follow-up messages or help organize next steps. Sending messages or updating customer records would require the appropriate tools, permissions and safeguards.</p>
+<h3>Internal business information</h3>
+<p>An agent could help find answers in approved business documents, procedures or reference material, making information easier to locate and use.</p>
+<p>These are examples, not promises that every agent can perform every action. The right approach depends on your task, the information available and the tools you use.</p>
+<h2>What makes an AI agent different?</h2>
+<p>An agent is useful when a task involves more than one simple instruction.</p>
+<p>For example, consider a customer asking for information about a service:</p>
+<ol>
+<li><strong>Receive the request:</strong> The agent reviews the incoming question.</li>
+<li><strong>Understand what is needed:</strong> It identifies the service, details and any missing information.</li>
+<li><strong>Find relevant information:</strong> It consults approved business information or reference documents.</li>
+<li><strong>Prepare a response:</strong> It drafts an answer or organizes the information needed for the next step.</li>
+<li><strong>Ask for review:</strong> You check and approve the response before it is sent, where human approval is required.</li>
+</ol>
+<p>This is an illustrative example. The actual steps and available actions depend on the agent’s design and connected tools.</p>
+<h2>How we approach AI agents</h2>
+<ol>
+<li><strong>Start with a real task</strong><br>We look at the work you want to improve, how often it happens, what information it requires and where delays or repetitive effort occur.</li>
+<li><strong>Decide whether an agent is appropriate</strong><br>Not every problem needs an agent. A prompt, existing AI feature or simpler workflow may be a better fit. We’ll explain the options before recommending an approach.</li>
+<li><strong>Define the agent’s role and limits</strong><br>We establish what information it can use, what it is allowed to do, when it should ask for help and which actions require your approval.</li>
+<li><strong>Build and test a practical solution</strong><br>Where appropriate, I help configure or build the agent using suitable tools. We test it against realistic examples and refine its instructions and boundaries.</li>
+<li><strong>Document and hand it over</strong><br>You receive an explanation of how it works, how to use it and where human review is needed. Scope and cost are agreed before paid implementation work begins.</li>
+</ol>
+<h2>Keep people in control</h2>
+<p>AI agents can make mistakes, misunderstand requests or produce incorrect information. They should not be given unrestricted access to sensitive information or business systems.</p>
+<p>We consider:</p>
+<ul>
+<li>What information the agent actually needs.</li>
+<li>Which tools and systems it can access.</li>
+<li>What it can prepare versus what it can change or send.</li>
+<li>Which actions need human approval.</li>
+<li>How errors can be identified and corrected.</li>
+</ul>
+<p>For important customer communications, financial information or changes to business records, human review may be appropriate. Access and privacy depend on the tools, configuration and subscription being used.</p>
+<p>The goal is not to remove you from the process. It is to reduce repetitive effort while keeping decisions and accountability where they belong.</p>
+<h2>Why work with AI With Robert?</h2>
+<p>I’m an independent AI consultant serving Montréal’s West End, from Côte-Saint-Luc to Pointe-Claire, and Greater Montréal. I bring more than 25 years of technology experience, including experience at Bell Canada, to practical AI projects for independent professionals and small businesses.</p>
+<p>I focus on solutions that address real business needs, use sensible tools and are proportionate to the size of your operation.</p>
+<p>You don’t need to invest in a large technology project. We can start by assessing one task and determining whether an AI agent is worthwhile.</p>
+<p data-cap="hide"><a class="btn" href="/#feas-check">Start with a free feasibility check</a></p>
+<h2>Frequently asked questions</h2>
+<h3>Is an AI agent the same as a chatbot?</h3>
+<p>Not necessarily. A chatbot generally responds to questions or instructions. An AI agent can be configured to work through multiple steps toward a defined goal, using approved information and tools. Some agents also have a conversational interface.</p>
+<h3>Do I need an AI agent, or would a regular AI prompt be enough?</h3>
+<p>It depends on the task. If you need help with a one-time question or draft, a prompt may be sufficient. If the task involves recurring steps, different situations or the use of tools, an agent may be worth considering. We’ll help you compare the options.</p>
+<h3>Can an AI agent send emails or update my business systems?</h3>
+<p>Some agents can perform actions through connected tools, if those tools support the action and the agent has been given the required permissions. Other setups only prepare information or drafts. Important actions can be designed to require your approval.</p>
+<h3>Do I need technical skills to use an AI agent?</h3>
+<p>No, not necessarily. The agent can be configured around a specific task and explained in everyday language. The tools used to create and maintain it may have different levels of complexity.</p>
+<h3>Do I need to pay for additional AI software?</h3>
+<p>Not always. We first look at the AI subscriptions and business tools you already have. Some solutions may require additional features, services or usage fees, which we discuss before proceeding.</p>
+<h3>Can an AI agent use my business documents and information?</h3>
+<p>Depending on the platform, it may be possible to provide access to selected documents or approved information sources. Access permissions, privacy terms and data handling need to be reviewed before implementation.</p>
+<h3>Will the agent work without supervision?</h3>
+<p>That depends on the task and its configuration. Some agents can handle low-risk steps independently within defined limits. Others should prepare work for your review. We establish appropriate approval points rather than assuming full autonomy is suitable.</p>
+<h3>How much does it cost to build an AI agent?</h3>
+<p>The cost depends on the task, complexity, tools, integrations and testing required. We start with a feasibility assessment and agree on the scope and price before paid implementation work begins.</p>
+<p><strong>AI With Robert for Business</strong></p>
+<p>Practical AI consulting, workflow automation and AI agents for independent professionals and small businesses across Montréal’s West End, from Côte-Saint-Luc to Pointe-Claire, and Greater Montréal.</p>
+<p>Services available in English and French, remotely or in person.</p>
+""",
+    faq=[("Is an AI agent the same as a chatbot?", "Not necessarily. A chatbot generally responds to questions or instructions. An AI agent can be configured to work through multiple steps toward a defined goal, using approved information and tools. Some agents also have a conversational interface."),
+         ("Do I need an AI agent, or would a regular AI prompt be enough?", "It depends on the task. If you need help with a one-time question or draft, a prompt may be sufficient. If the task involves recurring steps, different situations or the use of tools, an agent may be worth considering. We’ll help you compare the options."),
+         ("Can an AI agent send emails or update my business systems?", "Some agents can perform actions through connected tools, if those tools support the action and the agent has been given the required permissions. Other setups only prepare information or drafts. Important actions can be designed to require your approval."),
+         ("Do I need technical skills to use an AI agent?", "No, not necessarily. The agent can be configured around a specific task and explained in everyday language. The tools used to create and maintain it may have different levels of complexity."),
+         ("Do I need to pay for additional AI software?", "Not always. We first look at the AI subscriptions and business tools you already have. Some solutions may require additional features, services or usage fees, which we discuss before proceeding."),
+         ("Can an AI agent use my business documents and information?", "Depending on the platform, it may be possible to provide access to selected documents or approved information sources. Access permissions, privacy terms and data handling need to be reviewed before implementation."),
+         ("Will the agent work without supervision?", "That depends on the task and its configuration. Some agents can handle low-risk steps independently within defined limits. Others should prepare work for your review. We establish appropriate approval points rather than assuming full autonomy is suitable."),
+         ("How much does it cost to build an AI agent?", "The cost depends on the task, complexity, tools, integrations and testing required. We start with a feasibility assessment and agree on the scope and price before paid implementation work begins.")],
+  ),
+  "fr": dict(
+    slug="agents-ia-petites-equipes",
+    title="Agents IA pour petites entreprises | Montréal",
+    desc="Découvrez comment les agents IA peuvent simplifier les tâches de votre entreprise grâce à un accompagnement pratique en IA.",
+    h1="Confiez à l’IA des tâches qui vont au-delà d’une simple question.",
+    name="Agents IA pour petites équipes",
+    intro="Des agents IA pratiques pour accomplir des tâches en plusieurs étapes, tout en gardant le contrôle.",
+    body="""
+<p>L’IA peut faire plus que répondre à des questions ou vous aider à rédiger un courriel. Avec une configuration adaptée, un agent IA peut suivre plusieurs étapes, utiliser les renseignements que vous lui fournissez et contribuer à accomplir une tâche précise dans votre entreprise.</p>
+<figure style="margin:1.4rem 0"><img src="/img/svc-agents.webp" width="800" height="537" alt="" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<p>Pour un professionnel autonome ou une petite entreprise, cela pourrait vouloir dire organiser les demandes de clients, préparer les renseignements nécessaires à une soumission, examiner des documents ou faciliter certaines tâches administratives récurrentes.</p>
+<p>Vous n’avez pas besoin d’un système d’IA compliqué pour commencer. L’essentiel est de trouver une tâche pour laquelle un agent pourrait réellement vous être utile.</p>
+<p data-cap="hide"><a class="btn" href="/fr/#feas-check">Commencez par une évaluation gratuite de faisabilité</a></p>
+<h2>Qu’est-ce qu’un agent IA?</h2>
+<p>Une consigne classique demande à l’IA de répondre à une question ou d’effectuer une tâche, puis reçoit une réponse.</p>
+<p>Un flux de travail suit une série d’étapes définies. Le processus se déroule généralement dans le même ordre.</p>
+<p>Un agent IA peut travailler vers un objectif en déterminant quelle étape autorisée effectuer ensuite, à partir des renseignements et des outils auxquels il a accès. Selon sa configuration, il peut s’adapter à différentes situations plutôt que de suivre uniquement une séquence fixe.</p>
+<p>Cette distinction est importante, car toutes les tâches d’une entreprise ne nécessitent pas un agent. Une consigne réutilisable ou une automatisation plus simple peut parfois être moins coûteuse, plus facile à mettre en place et plus fiable.</p>
+<h2>À quoi pourrait servir un agent IA dans votre entreprise?</h2>
+<p>Voici quelques exemples pratiques :</p>
+<h3>Demandes de renseignements des clients</h3>
+<p>Un agent pourrait organiser les demandes reçues, déterminer leur nature, consulter des sources d’information approuvées et préparer une réponse que vous pourrez vérifier.</p>
+<h3>Soumissions et estimations</h3>
+<p>Un agent pourrait recueillir les détails d’une demande, organiser les renseignements nécessaires à une estimation et préparer une ébauche à vérifier.</p>
+<h3>Préparation de documents</h3>
+<p>Un agent pourrait examiner les documents fournis, en extraire les renseignements pertinents, résumer leur contenu et organiser l’information dans un format uniforme.</p>
+<h3>Suivi auprès des clients</h3>
+<p>Un agent pourrait repérer les demandes qui nécessitent un suivi, préparer des messages ou organiser les prochaines étapes. L’envoi de messages ou la modification de dossiers clients nécessiteraient les outils, les autorisations et les mesures de protection appropriés.</p>
+<h3>Information interne de l’entreprise</h3>
+<p>Un agent pourrait rechercher des réponses dans des documents, des procédures ou des ressources de référence approuvés, afin de rendre l’information plus facile à trouver et à utiliser.</p>
+<p>Ce sont des exemples, et non la garantie que chaque agent peut effectuer toutes ces actions. L’approche dépend de la tâche, des renseignements disponibles et des outils utilisés.</p>
+<h2>En quoi un agent IA est-il différent?</h2>
+<p>Un agent devient intéressant lorsqu’une tâche comporte plusieurs étapes plutôt qu’une simple instruction.</p>
+<p>Prenons l’exemple d’un client qui demande des renseignements sur un service :</p>
+<ol>
+<li><strong>Recevoir la demande :</strong> l’agent examine la question reçue.</li>
+<li><strong>Comprendre le besoin :</strong> il détermine le service concerné, les détails fournis et les renseignements manquants.</li>
+<li><strong>Trouver l’information pertinente :</strong> il consulte les renseignements ou les documents de référence approuvés.</li>
+<li><strong>Préparer une réponse :</strong> il rédige une ébauche ou organise l’information nécessaire à la prochaine étape.</li>
+<li><strong>Demander une vérification :</strong> vous vérifiez et approuvez la réponse avant son envoi, lorsque cette approbation est nécessaire.</li>
+</ol>
+<p>Il s’agit d’un exemple illustratif. Les étapes réelles et les actions possibles dépendent de la conception de l’agent et des outils auxquels il est connecté.</p>
+<h2>Notre approche pour créer un agent IA</h2>
+<ol>
+<li><strong>Partir d’une tâche concrète</strong><br>Nous examinons le travail que vous souhaitez améliorer, sa fréquence, les renseignements nécessaires et les étapes qui entraînent des délais ou des efforts répétitifs.</li>
+<li><strong>Déterminer si un agent est la bonne solution</strong><br>Tous les problèmes ne nécessitent pas un agent. Une consigne, une fonction d’IA déjà disponible ou un flux de travail plus simple pourrait mieux convenir. Nous vous expliquons les options avant de recommander une approche.</li>
+<li><strong>Définir le rôle et les limites de l’agent</strong><br>Nous déterminons quels renseignements il peut utiliser, ce qu’il est autorisé à faire, quand il doit demander de l’aide et quelles actions nécessitent votre approbation.</li>
+<li><strong>Configurer et tester une solution pratique</strong><br>Lorsque c’est pertinent, je vous aide à configurer ou à créer l’agent à l’aide d’outils adaptés. Nous le testons avec des exemples réalistes et ajustons ses consignes et ses limites.</li>
+<li><strong>Documenter la solution et vous la remettre</strong><br>Vous recevez une explication de son fonctionnement, de son utilisation et des situations où une vérification humaine est nécessaire. La portée du travail et les coûts sont convenus avant le début de tout travail de mise en œuvre payant.</li>
+</ol>
+<h2>Garder le contrôle</h2>
+<p>Un agent IA peut faire des erreurs, mal comprendre une demande ou produire des renseignements inexacts. Il ne devrait pas avoir un accès illimité à des renseignements sensibles ou aux systèmes de votre entreprise.</p>
+<p>Nous examinons notamment :</p>
+<ul>
+<li>Les renseignements dont l’agent a réellement besoin.</li>
+<li>Les outils et les systèmes auxquels il peut accéder.</li>
+<li>Ce qu’il peut préparer par rapport à ce qu’il peut modifier ou envoyer.</li>
+<li>Les actions qui nécessitent une approbation humaine.</li>
+<li>La façon de repérer et de corriger les erreurs.</li>
+</ul>
+<p>Pour les communications importantes avec les clients, les renseignements financiers ou les modifications aux dossiers de l’entreprise, une vérification humaine peut être appropriée. Les accès et la protection des renseignements dépendent des outils, de la configuration et de l’abonnement utilisés.</p>
+<p>L’objectif n’est pas de vous retirer du processus. C’est de réduire le travail répétitif tout en gardant les décisions et la responsabilité entre les bonnes mains.</p>
+<h2>Pourquoi travailler avec AI With Robert?</h2>
+<p>Je suis consultant indépendant en IA et j’accompagne les professionnels autonomes et les petites entreprises de l’ouest de Montréal, de Côte-Saint-Luc à Pointe-Claire, et du Grand Montréal. J’apporte plus de 25 ans d’expérience en technologie, notamment chez Bell Canada, à des projets d’IA pratiques.</p>

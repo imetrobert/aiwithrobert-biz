@@ -1,0 +1,154 @@
+[scripts/build_fr_page.py lines 386-538; generated piece, edit scripts/build_fr_page.py itself]
+
+    pattern = re.compile(
+        r'<script type="application/ld\+json">\s*\{\s*"@context": "https://schema\.org",'
+        r'\s*"@type": "FAQPage".*?</script>', re.S)
+    doc, n = pattern.subn(lambda _: block, doc, count=1)
+    if n != 1:
+        raise ValueError(f"FAQPage schema block not found (matches={n})")
+    return doc
+
+
+def insert_hreflang_and_banner(doc: str) -> str:
+    """Reciprocal hreflang (each page must list the whole set, itself included)
+    plus a generated-file warning at the very top."""
+    doc = re.sub(
+        r'<link rel="alternate" hreflang="en"[^>]*>\s*'
+        r'<link rel="alternate" hreflang="fr"[^>]*>\s*'
+        r'<link rel="alternate" hreflang="x-default"[^>]*>',
+        '<link rel="alternate" hreflang="en" href="https://biz.aiwithrobert.com/">\n'
+        '    <link rel="alternate" hreflang="fr" href="https://biz.aiwithrobert.com/fr/">\n'
+        '    <link rel="alternate" hreflang="x-default" href="https://biz.aiwithrobert.com/">',
+        doc, count=1)
+
+    banner = (
+        "<!--\n"
+        "  ╔══════════════════════════════════════════════════════════════════╗\n"
+        "  ║  GENERATED FILE — DO NOT EDIT BY HAND.                           ║\n"
+        "  ║  Built from index.html + the `fr` table in js/i18n.js by         ║\n"
+        "  ║  scripts/build_fr_page.py. Edit the French strings in            ║\n"
+        "  ║  js/i18n.js and re-run the script; hand edits here are lost on   ║\n"
+        "  ║  the next build.                                                 ║\n"
+        "  ╚══════════════════════════════════════════════════════════════════╝\n"
+        "-->\n"
+    )
+    return doc.replace("<!DOCTYPE html>\n", "<!DOCTYPE html>\n" + banner, 1)
+
+
+def check_metadata_agrees(lang_js: str) -> list:
+    """language.js swaps <title>/<meta description> at runtime. Those strings
+    must match what this script bakes into /fr/ and what sits in index.html's
+    <head>, otherwise JS-rendering crawlers and plain-HTML crawlers see two
+    different sets of metadata for the same page."""
+    problems = []
+    for label, expected in (("French title", FR_TITLE), ("French description", FR_DESC)):
+        if expected not in lang_js:
+            problems.append(
+                f"{label} in scripts/build_fr_page.py does not appear in "
+                f"js/language.js — update whichever is stale:\n      {expected!r}")
+
+    head = INDEX_HTML.read_text(encoding="utf-8")
+    en_title = re.search(r"<title>(.*?)</title>", head).group(1)
+    en_desc = re.search(r'<meta name="description" content="([^"]*)">', head).group(1)
+    for label, expected in (("English title", en_title), ("English description", en_desc)):
+        if expected not in lang_js:
+            problems.append(
+                f"{label} in index.html <head> does not appear in "
+                f"js/language.js — they must match exactly:\n      {expected!r}")
+
+    # Hard SERP limits. Past these, engines truncate mid-sentence and Bing
+    # Webmaster Tools reports an SEO error — which is exactly how the original
+    # 83-char French title and 221-char description were caught.
+    for label, text, limit in (("English title", en_title, 60),
+                               ("English description", en_desc, 160),
+                               ("French title", FR_TITLE, 60),
+                               ("French description", FR_DESC, 160)):
+        if len(text) > limit:
+            problems.append(
+                f"{label} is {len(text)} chars, over the {limit}-char limit — "
+                f"search engines will truncate it:\n      {text!r}")
+    return problems
+
+
+def swap_testimonials(doc: str) -> str:
+    """Use the French testimonial cards that scripts/sync_testimonials.py stored in a comment after the TESTIMONIALS:END marker."""
+    m = re.search(r"<!--TESTIMONIALS_FR:(.*?):TESTIMONIALS_FR-->", doc, re.S)
+    if not m:
+        return doc
+    fr_html = m.group(1).replace("-&#45;", "--")
+    doc = doc.replace(m.group(0), "", 1)
+    a, b = doc.find("<!-- TESTIMONIALS:START -->"), doc.find("<!-- TESTIMONIALS:END -->")
+    if a < 0 or b < a:
+        return doc
+    return doc[:a + len("<!-- TESTIMONIALS:START -->")] + fr_html + doc[b:]
+
+
+def drop_english_video(doc: str) -> str:
+    """The intro video is English only: leave it off the French page until a French version exists.
+    To restore it on /fr/, delete this function and its call in main()."""
+    doc = re.sub(r'    <section id="video">.*?</section>\n\n', '', doc, count=1, flags=re.S)
+    doc = re.sub(r'    <script type="application/ld\+json">\s*\{\s*"@context": "https://schema.org",\s*"@type": "VideoObject".*?</script>\n', '', doc, count=1, flags=re.S)
+    return doc
+
+
+def french_briefing_month(doc: str) -> str:
+    """The Briefing date is written in English by scripts/sync_insights.py ("December 2026");
+    show it in French on /fr/ ("décembre 2026")."""
+    months = ["January", "February", "March", "April", "May", "June", "July", "August",
+              "September", "October", "November", "December"]
+    fr = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
+          "septembre", "octobre", "novembre", "décembre"]
+    def sub(m):
+        word, year = m.group(1), m.group(2)
+        return f'<span class="insights-date">{fr[months.index(word)]} {year}</span>' if word in months else m.group(0)
+    return re.sub(r'<span class="insights-date">([A-Z][a-z]+) (\d{4})</span>', sub, doc)
+
+
+def main() -> int:
+    doc = INDEX_HTML.read_text(encoding="utf-8")
+    i18n_src = I18N_JS.read_text(encoding="utf-8")
+    fr = parse_fr_table(i18n_src)
+
+    meta_problems = check_metadata_agrees(
+        (ROOT / "js" / "language.js").read_text(encoding="utf-8"))
+    if meta_problems:
+        print("METADATA DRIFT:\n")
+        for p in meta_problems:
+            print("  - " + p)
+        return 1
+
+    doc = drop_english_video(doc)
+    doc = swap_testimonials(doc)
+    doc = french_briefing_month(doc)
+    doc = build_fr_faq_schema(doc, fr)
+    doc, missing = apply_translations(doc, fr)
+    doc = rewrite_head(doc)
+    doc = rewrite_paths(doc)
+    doc = insert_hreflang_and_banner(doc)
+
+    if missing:
+        print("ERROR — no French translation for: " + ", ".join(missing))
+        return 1
+
+    # Guard against replacement artifacts: a stray regex backreference (\\1, \\2 ...)
+    # in visible markup, or an <img> that was swallowed by a bad substitution.
+    visible = re.sub(r"<script\b.*?</script>", "", doc, flags=re.S)
+    artifacts = re.findall(r".{0,30}\\[0-9].{0,30}", visible)
+    if artifacts:
+        print("ERROR — regex backreference artifacts in output: " + repr(artifacts[:3]))
+        return 1
+    src_imgs = len(re.findall(r"<img\b", INDEX_HTML.read_text(encoding="utf-8")))
+    out_imgs = len(re.findall(r"<img\b", doc))
+    if src_imgs != out_imgs:
+        print(f"ERROR — <img> count differs (index.html {src_imgs}, fr {out_imgs})")
+        return 1
+
+    OUT_HTML.parent.mkdir(exist_ok=True)
+    OUT_HTML.write_text(doc, encoding="utf-8")
+    print(f"OK — wrote {OUT_HTML.relative_to(ROOT)} "
+          f"({len(doc):,} bytes, {len(fr)} French strings applied)")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
