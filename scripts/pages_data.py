@@ -1378,7 +1378,7 @@ PAGES = [
   ),
   "fr": dict(
     slug="quoi-ne-pas-coller-dans-ia-loi-25-quebec",
-    title="Quoi ne pas coller dans l’IA : guide de la Loi 25 pour les petites entreprises du Québec",
+    title="Ce qu’il ne faut pas coller dans l’IA : Loi 25 (Québec)",
     desc="Guide simple pour les petites entreprises du Québec : ce qu’on peut ou non coller dans ChatGPT, Gemini ou Copilot, et quatre habitudes qui respectent la Loi 25.",
     h1="Quoi ne pas coller dans l’IA : guide de la Loi 25 pour les petites entreprises",
     intro="La loi québécoise sur la protection des renseignements personnels dans le secteur privé, la Loi 25, s’applique aux entreprises de toute taille qui recueillent, utilisent ou conservent des renseignements personnels. Le personnel qui utilise ChatGPT, Gemini ou Copilot en manipule tous les jours. Il s’agit d’information générale, et non de conseils juridiques.",
@@ -1675,7 +1675,7 @@ PAGES = [
   ),
   "fr": dict(
     slug="ia-pour-courtiers-immobiliers-et-gestionnaires-de-condos-montreal",
-    title="L’IA pour courtiers immobiliers et gestionnaires de copropriétés de Montréal",
+    title="IA pour courtiers et gestionnaires de copropriétés, Montréal",
     desc="Des usages pratiques de l’IA pour les courtiers et gestionnaires de copropriétés à Montréal : annonces, avis et comptes rendus.",
     h1="L’IA pour les courtiers immobiliers et gestionnaires de copropriétés de Montréal",
     intro="Montréal est une ville de copropriétés, de duplex et d’immeubles locatifs, et une bonne partie du travail quotidien en immobilier et en gestion d’immeubles est de la rédaction : annonces, avis aux copropriétaires et aux locataires, demandes d’entretien et procès-verbaux, souvent en deux langues. Ce guide montre où un forfait d’IA abordable peut accélérer cette rédaction et ce que vous vérifiez toujours vous-même. Il s’agit d’information générale, et non de conseils juridiques. Le prix des forfaits d’IA pour entreprises varie selon le fournisseur, la période de facturation, les fonctionnalités incluses et la nécessité de détenir déjà un abonnement professionnel ou de prendre un nombre minimal de licences. Vérifiez les conditions en vigueur et le coût total avant de choisir un forfait.",
@@ -1727,7 +1727,7 @@ PAGES = [
   "id": "montreal", "kind": "article", "published": "2026-11-29", "related": ["clinics", "offices", "realestate", "law25", "feasibility", "subs"],
   "en": dict(
     slug="ai-for-small-business-montreal-guides",
-    title="AI for Small Business in Montréal: Guides by Industry and Where to Start",
+    title="AI for Montréal Small Businesses: Guides by Industry",
     desc="A short map of practical AI guides for Montréal small businesses: clinics, professional offices, real estate and condo managers, Law 25, and a free feasibility check.",
     h1="AI for small business in Montréal: where to start",
     intro="Most small businesses in Montréal already pay for an AI tool such as ChatGPT, Gemini or Copilot and use it mainly to polish emails. This page gathers the guides on this site so you can find the one that matches your business, in English or French.",
@@ -1766,7 +1766,7 @@ PAGES = [
   ),
   "fr": dict(
     slug="ia-petites-entreprises-montreal-guides",
-    title="L’IA pour les petites entreprises de Montréal : guides par secteur et par où commencer",
+    title="IA pour petites entreprises à Montréal : guides par secteur",
     desc="Plan des guides pratiques en IA pour les petites entreprises de Montréal : cliniques, bureaux professionnels, immobilier et copropriétés, Loi 25 et évaluation de faisabilité.",
     h1="L’IA pour les petites entreprises de Montréal : par où commencer",
     intro="La plupart des petites entreprises de Montréal paient déjà pour un outil d’IA comme ChatGPT, Gemini ou Copilot et s’en servent surtout pour peaufiner des courriels. Cette page rassemble les guides de ce site pour que vous trouviez celui qui correspond à votre entreprise, en français ou en anglais.",
