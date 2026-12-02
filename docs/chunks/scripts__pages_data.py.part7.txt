@@ -1,0 +1,158 @@
+[scripts/pages_data.py lines 1523-1679; generated piece, edit scripts/pages_data.py itself]
+         ("Combien coûte un essai de l’IA dans une petite clinique?", "Le prix des forfaits d’IA pour entreprises varie selon le fournisseur, la période de facturation, les fonctionnalités incluses et la nécessité de détenir déjà un abonnement professionnel ou de prendre un nombre minimal de licences. Vérifiez les conditions en vigueur et le coût total avant de choisir un forfait. Commencez par une tâche et un forfait, et ne le gardez que s’il fait gagner du temps à votre équipe.")],
+  ),
+ },
+ {
+  "id": "offices", "kind": "article", "published": "2026-11-28", "related": ["law25", "training", "subs", "montreal"],
+  "en": dict(
+    slug="ai-for-accountants-notaries-and-professional-offices-montreal",
+    title="AI for Montréal Accountants, Notaries and Professional Offices",
+    desc="Practical AI uses for Montréal professional offices, from client emails and document follow-ups to meeting recaps and everyday administration.",
+    h1="AI for small Montréal professional offices: accountants, notaries, lawyers and advisors",
+    intro="Small professional offices live by deadlines: tax season, year-end, renewals and closings. Much of the pressure is writing to clients, in two languages, and chasing what is missing. This guide shows where a low-cost AI plan can help with that writing and where your professional judgment and your clients' confidentiality come first. It is general guidance, not legal or tax advice. Business AI pricing varies by provider, billing period, included features and whether an existing business subscription or minimum number of seats is required. Check the provider’s current terms and the total cost before choosing a plan.",
+    body="""
+<p><strong>Short answer:</strong> Small accounting, notary, legal and advisory offices can use an affordable AI plan to prepare routine administrative drafts, such as document requests, meeting summaries and plain-language explanations of public information. AI can help with drafting and organization, but it should not replace professional judgment, prepare or approve tax returns, or produce legal documents without appropriate professional review.</p>
+[[GLANCE]]
+<figure style="margin:1.4rem 0"><img src="/img/ba-documents.webp" width="800" height="537" alt="" loading="lazy" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<h2>Who this is for</h2>
+<p>This guide is for independent accounting, notary, legal and advisory offices with up to 20 people, including owners, professionals and administrative staff. It focuses on routine communication, document organization and administrative work, not professional advice or decisions that require a qualified practitioner’s judgment. The guidance applies to offices across Montréal and Greater Montréal.</p>
+<p>AI With Robert for Business is an independent Montréal practice helping independent professionals and small businesses of up to 20 people get more value from affordable AI subscriptions. Its primary service area is Montréal’s West End, including Côte-Saint-Luc, Hampstead, Westmount, Montréal-Ouest and communities west to Pointe-Claire, with services also available across Greater Montréal.</p>
+<h2>Where the time goes</h2>
+<p>Outside the work only you can do, there is a long tail of repeated writing: requests for missing documents, reminders before a deadline, recap emails after a meeting, plain explanations of a letter the client received and the same questions every spring. This is where a low-cost plan helps, as a drafting assistant, never as the decision maker.</p>
+[[FLOW]]
+<h2>Four illustrations</h2>
+<p>These are labelled illustrations of what a low-cost plan can do, not results from clients.</p>
+<ul>
+<li><strong>Missing-documents requests.</strong> You give the AI your year-end checklist and a fictional or blank-template list of what a client has sent. It drafts a reusable request that names exactly what is still missing, in English or French, and you add each client’s real details yourself in your own email.</li>
+<li><strong>Meeting recaps.</strong> You build your recap format from a fictional example or a blank template; do not start from real notes. Saved instructions turn the example into a plain-language recap for the client, action items for each side and a note for the file, which you then complete yourself.</li>
+<li><strong>Plain-language explanations.</strong> You paste the general public wording of a form or notice, never a client’s actual letter, and ask for a short explanation a client without a tax or legal background can follow. You check it against the official source before sending.</li>
+<li><strong>First drafts from your own templates.</strong> Engagement letters, deadline reminders and renewal notices start from your approved template, adapted to the client, and you review the result line by line.</li>
+</ul>
+<h2>What to keep out, and what to check</h2>
+<p>Client names with account numbers, social insurance numbers, financial statements and anything covered by professional secrecy should not be pasted into a general AI tool. Use fictional examples or blank templates rather than real client information. AI can make mistakes with figures and rules, so confirm every rate, date and threshold against Revenu Québec, the Canada Revenue Agency or your professional order. Our <a href="/articles/what-not-to-paste-into-ai-quebec-law-25/">Law 25 guide</a> explains the habits in plain words.</p>
+<p>Initials are a shortcut, not anonymization. In a small office, initials combined with an amount, a deadline or other details can still identify a client. Keep client and matter-specific information out of general AI tools, even when names have been removed. Use a business plan rather than a free personal account, and check its data-retention, privacy and model-training settings. A business plan does not automatically make confidential information appropriate to enter. Ask your professional order or a qualified advisor before using sensitive client information with an AI tool.</p>
+[[KEEP]]
+[[PROMPT]]
+<h2>Start with one task</h2>
+<p>Choose the message you send most often in your busiest month. Build it once, test it on fictional examples and keep it only if it saves time. The free feasibility check can tell you whether it is worth building and which plan fits.</p>
+<p>If you want help beyond a first test, <a href="/services/ai-consulting-small-business-montreal/">AI consulting for small businesses</a> can help you identify useful opportunities, <a href="/services/chatgpt-gemini-copilot-consulting/">ChatGPT, Gemini and Copilot consulting</a> can help you choose and configure a plan, <a href="/services/workflow-automation-small-business/">workflow automation</a> can turn a task that works into a documented, reusable workflow, and <a href="/services/practical-ai-staff-training/">practical AI staff training</a> can help your team use AI more confidently.</p>
+<p>You may also find our guides useful: <a href="/articles/ai-for-dental-physio-and-wellness-clinics-montreal/">AI for dental, physio and wellness clinics</a> and <a href="/articles/ai-for-real-estate-brokers-and-condo-managers-montreal/">AI for real estate brokers and condo managers</a>.</p>
+<h2>Frequently asked questions</h2>
+<h3>Can AI prepare tax returns or legal documents for my clients?</h3>
+<p>This guide is about drafting and admin, not about preparing returns or legal documents. The professional stays responsible for the work, and every figure, rule and date should be checked against official sources.</p>
+<h3>Can I paste client emails into an AI tool?</h3>
+<p>Not real ones. Removing names, using initials or using placeholders does not automatically make a client email safe to enter, because the details of the matter can still identify the client. Write from a fictional example or a blank template instead. Confidentiality and Law 25 apply to small offices, so ask your professional order or a qualified advisor about anything sensitive.</p>
+<h3>What can a small accounting or notary office use AI for?</h3>
+<p>Drafting and admin: requests for missing documents, deadline reminders, meeting recaps, plain-language explanations and first drafts from your own templates, in English and French. The professional reviews everything before it goes to a client.</p>
+<h3>Can AI make mistakes with tax or legal details?</h3>
+<p>Yes. It can state a rate, date or rule that is wrong or out of date. Always confirm figures and rules against Revenu Québec, the Canada Revenue Agency or your professional order before relying on them.</p>
+""",
+    faq=[("Can AI prepare tax returns or legal documents for my clients?", "This guide is about drafting and admin, not about preparing returns or legal documents. The professional stays responsible for the work, and every figure, rule and date should be checked against official sources."),
+         ("Can I paste client emails into an AI tool?", "Not real ones. Removing names, using initials or using placeholders does not automatically make a client email safe to enter, because the details of the matter can still identify the client. Write from a fictional example or a blank template instead. Confidentiality and Law 25 apply to small offices, so ask your professional order or a qualified advisor about anything sensitive."),
+         ("What can a small accounting or notary office use AI for?", "Drafting and admin: requests for missing documents, deadline reminders, meeting recaps, plain-language explanations and first drafts from your own templates, in English and French. The professional reviews everything before it goes to a client."),
+         ("Can AI make mistakes with tax or legal details?", "Yes. It can state a rate, date or rule that is wrong or out of date. Always confirm figures and rules against Revenu Québec, the Canada Revenue Agency or your professional order before relying on them.")],
+  ),
+  "fr": dict(
+    slug="ia-pour-comptables-notaires-et-bureaux-professionnels-montreal",
+    title="L’IA pour comptables, notaires et bureaux professionnels de Montréal",
+    desc="Des usages pratiques de l’IA pour les bureaux professionnels de Montréal : courriels, suivis de documents, comptes rendus et tâches administratives.",
+    h1="L’IA pour les petits bureaux professionnels de Montréal : comptables, notaires, avocats et conseillers",
+    intro="Les petits bureaux professionnels vivent au rythme des échéances : période d’impôt, fin d’année, renouvellements et signatures. Une grande partie de la pression vient de la rédaction aux clients, en deux langues, et des relances pour ce qui manque. Ce guide montre où un forfait d’IA abordable peut aider avec cette rédaction, et où votre jugement professionnel et la confidentialité de vos clients passent d’abord. Il s’agit d’information générale, et non de conseils juridiques ou fiscaux. Le prix des forfaits d’IA pour entreprises varie selon le fournisseur, la période de facturation, les fonctionnalités incluses et la nécessité de détenir déjà un abonnement professionnel ou de prendre un nombre minimal de licences. Vérifiez les conditions en vigueur et le coût total avant de choisir un forfait.",
+    body="""
+<p><strong>En bref :</strong> Les petits bureaux de comptables, de notaires, d’avocats et de conseillers peuvent utiliser un forfait d’IA abordable pour préparer des ébauches administratives courantes, comme des demandes de documents, des comptes rendus de réunion et des explications en langage clair de renseignements publics. L’IA peut aider à rédiger et à organiser l’information, mais elle ne remplace pas le jugement professionnel et ne devrait pas servir à préparer ou à approuver des déclarations de revenus ni à produire des documents juridiques sans une révision professionnelle appropriée.</p>
+[[GLANCE]]
+<figure style="margin:1.4rem 0"><img src="/img/ba-documents.webp" width="800" height="537" alt="" loading="lazy" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<h2>À qui s’adresse ce guide</h2>
+<p>Ce guide s’adresse aux bureaux indépendants de comptabilité, de notariat, de services juridiques et de conseil qui comptent jusqu’à 20 personnes, notamment aux propriétaires, aux professionnels et au personnel administratif. Il porte sur les communications courantes, l’organisation des documents et les tâches administratives, et non sur les conseils professionnels ou les décisions qui exigent le jugement d’un spécialiste qualifié. Ces repères s’appliquent aux bureaux de Montréal et du Grand Montréal.</p>
+<p>AI With Robert pour entreprises est une pratique indépendante de Montréal qui aide les professionnels autonomes et les petites entreprises de 20 personnes ou moins à tirer davantage de valeur des forfaits d’IA abordables. Son territoire de service principal couvre l’ouest de Montréal, notamment Côte-Saint-Luc, Hampstead, Westmount, Montréal-Ouest et les municipalités jusqu’à Pointe-Claire. Des services sont également offerts dans le Grand Montréal.</p>
+<h2>Où va le temps</h2>
+<p>En dehors du travail que vous seul pouvez faire, il reste une longue traîne de rédaction répétée : demandes de documents manquants, rappels avant une échéance, courriels de suivi après une rencontre, explications simples d’une lettre reçue par le client et les mêmes questions chaque printemps. C’est là qu’un forfait abordable aide, comme assistant de rédaction, jamais comme décideur.</p>
+[[FLOW]]
+<h2>Quatre illustrations</h2>
+<p>Ce sont des illustrations de ce qu’un forfait abordable peut faire, et non des résultats de clients.</p>
+<ul>
+<li><strong>Demandes de documents manquants.</strong> Vous donnez à l’IA votre liste de fin d’année et une liste fictive ou vierge de ce qu’un client a envoyé. Elle rédige une demande réutilisable qui nomme exactement ce qui manque encore, en français ou en anglais, et vous ajoutez vous-même les renseignements réels de chaque client dans votre propre courriel.</li>
+<li><strong>Résumés de rencontre.</strong> Vous bâtissez votre format de résumé à partir d’un exemple fictif ou d’un modèle vierge; ne partez pas de vraies notes. Des instructions enregistrées transforment l’exemple en un résumé simple pour le client, en actions à faire de chaque côté et en une note pour le dossier, que vous complétez ensuite vous-même.</li>
+<li><strong>Explications en langage simple.</strong> Vous collez le texte public général d’un formulaire ou d’un avis, jamais la lettre réelle d’un client, et demandez une courte explication qu’un client sans formation fiscale ou juridique peut suivre. Vous la vérifiez à la source officielle avant de l’envoyer.</li>
+<li><strong>Premières versions à partir de vos modèles.</strong> Lettres de mandat, rappels d’échéance et avis de renouvellement partent de votre modèle approuvé, adapté au client, et vous relisez le résultat ligne par ligne.</li>
+</ul>
+<h2>Ce qu’il faut garder à l’écart, et ce qu’il faut vérifier</h2>
+<p>Les noms de clients avec des numéros de compte, les numéros d’assurance sociale, les états financiers et tout ce qui est couvert par le secret professionnel ne devraient pas être collés dans un outil d’IA général. Utilisez des exemples fictifs ou des modèles vierges plutôt que de véritables renseignements sur les clients. L’IA peut se tromper sur les chiffres et les règles; confirmez donc chaque taux, date et seuil auprès de Revenu Québec, de l’Agence du revenu du Canada ou de votre ordre professionnel. Notre <a href="/fr/articles/quoi-ne-pas-coller-dans-ia-loi-25-quebec/">guide de la Loi 25</a> présente les habitudes à suivre.</p>
+<p>Les initiales sont un raccourci, pas une anonymisation. Dans un petit bureau, des initiales accompagnées d’un montant, d’une échéance ou d’autres détails peuvent encore permettre d’identifier un client. Gardez les renseignements propres aux clients et aux dossiers à l’écart des outils d’IA généralistes, même lorsque les noms ont été retirés. Préférez un forfait d’entreprise à un compte personnel gratuit et vérifiez ses paramètres de conservation des données, de confidentialité et d’entraînement des modèles. Un forfait d’entreprise ne rend pas automatiquement appropriée l’utilisation de renseignements confidentiels. Consultez votre ordre professionnel ou un conseiller qualifié avant d’utiliser des renseignements sensibles sur un client avec un outil d’IA.</p>
+[[KEEP]]
+[[PROMPT]]
+<h2>Commencez par une seule tâche</h2>
+<p>Choisissez le message que vous envoyez le plus souvent pendant votre mois le plus chargé. Montez-le une fois, mettez-le à l’essai sur des exemples fictifs et ne le gardez que s’il fait gagner du temps. L’évaluation gratuite de faisabilité peut vous dire si cela en vaut la peine et quel forfait convient.</p>
+<p>Si vous souhaitez aller plus loin après un premier essai, le <a href="/fr/services/conseil-ia-petite-entreprise-montreal/">conseil en IA pour petites entreprises</a> vous aide à repérer les possibilités intéressantes, le <a href="/fr/services/conseil-chatgpt-gemini-copilot/">conseil sur ChatGPT, Gemini et Copilot</a> vous aide à choisir et à configurer un forfait, l’<a href="/fr/services/automatisation-flux-de-travail-ia/">automatisation de flux de travail</a> transforme une tâche qui fonctionne en un processus documenté et réutilisable, et la <a href="/fr/services/formation-pratique-ia-employes/">formation pratique en IA</a> aide votre équipe à utiliser l’IA avec plus d’assurance.</p>
+<p>Vous pouvez également consulter nos guides sur <a href="/fr/articles/ia-pour-cliniques-dentaires-physio-et-bien-etre-montreal/">l’IA pour les cliniques dentaires, de physiothérapie et de bien-être</a> et <a href="/fr/articles/ia-pour-courtiers-immobiliers-et-gestionnaires-de-condos-montreal/">l’IA pour les courtiers immobiliers et gestionnaires de copropriétés</a>.</p>
+<h2>Questions fréquentes</h2>
+<h3>L’IA peut-elle préparer les déclarations de revenus ou les documents juridiques de mes clients?</h3>
+<p>Ce guide porte sur la rédaction et l’administration, et non sur la préparation de déclarations ou de documents juridiques. Le professionnel reste responsable du travail, et chaque chiffre, règle et date doit être vérifié à des sources officielles.</p>
+<h3>Puis-je coller des courriels de clients dans un outil d’IA?</h3>
+<p>Pas de vrais courriels. Retirer les noms, utiliser des initiales ou des substituts ne rend pas automatiquement un courriel de client sûr à saisir, car les détails du dossier peuvent encore permettre d’identifier le client. Rédigez plutôt à partir d’un exemple fictif ou d’un modèle vierge. La confidentialité et la Loi 25 s’appliquent aux petits bureaux; demandez donc à votre ordre professionnel ou à un conseiller qualifié pour tout ce qui est sensible.</p>
+<h3>À quoi un petit bureau de comptabilité ou de notariat peut-il servir l’IA?</h3>
+<p>À la rédaction et à l’administration : demandes de documents manquants, rappels d’échéance, résumés de rencontre, explications en langage simple et premières versions à partir de vos propres modèles, en français et en anglais. Le professionnel relit tout avant l’envoi au client.</p>
+<h3>L’IA peut-elle se tromper sur des détails fiscaux ou juridiques?</h3>
+<p>Oui. Elle peut indiquer un taux, une date ou une règle erronés ou périmés. Confirmez toujours les chiffres et les règles auprès de Revenu Québec, de l’Agence du revenu du Canada ou de votre ordre professionnel avant de vous y fier.</p>
+""",
+    faq=[("L’IA peut-elle préparer les déclarations de revenus ou les documents juridiques de mes clients?", "Ce guide porte sur la rédaction et l’administration, et non sur la préparation de déclarations ou de documents juridiques. Le professionnel reste responsable du travail, et chaque chiffre, règle et date doit être vérifié à des sources officielles."),
+         ("Puis-je coller des courriels de clients dans un outil d’IA?", "Pas de vrais courriels. Retirer les noms, utiliser des initiales ou des substituts ne rend pas automatiquement un courriel de client sûr à saisir, car les détails du dossier peuvent encore permettre d’identifier le client. Rédigez plutôt à partir d’un exemple fictif ou d’un modèle vierge. La confidentialité et la Loi 25 s’appliquent aux petits bureaux; demandez donc à votre ordre professionnel ou à un conseiller qualifié pour tout ce qui est sensible."),
+         ("À quoi un petit bureau de comptabilité ou de notariat peut-il servir l’IA?", "À la rédaction et à l’administration : demandes de documents manquants, rappels d’échéance, résumés de rencontre, explications en langage simple et premières versions à partir de vos propres modèles, en français et en anglais. Le professionnel relit tout avant l’envoi au client."),
+         ("L’IA peut-elle se tromper sur des détails fiscaux ou juridiques?", "Oui. Elle peut indiquer un taux, une date ou une règle erronés ou périmés. Confirmez toujours les chiffres et les règles auprès de Revenu Québec, de l’Agence du revenu du Canada ou de votre ordre professionnel avant de vous y fier.")],
+  ),
+ },
+ {
+  "id": "realestate", "kind": "article", "published": "2026-11-28", "related": ["law25", "training", "subs", "montreal"],
+  "en": dict(
+    slug="ai-for-real-estate-brokers-and-condo-managers-montreal",
+    title="AI for Montréal Real Estate Brokers and Condo Managers",
+    desc="Practical AI for Montréal real estate brokers and condo managers: draft listings, notices and meeting minutes with privacy and review in mind.",
+    h1="AI for Montréal real estate brokers and condo managers",
+    intro="Montréal is a city of condos, duplexes and apartment buildings, and a lot of the daily work in real estate and property management is writing: listings, owner and tenant notices, maintenance requests and meeting minutes, often in two languages. This guide shows where a low-cost AI plan can speed up that writing and what you still check yourself. It is general guidance, not legal advice. Business AI pricing varies by provider, billing period, included features and whether an existing business subscription or minimum number of seats is required. Check the provider’s current terms and the total cost before choosing a plan.",
+    body="""
+<p><strong>Short answer:</strong> Real estate brokers and condo managers can use an affordable AI plan to prepare first drafts of property listings, bilingual notices, responses to routine enquiries and meeting minutes. A person must check every draft for accuracy, confidentiality and suitability before it is shared. AI should not make property claims, legal decisions or commitments on behalf of a broker, manager or co-ownership board.</p>
+[[GLANCE]]
+<figure style="margin:1.4rem 0"><img src="/img/ba-maintenance.webp" width="800" height="537" alt="" loading="lazy" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<h2>Who this is for</h2>
+<p>This guide is for independent real estate brokers and small property or condo-management businesses with up to 20 people, including brokers, property managers and administrative staff. It focuses on routine communications, listing drafts, notices and meeting administration, not property valuations, legal advice or decisions that require professional judgment. The guidance applies to professionals across Montréal and Greater Montréal.</p>
+<p>AI With Robert for Business is an independent Montréal practice helping independent professionals and small businesses of up to 20 people get more value from affordable AI subscriptions. Its primary service area is Montréal’s West End, including Côte-Saint-Luc, Hampstead, Westmount, Montréal-Ouest and communities west to Pointe-Claire, with services also available across Greater Montréal.</p>
+<h2>Where the time goes</h2>
+<p>A listing description, a water shut-off notice, a reply to a tenant and the minutes of a board meeting all start as a blank page, even though you have written something very similar many times. A low-cost plan is good at starting from your own notes and producing a clean first draft that you correct.</p>
+[[FLOW]]
+<h2>Four illustrations</h2>
+<p>These are labelled illustrations of what a low-cost plan can do, not results from clients.</p>
+<ul>
+<li><strong>Bilingual listing descriptions.</strong> You give the AI your own facts: size, floor, renovations, location details and what the seller wants to highlight. It writes the description in English and French. You remove anything that is not true and keep only what you can stand behind.</li>
+<li><strong>Owner and tenant notices.</strong> Elevator work, a water shut-off, a parking change or a reminder about moving rules: one clear notice in both languages, based on your building's own rules.</li>
+<li><strong>Maintenance requests.</strong> You start from a fictional or blank-template maintenance message, not an actual resident message. Saved instructions turn it into a work order for the contractor, a short reply and a line for the monthly report, in a format you reuse and complete yourself with the real details.</li>
+<li><strong>Draft meeting minutes.</strong> You use fictional notes or a blank template for a co-ownership board meeting, not actual board minutes. The AI drafts minutes in your usual format, with decisions and who does what, which you complete and the board reviews and corrects.</li>
+</ul>
+<h2>What you still check</h2>
+<p>Listing wording must follow your brokerage's and your regulator's rules, so check every claim before it is published. Formal notices to tenants and co-owners have legal requirements for content and delivery, and AI can draft the plain message but cannot replace the required form or a qualified advisor. Keep names, phone numbers and unit numbers out of a general AI tool. Our <a href="/articles/what-not-to-paste-into-ai-quebec-law-25/">Law 25 guide</a> explains the habits.</p>
+<p>Names and unit numbers are not the only ways to identify someone. A message about a leak, a dispute, an arrears amount or a particular household can reveal who is involved even when names have been removed. Keep resident-specific messages, disputes, arrears information and legal letters out of general AI tools. Use generic examples or a blank template instead of actual resident communications or board minutes. Prefer a business plan rather than a free personal account, and check its data-retention, privacy and model-training settings. A business plan does not automatically make confidential information appropriate to enter.</p>
+<p>For Québec real estate brokers, the Organisme d’autoréglementation du courtage immobilier du Québec (OACIQ) oversees brokers and agencies and administers compliance with the Real Estate Brokerage Act. Brokers should check the OACIQ’s current requirements and their brokerage’s own rules when preparing advertising or client communications.</p>
+[[KEEP]]
+[[PROMPT]]
+<h2>Start with one task</h2>
+<p>Pick the notice or description you write most often. Build it once, test it on a fictional example and keep it if it saves you time. The free feasibility check can confirm whether it is worth setting up and which plan fits.</p>
+<p>If you want help beyond a first test, <a href="/services/ai-consulting-small-business-montreal/">AI consulting for small businesses</a> can help you identify useful opportunities, <a href="/services/chatgpt-gemini-copilot-consulting/">ChatGPT, Gemini and Copilot consulting</a> can help you choose and configure a plan, <a href="/services/workflow-automation-small-business/">workflow automation</a> can turn a task that works into a documented, reusable workflow, and <a href="/services/practical-ai-staff-training/">practical AI staff training</a> can help your team use AI more confidently.</p>
+<p>You may also find our guides useful: <a href="/articles/ai-for-dental-physio-and-wellness-clinics-montreal/">AI for dental, physio and wellness clinics</a> and <a href="/articles/ai-for-accountants-notaries-and-professional-offices-montreal/">AI for accountants, notaries and professional offices</a>.</p>
+<h2>Frequently asked questions</h2>
+<h3>Can AI write my listing descriptions in English and French?</h3>
+<p>Yes, as a first draft from the facts you give it. You must check every statement, because AI can add details that are not true, and a listing has to follow your brokerage's and regulator's rules.</p>
+<h3>Can AI replace the formal notices that tenants and co-owners must receive?</h3>
+<p>No. It can help draft the plain message, but formal notices have legal requirements for content and delivery. Check those with a qualified advisor or the relevant authority.</p>
+<h3>Can AI help with condo board meeting minutes?</h3>
+<p>Yes, as a format for a first draft. Start from a fictional example or a blank template rather than actual board minutes or notes, because removing names does not automatically make them safe to enter. The AI drafts minutes in your usual format with the decisions and who does what. You complete them, and the board reviews and corrects them before they are final.</p>
+<h3>What should I check before publishing an AI-written listing?</h3>
+<p>Every statement of fact: size, renovations, features and location details. AI can add details that are not true. The listing must also follow your brokerage's and your regulator's rules.</p>
+""",
+    faq=[("Can AI write my listing descriptions in English and French?", "Yes, as a first draft from the facts you give it. You must check every statement, because AI can add details that are not true, and a listing has to follow your brokerage's and regulator's rules."),
+         ("Can AI replace the formal notices that tenants and co-owners must receive?", "No. It can help draft the plain message, but formal notices have legal requirements for content and delivery. Check those with a qualified advisor or the relevant authority."),
+         ("Can AI help with condo board meeting minutes?", "Yes, as a format for a first draft. Start from a fictional example or a blank template rather than actual board minutes or notes, because removing names does not automatically make them safe to enter. The AI drafts minutes in your usual format with the decisions and who does what. You complete them, and the board reviews and corrects them before they are final."),
+         ("What should I check before publishing an AI-written listing?", "Every statement of fact: size, renovations, features and location details. AI can add details that are not true. The listing must also follow your brokerage's and your regulator's rules.")],
+  ),
+  "fr": dict(
+    slug="ia-pour-courtiers-immobiliers-et-gestionnaires-de-condos-montreal",
+    title="L’IA pour courtiers immobiliers et gestionnaires de copropriétés de Montréal",
+    desc="Des usages pratiques de l’IA pour les courtiers et gestionnaires de copropriétés à Montréal : annonces, avis et comptes rendus.",

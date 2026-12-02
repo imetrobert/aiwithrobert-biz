@@ -1,0 +1,286 @@
+[scripts/pages_data.py lines 270-554; generated piece, edit scripts/pages_data.py itself]
+<h2>Let’s make your AI subscriptions work harder.</h2>
+<p>You don’t need to know which platform is best or have a technical plan ready.</p>
+<p>Tell me what tools you use, what you would like to improve and where you’re getting stuck. We’ll explore what makes sense for your business.</p>
+<p data-cap="hide"><a class="btn" href="/#feas-check">Start with a free feasibility check</a></p>
+<h2>Frequently asked questions</h2>
+<h3>Which is better for a small business: ChatGPT, Gemini, Copilot or Claude?</h3>
+<p>There isn’t one best choice for everyone. Each platform has different capabilities, subscription options and ways of fitting into your existing software. The right choice depends on your tasks, budget and preferences.</p>
+<h3>Can you help if I already pay for ChatGPT, Gemini, Copilot or Claude?</h3>
+<p>Absolutely. In fact, getting more value from existing subscriptions is often the best place to start. We can look at how you’re using the tool and identify practical improvements.</p>
+<h3>Do I need paid subscriptions to use AI effectively?</h3>
+<p>Not necessarily. Free and paid plans have different capabilities and limitations. We’ll consider what you need before recommending whether an upgrade is worthwhile.</p>
+<h3>Can you help me learn how to use these platforms?</h3>
+<p>Yes. I can walk you through relevant features, help you develop better prompts and instructions, and show you how to apply the tools to your everyday business tasks.</p>
+<h3>Can you set up custom assistants or reusable AI tools?</h3>
+<p>Depending on the platform, subscription and requirements, I can help configure available features and create reusable instructions or tools. We’ll confirm what is possible before starting.</p>
+<h3>Can you help my business use more than one AI platform?</h3>
+<p>Yes. Sometimes different platforms suit different tasks. The goal is to choose a practical combination without creating unnecessary subscriptions or complexity.</p>
+<h3>Are my business documents and customer information safe to use with AI?</h3>
+<p>That depends on the platform, subscription, settings and type of information involved. We discuss privacy, data handling and appropriate safeguards before deciding what information should be used. Sensitive information should not be entered into an AI tool without confirming that its use is appropriate.</p>
+<h3>How much does platform consulting cost?</h3>
+<p>It depends on what you need help with. We’ll discuss the work, agree on the scope and confirm the cost before any paid engagement begins.</p>
+<p><strong>AI With Robert for Business</strong></p>
+<p>Practical AI advice and hands-on solutions for independent professionals and small businesses.</p>
+<p>Serving Montréal’s West End, from Côte-Saint-Luc to Pointe-Claire, and Greater Montréal in English and French.</p>
+""",
+    faq=[("Which is better for a small business: ChatGPT, Gemini, Copilot or Claude?", "There isn’t one best choice for everyone. Each platform has different capabilities, subscription options and ways of fitting into your existing software. The right choice depends on your tasks, budget and preferences."),
+         ("Can you help if I already pay for ChatGPT, Gemini, Copilot or Claude?", "Absolutely. In fact, getting more value from existing subscriptions is often the best place to start. We can look at how you’re using the tool and identify practical improvements."),
+         ("Do I need paid subscriptions to use AI effectively?", "Not necessarily. Free and paid plans have different capabilities and limitations. We’ll consider what you need before recommending whether an upgrade is worthwhile."),
+         ("Can you help me learn how to use these platforms?", "Yes. I can walk you through relevant features, help you develop better prompts and instructions, and show you how to apply the tools to your everyday business tasks."),
+         ("Can you set up custom assistants or reusable AI tools?", "Depending on the platform, subscription and requirements, I can help configure available features and create reusable instructions or tools. We’ll confirm what is possible before starting."),
+         ("Can you help my business use more than one AI platform?", "Yes. Sometimes different platforms suit different tasks. The goal is to choose a practical combination without creating unnecessary subscriptions or complexity."),
+         ("Are my business documents and customer information safe to use with AI?", "That depends on the platform, subscription, settings and type of information involved. We discuss privacy, data handling and appropriate safeguards before deciding what information should be used. Sensitive information should not be entered into an AI tool without confirming that its use is appropriate."),
+         ("How much does platform consulting cost?", "It depends on what you need help with. We’ll discuss the work, agree on the scope and confirm the cost before any paid engagement begins.")],
+  ),
+  "fr": dict(
+    slug="conseil-chatgpt-gemini-copilot",
+    title="Conseils sur ChatGPT, Gemini et Copilot | Montréal",
+    desc="Tirez le meilleur parti de ChatGPT, Gemini, Copilot et Claude grâce à des conseils pratiques adaptés à votre entreprise.",
+    h1="Tirez le meilleur parti de ChatGPT, Gemini, Copilot et Claude.",
+    name="Conseil ChatGPT, Gemini et Copilot",
+    intro="Des conseils pratiques pour choisir et utiliser les bons outils d’IA dans votre entreprise.",
+    body="""
+<p>ChatGPT, Google Gemini, Microsoft Copilot et Claude peuvent tous vous aider dans vos tâches professionnelles. Mais lequel convient à votre entreprise? Utilisez-vous efficacement les outils pour lesquels vous payez déjà? Et vos abonnements vous offrent-ils réellement la valeur recherchée?</p>
+<figure style="margin:1.4rem 0"><img src="/img/svc-platforms.webp" width="800" height="537" alt="" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<p>Vous n’avez pas besoin de vous abonner à toutes les plateformes ni de devenir spécialiste de l’IA pour en profiter.</p>
+<p>J’aide les professionnels autonomes et les petites entreprises à comprendre leurs options, à choisir les plateformes d’IA qui leur conviennent et à tirer davantage profit des outils qu’ils utilisent déjà.</p>
+<p>L’objectif est de répondre à vos besoins quotidiens, pas de promouvoir un produit en particulier.</p>
+<p data-cap="hide"><a class="btn" href="/fr/#feas-check">Commencez par une évaluation gratuite de faisabilité</a></p>
+<h2>Quelle plateforme d’IA convient à votre entreprise?</h2>
+<p>Il n’existe pas une seule plateforme idéale pour toutes les entreprises. Le bon choix dépend de vos besoins, des logiciels que vous utilisez déjà, de votre budget et de votre façon de travailler.</p>
+<p>Je peux vous aider à comprendre et à comparer les options suivantes :</p>
+<h3>ChatGPT</h3>
+<p>Découvrez comment ChatGPT peut vous aider à rédiger, faire de la recherche, organiser des renseignements, trouver des idées, préparer des documents et accomplir des tâches professionnelles récurrentes. Apprenez à mieux l’utiliser dans votre travail quotidien.</p>
+<h3>Google Gemini</h3>
+<p>Voyez comment Gemini pourrait répondre à vos besoins, notamment en fonction de ses capacités et de son intégration avec les outils Google que vous utilisez déjà. Explorez des façons pratiques de l’intégrer à votre travail.</p>
+<h3>Microsoft Copilot</h3>
+<p>Examinez comment Copilot pourrait vous aider, particulièrement si votre entreprise utilise déjà Microsoft 365. Comprenez quelles fonctionnalités sont pertinentes pour vos besoins et lesquelles dépendent de votre abonnement ou de votre configuration.</p>
+<h3>Claude</h3>
+<p>Découvrez comment Claude peut vous aider à rédiger, analyser des documents, faire de la recherche, traiter des renseignements complexes et accomplir d’autres tâches professionnelles. Voyez comment il peut compléter les autres plateformes ou offrir une autre approche.</p>
+<p>L’objectif n’est pas de désigner un gagnant, mais de déterminer quel outil, ou quelle combinaison d’outils, convient le mieux à votre entreprise.</p>
+<h2>Tirez davantage profit de vos abonnements actuels</h2>
+<p>De nombreuses petites entreprises s’inscrivent à un outil d’IA, posent quelques questions pour l’essayer, puis ont du mal à l’intégrer à leur travail quotidien.</p>
+<p>Votre abonnement actuel vous offre peut-être déjà plus de possibilités que vous ne le pensez.</p>
+<p>Je peux vous aider à :</p>
+<ul>
+<li>Découvrir des fonctionnalités utiles que vous n’exploitez peut-être pas encore.</li>
+<li>Améliorer les consignes et les requêtes que vous utilisez régulièrement.</li>
+<li>Créer des requêtes réutilisables pour les tâches professionnelles récurrentes.</li>
+<li>Organiser vos renseignements pour obtenir une aide plus pertinente des outils d’IA.</li>
+<li>Comprendre les fonctionnalités comprises dans votre abonnement actuel.</li>
+<li>Trouver des façons pratiques d’utiliser l’IA régulièrement dans votre travail.</li>
+</ul>
+<p>Parfois, la meilleure amélioration ne consiste pas à ajouter un nouvel outil, mais à mieux utiliser celui que vous avez déjà.</p>
+<h2>Utilisez l’IA pour vos vraies tâches professionnelles</h2>
+<p>Plutôt que de nous concentrer sur des démonstrations ou des exemples génériques, nous examinons le travail que vous devez réellement accomplir.</p>
+<p>Par exemple :</p>
+<ul>
+<li>Rédiger et améliorer des courriels et des réponses aux clients.</li>
+<li>Préparer des propositions, des estimations et des documents professionnels.</li>
+<li>Résumer des renseignements et organiser des notes.</li>
+<li>Créer du contenu pour un site Web, une infolettre ou les médias sociaux.</li>
+<li>Faire des recherches et comparer des renseignements.</li>
+<li>Préparer des consignes réutilisables pour les tâches administratives récurrentes.</li>
+</ul>
+<p>Nous pouvons également déterminer si une tâche gagnerait à être transformée en processus réutilisable ou en solution d’IA plus avancée.</p>
+<p>L’objectif est de rendre l’IA utile dans votre travail quotidien, sans ajouter un processus compliqué.</p>
+<h2>Comment se déroule l’accompagnement?</h2>
+<ol>
+<li><strong>Comprendre votre façon de travailler :</strong> Nous discutons de votre entreprise, des plateformes que vous utilisez et des tâches pour lesquelles vous souhaitez obtenir de meilleurs résultats.</li>
+<li><strong>Examiner vos options :</strong> Nous comparons ChatGPT, Gemini, Copilot et Claude en fonction de vos besoins réels.</li>
+<li><strong>Repérer les possibilités :</strong> Nous cherchons des façons pratiques de mieux utiliser vos outils actuels et de combler les besoins non satisfaits.</li>
+<li><strong>Formuler des recommandations :</strong> Vous obtenez des conseils clairs sur les plateformes, les abonnements et les façons de travailler qui vous conviennent.</li>
+<li><strong>Mettre les améliorations en pratique :</strong> Si vous souhaitez un accompagnement concret, nous pouvons configurer des outils, créer des requêtes réutilisables ou passer à l’automatisation de processus et aux agents d’IA.</li>
+</ol>
+<p>La portée du travail et les coûts sont convenus avant le début de tout mandat payant.</p>
+<h2>Des conseils indépendants, sans parti pris pour une plateforme</h2>
+<p>Je travaille de façon indépendante et ne représente ni ne vends les abonnements de ChatGPT, Google, Microsoft ou Anthropic.</p>
+<p>Mes recommandations reposent sur les besoins de votre entreprise, les logiciels que vous utilisez déjà, votre budget et les tâches que vous souhaitez améliorer.</p>
+<p>Dans la mesure du possible, nous commençons avec vos abonnements actuels. Si un autre forfait, une autre plateforme ou un service supplémentaire peut être avantageux, je vous explique les raisons, les coûts et les autres possibilités avant que vous preniez une décision.</p>
+<p>Les outils d’IA ont aussi leurs limites. Leurs réponses peuvent être inexactes, et les plateformes n’offrent pas toutes les mêmes fonctionnalités, conditions de confidentialité ou restrictions liées aux abonnements. Nous tenons compte de ces éléments plutôt que de supposer que chaque outil convient à toutes les tâches.</p>
+<p>Vous demeurez responsable de vérifier les renseignements importants et de décider ce qui convient à votre entreprise.</p>
+<h2>Des conseils pratiques. Une expérience concrète.</h2>
+<p>Je suis Robert Simon, consultant indépendant en intelligence artificielle au service de l’ouest de Montréal, de Côte-Saint-Luc à Pointe-Claire, et du Grand Montréal.</p>
+<p>J’apporte plus de 25 ans d’expérience en technologie, notamment chez Bell Canada. Je combine cette expérience avec une approche pratique de l’utilisation de l’IA pour améliorer le travail quotidien des entreprises.</p>
+<p>Je travaille directement avec vous pour comprendre vos besoins, vous expliquer vos options et vous aider à tirer davantage profit des outils que vous choisissez.</p>
+<p>Que vous commenciez avec votre premier abonnement à un outil d’IA ou que vous souhaitiez mieux exploiter ceux que vous utilisez déjà, les conseils sont adaptés à votre entreprise.</p>
+<h2>Faisons travailler vos abonnements à leur plein potentiel.</h2>
+<p>Vous n’avez pas besoin de savoir quelle plateforme est la meilleure ni d’avoir déjà un plan technique.</p>
+<p>Parlez-moi des outils que vous utilisez, de ce que vous aimeriez améliorer et des difficultés que vous rencontrez. Nous verrons ce qui est pertinent pour votre entreprise.</p>
+<p data-cap="hide"><a class="btn" href="/fr/#feas-check">Commencez par une évaluation gratuite de faisabilité</a></p>
+<h2>Questions fréquentes</h2>
+<h3>Quelle plateforme convient le mieux à une petite entreprise : ChatGPT, Gemini, Copilot ou Claude?</h3>
+<p>Il n’y a pas de réponse universelle. Chaque plateforme possède ses propres fonctionnalités, forfaits et façons de s’intégrer à vos logiciels actuels. Le bon choix dépend de vos tâches, de votre budget et de vos préférences.</p>
+<h3>Pouvez-vous m’aider si je paie déjà pour ChatGPT, Gemini, Copilot ou Claude?</h3>
+<p>Absolument. En fait, tirer davantage profit de vos abonnements actuels est souvent le meilleur point de départ. Nous examinons votre utilisation et repérons des améliorations concrètes.</p>
+<h3>Dois-je avoir des abonnements payants pour utiliser efficacement l’IA?</h3>
+<p>Pas nécessairement. Les forfaits gratuits et payants offrent des fonctionnalités et des limites différentes. Nous examinons vos besoins avant de recommander une mise à niveau.</p>
+<h3>Pouvez-vous m’apprendre à utiliser ces plateformes?</h3>
+<p>Oui. Je peux vous montrer les fonctionnalités pertinentes, vous aider à créer de meilleures requêtes et consignes et vous expliquer comment appliquer ces outils à vos tâches professionnelles.</p>
+<h3>Pouvez-vous configurer des assistants personnalisés ou des outils d’IA réutilisables?</h3>
+<p>Selon la plateforme, l’abonnement et vos besoins, je peux vous aider à configurer les fonctionnalités disponibles et à créer des consignes ou des outils réutilisables. Nous confirmons les possibilités avant de commencer.</p>
+<h3>Pouvez-vous aider mon entreprise à utiliser plusieurs plateformes d’IA?</h3>
+<p>Oui. Certaines plateformes peuvent être mieux adaptées à certaines tâches. L’objectif est de choisir une combinaison pratique, sans multiplier inutilement les abonnements ni compliquer votre façon de travailler.</p>
+<h3>Mes documents professionnels et les renseignements de mes clients sont-ils en sécurité avec l’IA?</h3>
+<p>Cela dépend de la plateforme, de l’abonnement, des paramètres et du type de renseignements concernés. Nous discutons de la confidentialité, du traitement des données et des mesures de protection appropriées avant de décider quels renseignements peuvent être utilisés. Les renseignements sensibles ne devraient pas être transmis à un outil d’IA sans avoir confirmé que leur utilisation est appropriée.</p>
+<h3>Combien coûtent les services de consultation sur les plateformes d’IA?</h3>
+<p>Le coût dépend de l’aide dont vous avez besoin. Nous discutons du travail à effectuer, convenons de la portée du mandat et confirmons le prix avant le début de tout mandat payant.</p>
+<p><strong>AI With Robert pour entreprises</strong></p>
+<p>Des conseils pratiques et des solutions concrètes en IA pour les professionnels autonomes et les petites entreprises.</p>
+<p>Au service de l’ouest de Montréal, de Côte-Saint-Luc à Pointe-Claire, et du Grand Montréal, en français et en anglais.</p>
+""",
+    faq=[("Quelle plateforme convient le mieux à une petite entreprise : ChatGPT, Gemini, Copilot ou Claude?", "Il n’y a pas de réponse universelle. Chaque plateforme possède ses propres fonctionnalités, forfaits et façons de s’intégrer à vos logiciels actuels. Le bon choix dépend de vos tâches, de votre budget et de vos préférences."),
+         ("Pouvez-vous m’aider si je paie déjà pour ChatGPT, Gemini, Copilot ou Claude?", "Absolument. En fait, tirer davantage profit de vos abonnements actuels est souvent le meilleur point de départ. Nous examinons votre utilisation et repérons des améliorations concrètes."),
+         ("Dois-je avoir des abonnements payants pour utiliser efficacement l’IA?", "Pas nécessairement. Les forfaits gratuits et payants offrent des fonctionnalités et des limites différentes. Nous examinons vos besoins avant de recommander une mise à niveau."),
+         ("Pouvez-vous m’apprendre à utiliser ces plateformes?", "Oui. Je peux vous montrer les fonctionnalités pertinentes, vous aider à créer de meilleures requêtes et consignes et vous expliquer comment appliquer ces outils à vos tâches professionnelles."),
+         ("Pouvez-vous configurer des assistants personnalisés ou des outils d’IA réutilisables?", "Selon la plateforme, l’abonnement et vos besoins, je peux vous aider à configurer les fonctionnalités disponibles et à créer des consignes ou des outils réutilisables. Nous confirmons les possibilités avant de commencer."),
+         ("Pouvez-vous aider mon entreprise à utiliser plusieurs plateformes d’IA?", "Oui. Certaines plateformes peuvent être mieux adaptées à certaines tâches. L’objectif est de choisir une combinaison pratique, sans multiplier inutilement les abonnements ni compliquer votre façon de travailler."),
+         ("Mes documents professionnels et les renseignements de mes clients sont-ils en sécurité avec l’IA?", "Cela dépend de la plateforme, de l’abonnement, des paramètres et du type de renseignements concernés. Nous discutons de la confidentialité, du traitement des données et des mesures de protection appropriées avant de décider quels renseignements peuvent être utilisés. Les renseignements sensibles ne devraient pas être transmis à un outil d’IA sans avoir confirmé que leur utilisation est appropriée."),
+         ("Combien coûtent les services de consultation sur les plateformes d’IA?", "Le coût dépend de l’aide dont vous avez besoin. Nous discutons du travail à effectuer, convenons de la portée du mandat et confirmons le prix avant le début de tout mandat payant.")],
+  ),
+ },
+ {
+  "id": "automation", "kind": "service", "related": ["agents", "consulting"],
+  "en": dict(
+    slug="workflow-automation-small-business",
+    title="AI Workflow Automation for Small Businesses | Montréal",
+    desc="Simplify repetitive business tasks with practical AI workflows. Get hands-on help from an independent Montréal AI consultant.",
+    h1="Stop repeating the same administrative work every week.",
+    name="AI workflow automation for small businesses",
+    intro="Turn everyday tasks into practical AI-assisted workflows.",
+    body="""
+<p>Do you find yourself answering the same customer questions, preparing similar emails, chasing documents or updating spreadsheets over and over?</p>
+<figure style="margin:1.4rem 0"><img src="/img/svc-automation.webp" width="800" height="537" alt="" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<p>These tasks may seem small individually, but they take time away from running your business.</p>
+<p>I help independent professionals and small businesses identify repetitive work and turn it into practical, documented workflows using AI and automation.</p>
+<p>The goal isn’t to automate everything. It’s to make the right tasks easier, faster and more consistent.</p>
+<p>Let’s find the repetitive work your business could stop doing manually.</p>
+<p data-cap="hide"><a class="btn" href="/#feas-check">Start with a free feasibility check</a></p>
+<h2>What could you automate?</h2>
+<p>Most businesses have recurring tasks that follow a familiar pattern. These are often good places to start.</p>
+<h3>Customer inquiries and follow-ups</h3>
+<p>Spend less time preparing similar responses and following up manually.</p>
+<ul>
+<li>Organize incoming customer inquiries.</li>
+<li>Prepare responses using your business information.</li>
+<li>Draft follow-up messages.</li>
+<li>Help ensure requests don’t get overlooked.</li>
+</ul>
+<h3>Quotes, estimates and proposals</h3>
+<p>Reduce the repetitive work involved in preparing customer documents.</p>
+<ul>
+<li>Organize information collected during customer conversations.</li>
+<li>Turn notes into structured quote or proposal drafts.</li>
+<li>Reuse consistent templates.</li>
+<li>Prepare information for your review before sending.</li>
+</ul>
+<h3>Documents and administration</h3>
+<p>Make recurring paperwork easier to manage.</p>
+<ul>
+<li>Extract and organize information from documents.</li>
+<li>Prepare summaries and structured records.</li>
+<li>Draft routine correspondence.</li>
+<li>Organize information for recurring reports.</li>
+</ul>
+<h3>Appointments, reminders and updates</h3>
+<p>Make routine communications less time-consuming.</p>
+<ul>
+<li>Prepare appointment reminders.</li>
+<li>Draft customer status updates.</li>
+<li>Create follow-up checklists.</li>
+<li>Organize information needed for regular communications.</li>
+</ul>
+<p>The right solution depends on your existing tools, the task itself and how much human review is required.</p>
+<h2>From repetitive task to reusable workflow</h2>
+<p>I don’t start by recommending software. I start by understanding how you currently work.</p>
+[[FLOW]]
+<h3>1. Understand the task</h3>
+<p>We look at a recurring activity, how you handle it today, where the time goes and what makes it frustrating.</p>
+<h3>2. Identify the opportunity</h3>
+<p>I assess whether AI, automation or a simpler improvement is the right answer. Sometimes the best solution doesn’t require AI at all.</p>
+<h3>3. Build the workflow</h3>
+<p>I configure a practical solution using suitable tools, starting with the subscriptions and software you already have wherever possible.</p>
+<h3>4. Test it together</h3>
+<p>We work through realistic examples, check the results and make adjustments. You remain involved in decisions that require your judgment or approval.</p>
+<h3>5. Document and hand it over</h3>
+<p>You receive a clear explanation of how the workflow operates, how to use it and what to do when something needs attention.</p>
+<h2>What you receive</h2>
+<p>Every engagement is scoped around the task we’re trying to improve.</p>
+<p>Depending on the project, deliverables can include:</p>
+<ul>
+<li>An assessment of the existing process.</li>
+<li>A configured AI-assisted workflow or automation.</li>
+<li>Reusable prompts, templates or instructions.</li>
+<li>Human review and approval steps where appropriate.</li>
+<li>Testing using representative examples.</li>
+<li>Documentation and a practical walkthrough.</li>
+</ul>
+<p>The result should be something you can actually use, not just a demonstration.</p>
+<h2>Start with the tools you already have</h2>
+<p>You may already have access to useful AI capabilities through subscriptions such as ChatGPT, Gemini, Microsoft Copilot or Claude.</p>
+<p>Where practical, I look for ways to get more value from what you’re already paying for before recommending additional software.</p>
+<p>Some workflows can be built with existing subscriptions. Others may require additional tools, integrations or paid services. I’ll explain those requirements and any associated costs before we proceed.</p>
+<p>I work independently and am not tied to a particular AI platform.</p>
+<h2>Practical, responsible automation</h2>
+<p>Automation should make work easier without creating unnecessary risks.</p>
+<p>Depending on the workflow, we can incorporate:</p>
+<ul>
+<li>Human review before important messages are sent.</li>
+<li>Approval before information is changed or shared.</li>
+<li>Appropriate access permissions.</li>
+<li>Clear handling of errors and exceptions.</li>
+<li>Privacy-conscious treatment of business and customer information.</li>
+</ul>
+<p>AI outputs can be inaccurate. Important information should be checked, particularly when it affects customers, finances or business decisions.</p>
+<h2>A practical example</h2>
+<p>Imagine a small property management business receiving similar maintenance requests every day.</p>
+<p>Today, someone reads each email, identifies the property and issue, copies information into a spreadsheet and prepares a response.</p>
+<p>A suitable workflow could help organize the incoming information, identify missing details, prepare a draft response and create a structured record for review.</p>
+<p>The property manager still decides what happens next. The repetitive preparation work becomes easier to manage.</p>
+<p>That’s the kind of practical improvement worth exploring.</p>
+<h2>Let’s identify a task worth improving.</h2>
+<p>You don’t need a detailed technical plan or a big AI project to get started.</p>
+<p>Tell me about one task that takes up too much of your time. We’ll look at how you handle it today, whether it can be improved and what a practical solution might involve.</p>
+<p>We’ll agree on the scope and cost before any implementation begins.</p>
+<p><strong>AI With Robert for Business</strong></p>
+<p>Practical AI advice and hands-on solutions for independent professionals and small businesses.</p>
+<p>Serving Montréal’s West End, from Côte-Saint-Luc to Pointe-Claire, and Greater Montréal in English and French.</p>
+<p data-cap="hide"><a class="btn" href="/#feas-check">Start with a free feasibility check</a></p>
+<h2>Frequently asked questions</h2>
+<h3>Do I need technical knowledge to use an automated workflow?</h3>
+<p>No. The solution should be designed around the way you work. I’ll explain how to use it and provide documentation so you aren’t left figuring things out on your own.</p>
+<h3>Do I need to buy additional AI software?</h3>
+<p>Not necessarily. I first look at the tools and subscriptions you already use. If additional software is needed, I’ll explain why and identify any associated costs before proceeding.</p>
+<h3>Can you automate an entire business process?</h3>
+<p>Some processes can be automated extensively, while others need people involved at important decision points. We’ll determine what is appropriate for your particular task.</p>
+<h3>Will AI send messages or make decisions without my approval?</h3>
+<p>Not unless that is specifically agreed upon and appropriate for the workflow. Human review and approval can be built into the process.</p>
+<h3>How much does workflow automation cost?</h3>
+<p>It depends on the task, complexity, tools and amount of setup required. We agree on the scope and price before work begins.</p>
+<h3>Can you work with my existing software?</h3>
+<p>Often, yes. We’ll review the tools you currently use and determine what can connect or work together. Some integrations may have technical or subscription limitations.</p>
+<h3>What happens after the workflow is built?</h3>
+<p>I’ll walk you through how it works and provide documentation. Any ongoing maintenance or additional work can be discussed separately.</p>
+""",
+    faq=[("Do I need technical knowledge to use an automated workflow?", "No. The solution should be designed around the way you work. I’ll explain how to use it and provide documentation so you aren’t left figuring things out on your own."),
+         ("Do I need to buy additional AI software?", "Not necessarily. I first look at the tools and subscriptions you already use. If additional software is needed, I’ll explain why and identify any associated costs before proceeding."),
+         ("Can you automate an entire business process?", "Some processes can be automated extensively, while others need people involved at important decision points. We’ll determine what is appropriate for your particular task."),
+         ("Will AI send messages or make decisions without my approval?", "Not unless that is specifically agreed upon and appropriate for the workflow. Human review and approval can be built into the process."),
+         ("How much does workflow automation cost?", "It depends on the task, complexity, tools and amount of setup required. We agree on the scope and price before work begins."),
+         ("Can you work with my existing software?", "Often, yes. We’ll review the tools you currently use and determine what can connect or work together. Some integrations may have technical or subscription limitations."),
+         ("What happens after the workflow is built?", "I’ll walk you through how it works and provide documentation. Any ongoing maintenance or additional work can be discussed separately.")],
+  ),
+  "fr": dict(
+    slug="automatisation-flux-de-travail-ia",
+    title="Automatisation des tâches avec l’IA | Petites entreprises",
+    desc="Simplifiez vos tâches répétitives grâce à l’IA. Profitez d’un accompagnement pratique en automatisation pour votre petite entreprise.",
+    h1="Arrêtez de refaire les mêmes tâches administratives chaque semaine.",
+    name="Automatisation des flux de travail par l’IA",
+    intro="Transformez vos tâches répétitives en processus pratiques avec l’aide de l’IA.",
+    body="""
+<p>Vous répondez souvent aux mêmes questions de clients? Vous préparez des courriels semblables, faites des suivis, rassemblez des documents ou mettez à jour des feuilles de calcul encore et encore?</p>
+<figure style="margin:1.4rem 0"><img src="/img/svc-automation.webp" width="800" height="537" alt="" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<p>Ces petites tâches peuvent finir par prendre beaucoup de temps, au détriment des activités importantes de votre entreprise.</p>
+<p>J’aide les professionnels autonomes et les petites entreprises à repérer les tâches répétitives et à les transformer en processus pratiques et documentés, avec l’aide de l’IA et de l’automatisation.</p>
+<p>Le but n’est pas de tout automatiser. C’est de simplifier les bonnes tâches et de rendre le travail plus efficace et plus constant.</p>

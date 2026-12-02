@@ -1,0 +1,195 @@
+[scripts/pages_data.py lines 1329-1522; generated piece, edit scripts/pages_data.py itself]
+
+ {
+  "id": "law25", "kind": "article", "published": "2026-11-28", "related": ["training", "subs", "clinics", "offices", "realestate", "montreal"],
+  "en": dict(
+    slug="what-not-to-paste-into-ai-quebec-law-25",
+    title="What Not to Paste into AI: A Quebec Small-Business Guide to Law 25",
+    desc="A plain-language guide for Quebec small businesses: what staff should and should not paste into ChatGPT, Gemini or Copilot, and four habits that respect Law 25.",
+    h1="What not to paste into AI: a Quebec small-business guide to Law 25",
+    intro="Quebec's private-sector privacy law, known as Law 25, applies to businesses of any size that collect, use or keep personal information. Staff using ChatGPT, Gemini or Copilot touch that information every day. This is general guidance, not legal advice.",
+    body="""
+[[GLANCE]]
+<p><a href="/downloads/law-25-overview-en.pdf"><strong>Download the one-page overview (PDF)</strong></a>: Law 25 in plain words, for small businesses. Également disponible en français.</p>
+<h2>Why this matters for AI tools</h2>
+<p>Personal information is anything that identifies a real person, such as a client, a patient, a supplier contact or an employee. When someone pastes an email, a spreadsheet or a file note into an AI assistant, that information leaves your computer and goes to a service that may store or process it, sometimes outside Quebec.</p>
+[[FLOW]]
+<h2>Better choices</h2>
+<ul>
+<li>Your own price list, service descriptions and policies</li>
+<li>Generic templates and public information</li>
+<li>Fictional examples and blank templates you build yourself, with no real client, patient or employee details</li>
+</ul>
+<h2>Stop and think first</h2>
+<ul>
+<li>Names with contact details, addresses or account numbers of clients or patients, and any real personal information, even with names removed</li>
+<li>Health, financial or other sensitive details about a person</li>
+<li>Employee files, performance notes and HR matters</li>
+<li>Material covered by a confidentiality agreement</li>
+<li>Passwords and access codes: never</li>
+</ul>
+<h2>Four habits that help</h2>
+<ol>
+<li><strong>Write a one-page rule.</strong> Say what staff may and may not enter into an AI tool, in plain words, and share it.</li>
+<li><strong>Use fictional examples or blank templates.</strong> Do not paste real client, patient or employee information, even with names replaced. Initials, &ldquo;Client A&rdquo; and removed names do not make it anonymous, because dates, amounts and small details can still identify someone.</li>
+<li><strong>Check the plan's privacy settings.</strong> Look at whether chats can be used to improve the service, and whether a business plan offers more control than a personal account.</li>
+<li><strong>Know who is responsible.</strong> Law 25 expects every business to have someone accountable for protecting personal information. In a small business that is often the owner.</li>
+</ol>
+<h2>When it gets more serious</h2>
+<p>If a tool would handle personal information about clients or employees, and especially if it is stored outside Quebec, the law may require a privacy impact assessment first. That is a question for a qualified advisor or lawyer. The Commission d'accès à l'information and organizations such as CFIB publish guidance for small businesses.</p>
+[[PROMPT]]
+<h2>How I can help</h2>
+<p>I help small teams turn these habits into a short written rule and test it on fictional examples of their everyday tasks, so people know what they may paste and what they must keep out. I do not give legal advice and I do not certify compliance.</p>
+<h2>Frequently asked questions</h2>
+<h3>Can employees paste client information into ChatGPT in Quebec?</h3>
+<p>As a safe practice, employees should not paste real client information into general AI tools. Law 25 covers personal information about identifiable people, so keep real client, patient, employee and other confidential information out of general AI tools. Use fictional examples or blank templates instead. Removing names, replacing them with initials or using labels such as “Client A” does not make real information anonymous. If you are unsure about a specific situation, ask a qualified advisor. This is general guidance, not legal advice.</p>
+<h3>Does Law 25 apply to small businesses?</h3>
+<p>Yes. The law applies to private-sector enterprises in Québec that collect, hold, use or communicate personal information. There is no general exemption for small businesses, and sole proprietorships can be covered.</p>
+""",
+    faq=[("Can employees paste client information into ChatGPT in Quebec?", "As a safe practice, employees should not paste real client information into general AI tools. Law 25 covers personal information about identifiable people, so keep real client, patient, employee and other confidential information out of general AI tools. Use fictional examples or blank templates instead. Removing names, replacing them with initials or using labels such as “Client A” does not make real information anonymous. If you are unsure about a specific situation, ask a qualified advisor. This is general guidance, not legal advice."),
+         ("Does Law 25 apply to small businesses?", "Yes. The law applies to private-sector enterprises in Québec that collect, hold, use or communicate personal information. There is no general exemption for small businesses, and sole proprietorships can be covered.")],
+  ),
+  "fr": dict(
+    slug="quoi-ne-pas-coller-dans-ia-loi-25-quebec",
+    title="Quoi ne pas coller dans l’IA : guide de la Loi 25 pour les petites entreprises du Québec",
+    desc="Guide simple pour les petites entreprises du Québec : ce qu’on peut ou non coller dans ChatGPT, Gemini ou Copilot, et quatre habitudes qui respectent la Loi 25.",
+    h1="Quoi ne pas coller dans l’IA : guide de la Loi 25 pour les petites entreprises",
+    intro="La loi québécoise sur la protection des renseignements personnels dans le secteur privé, la Loi 25, s’applique aux entreprises de toute taille qui recueillent, utilisent ou conservent des renseignements personnels. Le personnel qui utilise ChatGPT, Gemini ou Copilot en manipule tous les jours. Il s’agit d’information générale, et non de conseils juridiques.",
+    body="""
+[[GLANCE]]
+<p><a href="/downloads/law-25-apercu-fr.pdf"><strong>Télécharger l’aperçu d’une page (PDF)</strong></a> : la Loi 25 en mots simples, pour les petites entreprises. Also available in English.</p>
+<h2>Pourquoi c’est important avec les outils d’IA</h2>
+<p>Un renseignement personnel est tout ce qui permet d’identifier une personne réelle : un client, un patient, un contact chez un fournisseur ou un employé. Quand quelqu’un colle un courriel, un tableau ou une note de dossier dans un assistant d’IA, cette information quitte votre ordinateur pour un service qui peut la conserver ou la traiter, parfois à l’extérieur du Québec.</p>
+[[FLOW]]
+<h2>Options à privilégier</h2>
+<ul>
+<li>Votre propre liste de prix, vos descriptions de services et vos politiques</li>
+<li>Des modèles génériques et de l’information publique</li>
+<li>Des exemples fictifs et des modèles vierges que vous créez vous-même, sans aucun renseignement réel sur un client, un patient ou un employé</li>
+</ul>
+<h2>Arrêtez-vous d’abord</h2>
+<ul>
+<li>Noms avec coordonnées, adresses ou numéros de compte de clients ou de patients, et tout renseignement personnel réel, même sans les noms</li>
+<li>Renseignements de santé, financiers ou autres renseignements sensibles sur une personne</li>
+<li>Dossiers d’employés, notes de rendement et questions de ressources humaines</li>
+<li>Documents couverts par une entente de confidentialité</li>
+<li>Mots de passe et codes d’accès : jamais</li>
+</ul>
+<h2>Quatre habitudes utiles</h2>
+<ol>
+<li><strong>Rédigez une règle d’une page.</strong> Dites en mots simples ce que le personnel peut et ne peut pas saisir dans un outil d’IA, puis diffusez-la.</li>
+<li><strong>Utilisez des exemples fictifs ou des modèles vierges.</strong> Ne collez pas de vrais renseignements sur des clients, des patients ou des employés, même si les noms sont remplacés. Les initiales, « Client A » et les noms retirés ne rendent pas l’information anonyme, car les dates, les montants et de petits détails peuvent encore identifier une personne.</li>
+<li><strong>Vérifiez les paramètres de confidentialité du forfait.</strong> Regardez si les conversations peuvent servir à améliorer le service, et si un forfait d’entreprise offre plus de contrôle qu’un compte personnel.</li>
+<li><strong>Sachez qui est responsable.</strong> La Loi 25 s’attend à ce que chaque entreprise ait une personne responsable de la protection des renseignements personnels. Dans une petite entreprise, c’est souvent le propriétaire.</li>
+</ol>
+<h2>Quand cela devient plus sérieux</h2>
+<p>Si un outil traite des renseignements personnels sur des clients ou des employés, et surtout s’ils sont conservés à l’extérieur du Québec, la loi peut exiger d’abord une évaluation des facteurs relatifs à la vie privée. C’est une question pour un conseiller qualifié ou un avocat. La Commission d’accès à l’information et des organismes comme la FCEI publient des guides pour les petites entreprises.</p>
+[[PROMPT]]
+<h2>Comment je peux vous aider</h2>
+<p>J’aide les petites équipes à transformer ces habitudes en une courte règle écrite et à la mettre à l’essai sur des exemples fictifs de leurs tâches courantes, pour que chacun sache ce qu’il peut coller et ce qu’il doit garder à l’écart. Je ne donne pas de conseils juridiques et je ne certifie aucune conformité.</p>
+<h2>Questions fréquentes</h2>
+<h3>Les employés peuvent-ils coller des renseignements de clients dans ChatGPT au Québec?</h3>
+<p>Par mesure de prudence, les employés ne devraient pas coller de vrais renseignements sur des clients dans des outils d’IA généralistes. La Loi 25 vise les renseignements personnels sur des personnes identifiables; gardez donc les vrais renseignements sur les clients, les patients, les employés et tout autre renseignement confidentiel hors des outils d’IA généralistes. Utilisez plutôt des exemples fictifs ou des modèles vierges. Retirer les noms, les remplacer par des initiales ou utiliser des étiquettes comme «\u00a0Client A\u00a0» ne rend pas l’information anonyme. En cas de doute sur une situation précise, consultez un conseiller qualifié. Il s’agit d’information générale, et non de conseils juridiques.</p>
+<h3>La Loi 25 s’applique-t-elle aux petites entreprises?</h3>
+<p>Oui. La loi s’applique aux entreprises du secteur privé au Québec qui recueillent, détiennent, utilisent ou communiquent des renseignements personnels. Il n’y a pas d’exemption générale pour les petites entreprises, et les entreprises individuelles peuvent être visées.</p>
+""",
+    faq=[("Les employés peuvent-ils coller des renseignements de clients dans ChatGPT au Québec?", "Par mesure de prudence, les employés ne devraient pas coller de vrais renseignements sur des clients dans des outils d’IA généralistes. La Loi 25 vise les renseignements personnels sur des personnes identifiables; gardez donc les vrais renseignements sur les clients, les patients, les employés et tout autre renseignement confidentiel hors des outils d’IA généralistes. Utilisez plutôt des exemples fictifs ou des modèles vierges. Retirer les noms, les remplacer par des initiales ou utiliser des étiquettes comme «\u00a0Client A\u00a0» ne rend pas l’information anonyme. En cas de doute sur une situation précise, consultez un conseiller qualifié. Il s’agit d’information générale, et non de conseils juridiques."),
+         ("La Loi 25 s’applique-t-elle aux petites entreprises?", "Oui. La loi s’applique aux entreprises du secteur privé au Québec qui recueillent, détiennent, utilisent ou communiquent des renseignements personnels. Il n’y a pas d’exemption générale pour les petites entreprises, et les entreprises individuelles peuvent être visées.")],
+  ),
+ },
+ {
+  "id": "clinics", "kind": "article", "published": "2026-11-28", "related": ["law25", "training", "subs", "montreal"],
+  "en": dict(
+    slug="ai-for-dental-physio-and-wellness-clinics-montreal",
+    title="AI for Montréal Clinics: Dental, Physio and Wellness Offices",
+    desc="Practical AI uses for Montréal clinics, from front-desk writing to bilingual messages, with guidance on patient privacy and staff review.",
+    h1="AI for small Montréal clinics: dental, physio, optometry and wellness",
+    intro="A small clinic is often run by a few people who answer the phone, confirm appointments, chase insurance paperwork and still look after patients. This guide shows where an affordable AI plan can take some of that writing off the front desk, and where patient information must stay out. It is general guidance, not legal advice. Business AI pricing varies by provider, billing period, included features and whether an existing business subscription or minimum number of seats is required. Check the provider’s current terms and the total cost before choosing a plan.",
+    body="""
+<p><strong>Short answer:</strong> A small clinic can use an affordable AI plan to draft repetitive, non-clinical front-desk writing, such as appointment reminders, new-patient information sheets, closure notices and replies to common questions. Staff review every message, and patient information stays out of general AI tools.</p>
+[[GLANCE]]
+<figure style="margin:1.4rem 0"><img src="/img/guide-clinics.webp" width="800" height="537" alt="" loading="lazy" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<h2>Who this is for</h2>
+<p>This guide is for independent dental, physiotherapy, optometry and wellness clinics with up to 20 people, including clinic owners, administrators and front-desk staff. It focuses on everyday administrative and communication tasks, not clinical decisions or patient care. The guidance applies to clinics across Montréal and Greater Montréal.</p>
+<p>AI With Robert for Business is an independent Montréal practice helping independent professionals and small businesses of up to 20 people get more value from affordable AI subscriptions. Its primary service area is Montréal’s West End, including Côte-Saint-Luc, Hampstead, Westmount, Montréal-Ouest and communities west to Pointe-Claire, with services also available across Greater Montréal.</p>
+<h2>Where the time goes</h2>
+<p>Most of a clinic's AI-friendly work is not clinical. It is repeated writing: reminders, recall messages, preparation instructions, replies to the same ten questions and notices when the clinic is closed. A clinician still makes every clinical decision, and a person still reads every message before it goes out.</p>
+[[FLOW]]
+<h2>Four illustrations</h2>
+<p>These are labelled illustrations of what a low-cost plan can do, not results from clients.</p>
+<ul>
+<li><strong>Recall and reminder messages.</strong> You give the AI your own approved wording once. It produces the same message in English and French, in a warm and plain tone, ready for you to copy into your booking system.</li>
+<li><strong>A &ldquo;what to expect&rdquo; sheet for new patients.</strong> You paste your own notes on what to bring, how long a first visit takes, parking and access. It turns them into a one-page sheet in both languages that you can print or send.</li>
+<li><strong>Holiday and closure notices.</strong> Winter hours, statutory holidays and community holidays that change your schedule: one short notice, in two languages, in a few minutes.</li>
+<li><strong>Draft replies to common questions.</strong> You keep a short document with your hours, services, what insurers usually ask for and your cancellation policy. The AI drafts replies from that document only, and your staff check each one.</li>
+</ul>
+<h2>What to keep out</h2>
+<p>Real patient information, whether or not a name is attached, including health details, charts, test results and anything about a diagnosis, should not be pasted into a general AI tool. When you need an example, use a fictional one, such as an invented &ldquo;Patient A&rdquo;, or a blank template. &ldquo;Patient A&rdquo; is never a stand-in for a real patient. Your professional order may also have its own rules about patient records and communication, so check them. Our <a href="/articles/what-not-to-paste-into-ai-quebec-law-25/">Law 25 guide</a> explains the habits in plain words.</p>
+<p>Replacing a name with “Patient A” is not anonymization. Dates, treatments and small details can still identify someone, so keep patient information out of general AI tools, with or without a name. Use a business plan rather than a free personal account, and check its data-retention, privacy and model-training settings. A business plan does not automatically make it appropriate to enter patient information. Ask your professional order or a qualified advisor before using any patient information with an AI tool.</p>
+[[KEEP]]
+[[PROMPT]]
+<h2>Start with one task</h2>
+<p>Pick the message your front desk writes most often. Write it down once, test it for a week and see whether it really saves time. If it does, add a second task. If you are not sure where to start, the free feasibility check tells you whether a task is worth doing and which plan fits.</p>
+<p>If you want help beyond a first test, <a href="/services/ai-consulting-small-business-montreal/">AI consulting for small businesses</a> can help you identify useful opportunities, <a href="/services/chatgpt-gemini-copilot-consulting/">ChatGPT, Gemini and Copilot consulting</a> can help you choose and configure a plan, <a href="/services/workflow-automation-small-business/">workflow automation</a> can turn a task that works into a documented, reusable workflow, and <a href="/services/practical-ai-staff-training/">practical AI staff training</a> can help your team use AI more confidently.</p>
+<p>You may also find our guides useful: <a href="/articles/ai-for-accountants-notaries-and-professional-offices-montreal/">AI for accountants, notaries and professional offices</a> and <a href="/articles/ai-for-real-estate-brokers-and-condo-managers-montreal/">AI for real estate brokers and condo managers</a>.</p>
+<h2>Frequently asked questions</h2>
+<h3>Can a clinic use AI without putting patient information in it?</h3>
+<p>Yes. Reminders, new-patient sheets, closure notices and replies to general questions can all be written from your own wording and policies, with no real patient information. Staff should read every message before it is sent.</p>
+<h3>Does this need to connect to my booking software?</h3>
+<p>No. A low-cost plan works on text you paste in and copy out. Connecting to booking or billing software is a separate question and usually costs more, so test the simple version first.</p>
+<h3>What can the front desk of a small clinic use AI for?</h3>
+<p>Repeated writing: appointment reminders, recall messages, new-patient information sheets, closure notices and drafts of replies to common questions, all in English and French. Clinical decisions and anything involving patient details stay with your staff.</p>
+<h3>How much does it cost to try AI in a small clinic?</h3>
+<p>Business AI pricing varies by provider, billing period, included features and whether an existing business subscription or minimum number of seats is required. Check the provider’s current terms and the total cost before choosing a plan. Start with one task and one plan, and keep it only if it saves your team time.</p>
+""",
+    faq=[("Can a clinic use AI without putting patient information in it?", "Yes. Reminders, new-patient sheets, closure notices and replies to general questions can all be written from your own wording and policies, with no real patient information. Staff should read every message before it is sent."),
+         ("Does this need to connect to my booking software?", "No. A low-cost plan works on text you paste in and copy out. Connecting to booking or billing software is a separate question and usually costs more, so test the simple version first."),
+         ("What can the front desk of a small clinic use AI for?", "Repeated writing: appointment reminders, recall messages, new-patient information sheets, closure notices and drafts of replies to common questions, all in English and French. Clinical decisions and anything involving patient details stay with your staff."),
+         ("How much does it cost to try AI in a small clinic?", "Business AI pricing varies by provider, billing period, included features and whether an existing business subscription or minimum number of seats is required. Check the provider’s current terms and the total cost before choosing a plan. Start with one task and one plan, and keep it only if it saves your team time.")],
+  ),
+  "fr": dict(
+    slug="ia-pour-cliniques-dentaires-physio-et-bien-etre-montreal",
+    title="L’IA pour les cliniques de Montréal : dentisterie, physio, bien-être",
+    desc="Des usages pratiques de l’IA pour les cliniques de Montréal, avec des conseils sur la confidentialité des patients et la révision des messages.",
+    h1="L’IA pour les petites cliniques de Montréal : dentisterie, physio, optométrie et bien-être",
+    intro="Une petite clinique est souvent tenue par quelques personnes qui répondent au téléphone, confirment les rendez-vous, courent après les formulaires d’assurance et soignent encore les patients. Ce guide montre où un forfait d’IA abordable peut retirer une partie de cette rédaction du comptoir d’accueil, et où les renseignements des patients doivent rester dehors. Il s’agit d’information générale, et non de conseils juridiques. Le prix des forfaits d’IA pour entreprises varie selon le fournisseur, la période de facturation, les fonctionnalités incluses et la nécessité de détenir déjà un abonnement professionnel ou de prendre un nombre minimal de licences. Vérifiez les conditions en vigueur et le coût total avant de choisir un forfait.",
+    body="""
+<p><strong>En bref :</strong> Une petite clinique peut utiliser un forfait d’IA abordable pour préparer les textes répétitifs et non cliniques de l’accueil, comme les rappels de rendez-vous, les fiches pour les nouveaux patients, les avis de fermeture et les réponses aux questions courantes. Le personnel relit chaque message et les renseignements sur les patients restent à l’écart des outils d’IA généralistes.</p>
+[[GLANCE]]
+<figure style="margin:1.4rem 0"><img src="/img/guide-clinics.webp" width="800" height="537" alt="" loading="lazy" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<h2>À qui s’adresse ce guide</h2>
+<p>Ce guide s’adresse aux cliniques indépendantes de dentisterie, de physiothérapie, d’optométrie et de bien-être qui comptent jusqu’à 20 personnes, notamment aux propriétaires, aux gestionnaires et au personnel d’accueil. Il porte sur les tâches administratives et les communications courantes, et non sur les décisions cliniques ou les soins aux patients. Ces repères s’appliquent aux cliniques de Montréal et du Grand Montréal.</p>
+<p>AI With Robert pour entreprises est une pratique indépendante de Montréal qui aide les professionnels autonomes et les petites entreprises de 20 personnes ou moins à tirer davantage de valeur des forfaits d’IA abordables. Son territoire de service principal couvre l’ouest de Montréal, notamment Côte-Saint-Luc, Hampstead, Westmount, Montréal-Ouest et les municipalités jusqu’à Pointe-Claire. Des services sont également offerts dans le Grand Montréal.</p>
+<h2>Où va le temps</h2>
+<p>La plus grande partie du travail d’une clinique qui se prête à l’IA n’est pas clinique. C’est de la rédaction répétée : rappels, messages de relance, consignes de préparation, réponses aux mêmes dix questions et avis de fermeture. Un clinicien prend toujours chaque décision clinique, et une personne relit toujours chaque message avant l’envoi.</p>
+[[FLOW]]
+<h2>Quatre illustrations</h2>
+<p>Ce sont des illustrations de ce qu’un forfait abordable peut faire, et non des résultats de clients.</p>
+<ul>
+<li><strong>Messages de rappel et de relance.</strong> Vous donnez une fois à l’IA votre texte approuvé. Elle produit le même message en français et en anglais, sur un ton chaleureux et simple, prêt à copier dans votre système de rendez-vous.</li>
+<li><strong>Une fiche « à quoi s’attendre » pour les nouveaux patients.</strong> Vous collez vos propres notes sur quoi apporter, la durée d’une première visite, le stationnement et l’accès. L’IA en fait une fiche d’une page dans les deux langues, à imprimer ou à envoyer.</li>
+<li><strong>Avis de congés et de fermeture.</strong> Horaire d’hiver, jours fériés et congés communautaires qui changent votre horaire : un court avis, dans deux langues, en quelques minutes.</li>
+<li><strong>Brouillons de réponses aux questions courantes.</strong> Vous gardez un court document avec vos heures, vos services, ce que les assureurs demandent d’habitude et votre politique d’annulation. L’IA rédige des réponses à partir de ce seul document, et votre personnel vérifie chacune d’elles.</li>
+</ul>
+<h2>Ce qu’il faut garder à l’écart</h2>
+<p>Les renseignements réels sur les patients, avec ou sans nom, notamment les détails de santé, les dossiers, les résultats d’examens et tout ce qui touche un diagnostic, ne devraient pas être collés dans un outil d’IA général. Lorsqu’il vous faut un exemple, utilisez un exemple fictif, comme un « Patient A » inventé, ou un modèle vierge. « Patient A » ne remplace jamais un vrai patient. Votre ordre professionnel peut aussi avoir ses propres règles sur les dossiers et les communications avec les patients; vérifiez-les. Notre <a href="/fr/articles/quoi-ne-pas-coller-dans-ia-loi-25-quebec/">guide de la Loi 25</a> explique ces habitudes en mots simples.</p>
+<p>Remplacer un nom par « Patient A » ne constitue pas une anonymisation. Les dates, les soins et de petits détails peuvent encore permettre d’identifier une personne. Gardez donc les renseignements sur les patients à l’écart des outils d’IA généralistes, avec ou sans nom. Préférez un forfait d’entreprise à un compte personnel gratuit et vérifiez ses paramètres de conservation des données, de confidentialité et d’entraînement des modèles. Un forfait d’entreprise ne rend pas automatiquement appropriée l’utilisation de renseignements sur les patients. Consultez votre ordre professionnel ou un conseiller qualifié avant d’utiliser des renseignements sur un patient avec un outil d’IA.</p>
+[[KEEP]]
+[[PROMPT]]
+<h2>Commencez par une seule tâche</h2>
+<p>Choisissez le message que votre accueil écrit le plus souvent. Rédigez-le une fois, mettez-le à l’essai pendant une semaine et voyez s’il fait vraiment gagner du temps. Si oui, ajoutez une deuxième tâche. Si vous ne savez pas par où commencer, l’évaluation gratuite de faisabilité vous dit si une tâche en vaut la peine et quel forfait convient.</p>
+<p>Si vous souhaitez aller plus loin après un premier essai, le <a href="/fr/services/conseil-ia-petite-entreprise-montreal/">conseil en IA pour petites entreprises</a> vous aide à repérer les possibilités intéressantes, le <a href="/fr/services/conseil-chatgpt-gemini-copilot/">conseil sur ChatGPT, Gemini et Copilot</a> vous aide à choisir et à configurer un forfait, l’<a href="/fr/services/automatisation-flux-de-travail-ia/">automatisation de flux de travail</a> transforme une tâche qui fonctionne en un processus documenté et réutilisable, et la <a href="/fr/services/formation-pratique-ia-employes/">formation pratique en IA</a> aide votre équipe à utiliser l’IA avec plus d’assurance.</p>
+<p>Vous pouvez également consulter nos guides sur <a href="/fr/articles/ia-pour-comptables-notaires-et-bureaux-professionnels-montreal/">l’IA pour les comptables, notaires et bureaux professionnels</a> et <a href="/fr/articles/ia-pour-courtiers-immobiliers-et-gestionnaires-de-condos-montreal/">l’IA pour les courtiers immobiliers et gestionnaires de copropriétés</a>.</p>
+<h2>Questions fréquentes</h2>
+<h3>Une clinique peut-elle utiliser l’IA sans y mettre de renseignements sur les patients?</h3>
+<p>Oui. Les rappels, les fiches pour nouveaux patients, les avis de fermeture et les réponses aux questions générales peuvent tous être rédigés à partir de vos propres textes et politiques, sans renseignements réels sur des patients. Le personnel doit relire chaque message avant l’envoi.</p>
+<h3>Faut-il la relier à mon logiciel de rendez-vous?</h3>
+<p>Non. Un forfait abordable travaille sur du texte que vous collez et que vous copiez ensuite. Relier un logiciel de rendez-vous ou de facturation est une autre question, et cela coûte généralement plus cher; essayez d’abord la version simple.</p>
+<h3>À quoi le comptoir d’accueil d’une petite clinique peut-il servir l’IA?</h3>
+<p>À la rédaction répétée : rappels de rendez-vous, messages de relance, fiches d’information pour nouveaux patients, avis de fermeture et brouillons de réponses aux questions courantes, en français et en anglais. Les décisions cliniques et tout ce qui touche les détails des patients restent entre les mains de votre personnel.</p>
+<h3>Combien coûte un essai de l’IA dans une petite clinique?</h3>
+<p>Le prix des forfaits d’IA pour entreprises varie selon le fournisseur, la période de facturation, les fonctionnalités incluses et la nécessité de détenir déjà un abonnement professionnel ou de prendre un nombre minimal de licences. Vérifiez les conditions en vigueur et le coût total avant de choisir un forfait. Commencez par une tâche et un forfait, et ne le gardez que s’il fait gagner du temps à votre équipe.</p>
+""",
+    faq=[("Une clinique peut-elle utiliser l’IA sans y mettre de renseignements sur les patients?", "Oui. Les rappels, les fiches pour nouveaux patients, les avis de fermeture et les réponses aux questions générales peuvent tous être rédigés à partir de vos propres textes et politiques, sans renseignements réels sur des patients. Le personnel doit relire chaque message avant l’envoi."),
+         ("Faut-il la relier à mon logiciel de rendez-vous?", "Non. Un forfait abordable travaille sur du texte que vous collez et que vous copiez ensuite. Relier un logiciel de rendez-vous ou de facturation est une autre question, et cela coûte généralement plus cher; essayez d’abord la version simple."),
+         ("À quoi le comptoir d’accueil d’une petite clinique peut-il servir l’IA?", "À la rédaction répétée : rappels de rendez-vous, messages de relance, fiches d’information pour nouveaux patients, avis de fermeture et brouillons de réponses aux questions courantes, en français et en anglais. Les décisions cliniques et tout ce qui touche les détails des patients restent entre les mains de votre personnel."),

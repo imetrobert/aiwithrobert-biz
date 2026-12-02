@@ -1,0 +1,451 @@
+[index.html lines 1-450; generated piece, edit index.html itself]
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="msvalidate.01" content="F7A2F04174BD565C88FAC5E922E0963D" />
+    <meta name="theme-color" content="#11304c">
+
+    <!-- Favicon — generated from logo.PNG by scripts/build_favicons.py -->
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="manifest" href="manifest.json">
+
+    <!-- Google tag (gtag.js) — same GA4 property as the seniors site; filter by hostname in GA4 -->
+    <script>try{var q=location.search;if(/[?&]countme=1/.test(q)||(!/[?&]countme=0/.test(q)&&localStorage.getItem("hits-off")==="1"))window["ga-disable-G-DM4EY880K2"]=true}catch(e){}</script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DM4EY880K2"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-DM4EY880K2', { site: 'business' });
+    </script>
+    <title>AI With Robert for Business — Small Business AI, Montréal</title>
+    <meta name="description" content="Practical AI for independent professionals and small businesses in Montréal, with documented workflows. Start with a free feasibility check.">
+    <meta name="keywords" content="AI consulting for small businesses, AI automation for small business Montreal, AI workflow automation, business AI implementation, ChatGPT for small business, Gemini for small business, Microsoft Copilot for small business, AI productivity consulting, AI training for businesses Montreal, Law 25 AI">
+    <meta name="author" content="Robert Simon - AI With Robert">
+    <link rel="canonical" href="https://biz.aiwithrobert.com/">
+    <link rel="alternate" hreflang="en" href="https://biz.aiwithrobert.com/">
+    <link rel="alternate" hreflang="fr" href="https://biz.aiwithrobert.com/fr/">
+    <link rel="alternate" hreflang="x-default" href="https://biz.aiwithrobert.com/">
+    <link rel="alternate" type="text/plain" title="llms.txt" href="https://biz.aiwithrobert.com/llms.txt">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://biz.aiwithrobert.com/">
+    <meta property="og:title" content="AI With Robert for Business — Make AI Earn Its Keep">
+    <meta property="og:description" content="AI consulting and workflow automation for independent professionals and small businesses in Montréal. Documented workflows built around your work. Start with a free feasibility check.">
+    <meta property="og:image" content="https://biz.aiwithrobert.com/og-share-1200x630.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="en_CA">
+    <meta property="og:locale:alternate" content="fr_CA">
+    <meta property="og:site_name" content="AI With Robert for Business">
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://biz.aiwithrobert.com/">
+    <meta property="twitter:title" content="AI With Robert for Business — Make AI Earn Its Keep">
+    <meta property="twitter:description" content="AI consulting and workflow automation for independent professionals and small businesses in Montréal. Documented workflows built around your work. Start with a free feasibility check.">
+    <meta property="twitter:image" content="https://biz.aiwithrobert.com/og-share-1200x630.png">
+    <link rel="preconnect" href="https://www.googletagmanager.com">
+    <link rel="preload" href="css/styles.css?v=cf4484c8" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="css/styles.css?v=cf4484c8"></noscript>
+    <!-- JSON-LD: LocalBusiness, Person, FAQPage, WebPage, WebSite (order matters to scripts/build_fr_page.py) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "ProfessionalService",
+        "LocalBusiness"
+      ],
+      "@id": "https://biz.aiwithrobert.com/#business",
+      "name": "AI With Robert for Business",
+      "sameAs": [
+        "https://www.linkedin.com/company/aiwithrobert/",
+        "https://www.youtube.com/@aiwithrobert-biz"
+      ],
+      "alternateName": [
+        "AI With Robert pour entreprises",
+        "AI With Robert Business",
+        "AI With Robert Montreal"
+      ],
+      "url": "https://biz.aiwithrobert.com/",
+      "image": "https://biz.aiwithrobert.com/og-share-1200x630.png",
+      "logo": "https://biz.aiwithrobert.com/icon-512.png",
+      "telephone": "+1-514-250-8491",
+      "email": "biz@aiwithrobert.com",
+      "description": "AI With Robert for Business is an independent AI consulting and automation practice for small businesses and professional practices in Montréal. It helps beginners choose AI tools that fit their needs and budget, and helps owners who already pay for AI subscriptions get more value from them, through opportunity assessments, workflow automation, AI agents and practical training. Bilingual English/French, in person or online.",
+      "disambiguatingDescription": "The business-services branch of AI With Robert, founded by Robert Simon in Côte-Saint-Luc, Quebec. Separate from AI with Robert for Seniors. Unaffiliated with any similarly named AI newsletter or online community.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Côte Saint-Luc",
+        "addressRegion": "QC",
+        "postalCode": "H4W",
+        "addressCountry": "CA"
+      },
+      "areaServed": [
+        {
+          "@type": "Place",
+          "name": "Montréal’s West End, from Côte-Saint-Luc to Pointe-Claire"
+        },
+        {
+          "@type": "City",
+          "name": "Montréal"
+        },
+        {
+          "@type": "City",
+          "name": "Côte Saint-Luc"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Greater Montréal"
+        }
+      ],
+      "founder": {
+        "@id": "https://www.imetrobert.com/#robert-simon"
+      },
+      "parentOrganization": {
+        "@type": "Organization",
+        "@id": "https://aiwithrobert.com/#organization",
+        "name": "AI With Robert",
+        "url": "https://aiwithrobert.com/",
+        "sameAs": ["https://www.linkedin.com/company/aiwithrobert/"]
+      },
+      "knowsLanguage": [
+        "en",
+        "fr"
+      ],
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "AI consulting for small businesses in Montréal",
+            "alternateName": ["AI Opportunity Assessment"],
+            "description": "Review of the AI subscriptions and processes a business already has, to find and prioritize repetitive tasks, estimate time savings and outline a practical roadmap.",
+            "url": "https://biz.aiwithrobert.com/services/ai-consulting-small-business-montreal/",
+            "provider": { "@id": "https://biz.aiwithrobert.com/#business" },
+            "areaServed": [
+              { "@type": "Place", "name": "Montréal’s West End, from Côte-Saint-Luc to Pointe-Claire" },
+              { "@type": "AdministrativeArea", "name": "Greater Montréal" }
+            ],
+            "audience": { "@type": "BusinessAudience", "audienceType": "Independent professionals, solo business owners and small businesses of up to 20 people" }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "ChatGPT, Gemini and Copilot consulting",
+            "description": "Get more value from the affordable AI subscriptions you already pay for, and find out which tool fits which task.",
+            "url": "https://biz.aiwithrobert.com/services/chatgpt-gemini-copilot-consulting/",
+            "provider": { "@id": "https://biz.aiwithrobert.com/#business" },
+            "areaServed": [
+              { "@type": "Place", "name": "Montréal’s West End, from Côte-Saint-Luc to Pointe-Claire" },
+              { "@type": "AdministrativeArea", "name": "Greater Montréal" }
+            ],
+            "audience": { "@type": "BusinessAudience", "audienceType": "Independent professionals, solo business owners and small businesses of up to 20 people" }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "AI workflow automation for small businesses",
+            "alternateName": ["AI Workflow Automation", "AI Workflow Setup"],
+            "description": "Automation of recurring administrative work, such as incoming documents, quotes and proposals, customer inquiries, reports and follow-ups, using existing subscriptions and affordable tools.",
+            "url": "https://biz.aiwithrobert.com/services/workflow-automation-small-business/",
+            "provider": { "@id": "https://biz.aiwithrobert.com/#business" },
+            "areaServed": [
+              { "@type": "Place", "name": "Montréal’s West End, from Côte-Saint-Luc to Pointe-Claire" },
+              { "@type": "AdministrativeArea", "name": "Greater Montréal" }
+            ],
+            "audience": { "@type": "BusinessAudience", "audienceType": "Independent professionals, solo business owners and small businesses of up to 20 people" }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "AI agents for small teams",
+            "alternateName": ["AI Agents & Advanced Automation"],
+            "description": "AI agents and multi-step workflows for defined tasks, with human approval where appropriate; limited to what the client's own AI plan supports.",
+            "url": "https://biz.aiwithrobert.com/services/ai-agents-for-small-teams/",
+            "provider": { "@id": "https://biz.aiwithrobert.com/#business" },
+            "areaServed": [
+              { "@type": "Place", "name": "Montréal’s West End, from Côte-Saint-Luc to Pointe-Claire" },
+              { "@type": "AdministrativeArea", "name": "Greater Montréal" }
+            ],
+            "audience": { "@type": "BusinessAudience", "audienceType": "Independent professionals, solo business owners and small businesses of up to 20 people" }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Practical AI staff training",
+            "alternateName": ["Practical AI Training & Enablement", "Team Training Session"],
+            "description": "Practical training for teams on the AI tools and workflows in use, including responsible use and Quebec Law 25 awareness. Practical guidance, not legal advice.",
+            "url": "https://biz.aiwithrobert.com/services/practical-ai-staff-training/",
+            "provider": { "@id": "https://biz.aiwithrobert.com/#business" },
+            "areaServed": [
+              { "@type": "Place", "name": "Montréal’s West End, from Côte-Saint-Luc to Pointe-Claire" },
+              { "@type": "AdministrativeArea", "name": "Greater Montréal" }
+            ],
+            "audience": { "@type": "BusinessAudience", "audienceType": "Independent professionals, solo business owners and small businesses of up to 20 people" }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Speaking for Business Groups",
+            "description": "Practical, hands-on AI sessions for networking groups, chambers and associations.",
+            "url": "https://biz.aiwithrobert.com/",
+            "provider": { "@id": "https://biz.aiwithrobert.com/#business" }
+          }
+        }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "@id": "https://www.imetrobert.com/#robert-simon",
+      "name": "Robert Simon",
+      "alternateName": [
+        "Robert Simon AI With Robert"
+      ],
+      "jobTitle": "Founder, AI With Robert; AI and digital transformation consultant",
+      "url": "https://www.imetrobert.com",
+      "sameAs": [
+        "https://www.imetrobert.com",
+        "https://www.linkedin.com/in/thedigitalrobert"
+      ],
+      "worksFor": {
+        "@id": "https://biz.aiwithrobert.com/#business"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Côte Saint-Luc",
+        "addressRegion": "QC",
+        "addressCountry": "CA"
+      },
+      "knowsAbout": [
+        "Artificial intelligence",
+        "AI adoption for small business",
+        "Digital transformation",
+        "Workflow automation",
+        "AI agents",
+        "ChatGPT",
+        "Google Gemini",
+        "Microsoft Copilot",
+        "Claude",
+        "Quebec Law 25"
+      ],
+      "knowsLanguage": [
+        "en",
+        "fr"
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is AI With Robert for Business?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AI With Robert for Business is the consulting practice of Robert Simon, an independent AI consultant based in Montréal, Quebec. I help independent professionals, small businesses and professional practices of up to 20 people get more from the AI tools they already pay for (ChatGPT, Gemini, Copilot, Claude) through documented prompts, workflows and team training — in English or French, in person across Greater Montréal or online. It is not connected to other people or businesses that use a similar name, including aiwithrobert.live."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is this different from just buying more AI subscriptions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You probably don’t need another one. Most businesses already pay for ChatGPT, Gemini, Copilot or Claude and use a fraction of what they offer. I help you turn what you already have into repeatable workflows, and I only suggest something extra when it clearly pays for itself. And if you don’t use AI yet, I help you choose a subscription that fits your needs and budget — and make sure it earns its keep."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which AI platforms do you work with?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ChatGPT, Google Gemini, Microsoft Copilot and Claude, plus other affordable automation tools where they fit. I’m independent, so I recommend what suits your business. What’s possible varies by plan, connectors, API access and third-party services, so I confirm what your subscriptions can actually do before we plan anything."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What kinds of businesses do you work with?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Independent professionals, solo business owners and small businesses of up to 20 people — professional services, trades, retail, health and wellness practices, and more. We start from your processes, so the examples on this page are illustrations, not the limit. The goal is always the same: find where AI can save you the most time, and set it up so you can keep using it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do we need an AI agent?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not necessarily. Many businesses get most of their savings from simpler workflows. I only suggest agents or advanced automation when the payoff justifies the extra complexity and cost, and I explain the trade-offs in plain language."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does it cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Starting prices are listed in the Pricing section. Every business is different, so each project is scoped up front and you know the final cost before we start. If something you want goes beyond what your AI plan can do, I tell you plainly and we leave it out or look at a different plan. We discuss options after your free feasibility check, on the optional free 15-minute call. Follow-up sessions to refine or expand what we’ve set up are scoped the same way."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do we know it’s working?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We agree up front on what to measure — usually time saved, manual work removed and how smoothly a process runs — and look at those numbers once the workflow is in place."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will our business data be safe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Data privacy is a priority. I show you how to set tools up so confidential business and client information stays private, and I help you write simple rules for your team."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does this relate to Quebec’s Law 25?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Law 25 governs how personal information is handled. I help you set up AI tools and write staff guidelines with those requirements in mind. This is practical guidance, not legal advice — for legal questions, check with your lawyer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do we need technical skills or an IT person on staff?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. I work with non-technical owners and staff. If you can use email and a web browser, you can use these solutions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you work in person or online?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Both. I run in-person workshops and meetings across Greater Montréal, as well as virtual sessions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How quickly will we see results?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Training gives your team skills they can use the next day. Workflow projects typically start saving time within a few weeks, depending on scope."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are services available in French?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Training, coaching, policies and materials are available in both English and French."
+          }
+        }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoObject",
+      "name": "AI Consulting for Small Businesses in Montréal | AI With Robert for Business",
+      "description": "AI With Robert for Business is the consulting practice of Robert Simon, an independent AI consultant in Montréal. Documented prompts, workflows and team training for small businesses, in English or French.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/zf5sDZHzZmo/maxresdefault.jpg",
+      "uploadDate": "2026-11-24T12:00:00-05:00",
+      "duration": "PT37S",
+      "transcript": "AI With Robert for Business. Montréal. Already paying for ChatGPT, Gemini, Copilot or Claude? Most businesses use only a fraction of what they offer. Make AI earn its keep, with practical, documented workflows built around your own recurring tasks. You get documented prompts, configured workflows, and team training. I'm Robert Simon, an independent AI consultant for small businesses across Greater Montréal, in English or French. Start with a free feasibility check at biz.aiwithrobert.com.",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/zf5sDZHzZmo",
+      "contentUrl": "https://www.youtube.com/watch?v=zf5sDZHzZmo",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://biz.aiwithrobert.com/#business" }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://biz.aiwithrobert.com/",
+      "url": "https://biz.aiwithrobert.com/",
+      "name": "AI With Robert for Business — AI Consulting and Automation for Small Businesses in Montréal",
+      "description": "AI consulting and workflow automation for independent professionals and small businesses in Montréal: documented workflows built around your work. Start with a free feasibility check. 514-250-8491.",
+      "inLanguage": "en",
+      "isPartOf": { "@id": "https://biz.aiwithrobert.com/#website" },
+      "about": { "@id": "https://biz.aiwithrobert.com/#business" },
+      "publisher": { "@id": "https://biz.aiwithrobert.com/#business" }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "@id": "https://biz.aiwithrobert.com/#website",
+      "url": "https://biz.aiwithrobert.com",
+      "name": "AI With Robert for Business",
+      "alternateName": [
+        "AI With Robert",
+        "AI With Robert Montreal"
+      ],
+      "inLanguage": [
+        "en",
+        "fr"
+      ],
+      "publisher": {
+        "@id": "https://biz.aiwithrobert.com/#business"
+      }
+    }
+    </script>
+</head>
+<body>
+    <a href="#home" class="skip-link">Skip to main content</a>
+    <nav>
+        <div class="nav-container">
+            <div class="nav-top">
+                <div class="nav-logo">
+                    <a href="#home" class="brand-lockup" aria-label="AI With Robert for Business — back to top">
+                        <img src="logo.PNG" alt="" height="56" width="56" loading="eager">
+                        <span class="brand-text"><span class="brand-name">AI With Robert</span><span class="brand-tag" data-i18n="brand-tagline">for Business</span></span>
+                    </a>
+                </div>
+                <div class="language-selector">
+                    <select id="language-select" onchange="setLanguage(this.value)" aria-label="Language">
+                        <option value="en">EN</option>
+                        <option value="fr">FR</option>
+                    </select>
+                </div>
+            </div>
+            <div class="nav-scroll-wrap">
+                <ul>
+                    <li><a href="#home"><span class="nav-text" data-i18n="nav-home">Home</span></a></li>
+                    <li><a href="#examples"><span class="nav-text" data-i18n="nav-examples">Before &amp; After</span></a></li>
+                    <li><a href="#services"><span class="nav-text" data-i18n="nav-services">Services</span></a></li>
+                    <li><a href="#process"><span class="nav-text" data-i18n="nav-process">How It Works</span></a></li>
+                    <li><a href="#pricing"><span class="nav-text" data-i18n="nav-pricing">Pricing</span></a></li>
+                    <li><a href="#speaking"><span class="nav-text" data-i18n="nav-speaking">Speaking</span></a></li>
+                    <li id="nav-testimonials"><a href="#testimonials"><span class="nav-text" data-i18n="nav-testimonials">Testimonials</span></a></li>
+                    <li><a href="#insights"><span class="nav-text" data-i18n="nav-insights">The Briefing</span></a></li>
+                    <li><a href="#about"><span class="nav-text" data-i18n="nav-about">About Robert</span></a></li>
+                    <li><a href="#contact"><span class="nav-text" data-i18n="nav-contact">Contact</span></a></li>
+                    <li><a href="#faq"><span class="nav-text" data-i18n="nav-faq">FAQ</span></a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>

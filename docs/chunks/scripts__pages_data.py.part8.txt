@@ -1,0 +1,129 @@
+[scripts/pages_data.py lines 1680-1807; generated piece, edit scripts/pages_data.py itself]
+    h1="L’IA pour les courtiers immobiliers et gestionnaires de copropriétés de Montréal",
+    intro="Montréal est une ville de copropriétés, de duplex et d’immeubles locatifs, et une bonne partie du travail quotidien en immobilier et en gestion d’immeubles est de la rédaction : annonces, avis aux copropriétaires et aux locataires, demandes d’entretien et procès-verbaux, souvent en deux langues. Ce guide montre où un forfait d’IA abordable peut accélérer cette rédaction et ce que vous vérifiez toujours vous-même. Il s’agit d’information générale, et non de conseils juridiques. Le prix des forfaits d’IA pour entreprises varie selon le fournisseur, la période de facturation, les fonctionnalités incluses et la nécessité de détenir déjà un abonnement professionnel ou de prendre un nombre minimal de licences. Vérifiez les conditions en vigueur et le coût total avant de choisir un forfait.",
+    body="""
+<p><strong>En bref :</strong> Les courtiers immobiliers et les gestionnaires de copropriétés peuvent utiliser un forfait d’IA abordable pour préparer des premières ébauches d’annonces immobilières, d’avis bilingues, de réponses aux demandes courantes et de comptes rendus de réunion. Une personne doit vérifier chaque texte pour en confirmer l’exactitude, la confidentialité et la pertinence avant de le diffuser. L’IA ne devrait pas prendre de décisions juridiques, formuler des affirmations sur une propriété ni prendre d’engagement au nom d’un courtier, d’un gestionnaire de copropriété ou du conseil d’administration du syndicat de copropriété.</p>
+[[GLANCE]]
+<figure style="margin:1.4rem 0"><img src="/img/ba-maintenance.webp" width="800" height="537" alt="" loading="lazy" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<h2>À qui s’adresse ce guide</h2>
+<p>Ce guide s’adresse aux courtiers immobiliers autonomes et aux petites entreprises de gestion immobilière ou de copropriétés qui comptent jusqu’à 20 personnes, notamment aux courtiers, aux gestionnaires immobiliers et au personnel administratif. Il porte sur les communications courantes, les ébauches d’annonces, les avis et l’administration des réunions, et non sur l’évaluation immobilière, les conseils juridiques ou les décisions qui exigent un jugement professionnel. Ces repères s’appliquent aux professionnels de Montréal et du Grand Montréal.</p>
+<p>AI With Robert pour entreprises est une pratique indépendante de Montréal qui aide les professionnels autonomes et les petites entreprises de 20 personnes ou moins à tirer davantage de valeur des forfaits d’IA abordables. Son territoire de service principal couvre l’ouest de Montréal, notamment Côte-Saint-Luc, Hampstead, Westmount, Montréal-Ouest et les municipalités jusqu’à Pointe-Claire. Des services sont également offerts dans le Grand Montréal.</p>
+<h2>Où va le temps</h2>
+<p>Une description d’annonce, un avis de fermeture d’eau, une réponse à un locataire et le procès-verbal d’une réunion du conseil d’administration commencent tous par une page blanche, même si vous avez déjà écrit quelque chose de très semblable bien des fois. Un forfait abordable est bon pour partir de vos notes et produire une première version propre que vous corrigez.</p>
+[[FLOW]]
+<h2>Quatre illustrations</h2>
+<p>Ce sont des illustrations de ce qu’un forfait abordable peut faire, et non des résultats de clients.</p>
+<ul>
+<li><strong>Descriptions d’annonces bilingues.</strong> Vous donnez à l’IA vos propres faits : superficie, étage, rénovations, détails du quartier et ce que le vendeur veut mettre en valeur. Elle rédige la description en français et en anglais. Vous retirez tout ce qui n’est pas vrai et ne gardez que ce que vous pouvez défendre.</li>
+<li><strong>Avis aux copropriétaires et aux locataires.</strong> Travaux d’ascenseur, fermeture d’eau, changement de stationnement ou rappel des règles de déménagement : un avis clair dans les deux langues, fondé sur les règles propres à votre immeuble.</li>
+<li><strong>Demandes d’entretien.</strong> Vous partez d’un message d’entretien fictif ou d’un modèle vierge, et non d’un véritable message de résident. Des instructions enregistrées en font un bon de travail pour l’entrepreneur, une courte réponse et une ligne pour le rapport mensuel, dans un format que vous réutilisez et que vous complétez vous-même avec les détails réels.</li>
+<li><strong>Ébauches de procès-verbaux.</strong> Vous utilisez des notes fictives ou un modèle vierge pour une réunion du conseil d’administration du syndicat de copropriété, et non de véritables procès-verbaux. L’IA rédige un procès-verbal dans votre format habituel, avec les décisions et qui fait quoi, que vous complétez et que le conseil d’administration révise et corrige.</li>
+</ul>
+<h2>Ce que vous vérifiez toujours</h2>
+<p>La formulation d’une annonce doit respecter les règles de votre agence et de votre organisme de réglementation; vérifiez donc chaque affirmation avant la publication. Les avis formels aux locataires et aux copropriétaires ont des exigences légales de contenu et de remise, et l’IA peut rédiger le message simple mais ne remplace ni le formulaire requis ni un conseiller qualifié. Gardez les noms, numéros de téléphone et numéros d’unité hors d’un outil d’IA général. Notre <a href="/fr/articles/quoi-ne-pas-coller-dans-ia-loi-25-quebec/">guide de la Loi 25</a> explique ces habitudes.</p>
+<p>Les noms et les numéros d’unité ne sont pas les seuls éléments qui permettent d’identifier une personne. Un message sur une fuite, un différend, un montant en souffrance ou un ménage en particulier peut révéler l’identité des personnes concernées, même si les noms ont été retirés. Gardez les communications concernant des résidents précis, les différends, les arriérés et les lettres juridiques à l’écart des outils d’IA généralistes. Utilisez plutôt des exemples génériques ou un modèle vierge, et non de véritables communications de résidents ou des procès-verbaux contenant des renseignements personnels. Préférez un forfait d’entreprise à un compte personnel gratuit et vérifiez ses paramètres de conservation des données, de confidentialité et d’entraînement des modèles. Un forfait d’entreprise ne rend pas automatiquement appropriée l’utilisation de renseignements confidentiels.</p>
+<p>Au Québec, l’Organisme d’autoréglementation du courtage immobilier du Québec (OACIQ) encadre les courtiers et les agences immobilières et veille à l’application de la Loi sur le courtage immobilier. Les courtiers devraient vérifier les exigences en vigueur de l’OACIQ ainsi que les règles de leur agence avant de préparer des annonces ou des communications destinées aux clients.</p>
+[[KEEP]]
+[[PROMPT]]
+<h2>Commencez par une seule tâche</h2>
+<p>Choisissez l’avis ou la description que vous écrivez le plus souvent. Montez-le une fois, mettez-le à l’essai sur un exemple fictif et gardez-le s’il vous fait gagner du temps. L’évaluation gratuite de faisabilité peut confirmer si cela vaut la peine et quel forfait convient.</p>
+<p>Si vous souhaitez aller plus loin après un premier essai, le <a href="/fr/services/conseil-ia-petite-entreprise-montreal/">conseil en IA pour petites entreprises</a> vous aide à repérer les possibilités intéressantes, le <a href="/fr/services/conseil-chatgpt-gemini-copilot/">conseil sur ChatGPT, Gemini et Copilot</a> vous aide à choisir et à configurer un forfait, l’<a href="/fr/services/automatisation-flux-de-travail-ia/">automatisation de flux de travail</a> transforme une tâche qui fonctionne en un processus documenté et réutilisable, et la <a href="/fr/services/formation-pratique-ia-employes/">formation pratique en IA</a> aide votre équipe à utiliser l’IA avec plus d’assurance.</p>
+<p>Vous pouvez également consulter nos guides sur <a href="/fr/articles/ia-pour-cliniques-dentaires-physio-et-bien-etre-montreal/">l’IA pour les cliniques dentaires, de physiothérapie et de bien-être</a> et <a href="/fr/articles/ia-pour-comptables-notaires-et-bureaux-professionnels-montreal/">l’IA pour les comptables, notaires et bureaux professionnels</a>.</p>
+<h2>Questions fréquentes</h2>
+<h3>L’IA peut-elle rédiger mes descriptions d’annonces en français et en anglais?</h3>
+<p>Oui, comme première version à partir des faits que vous lui donnez. Vous devez vérifier chaque énoncé, car l’IA peut ajouter des détails qui ne sont pas vrais, et une annonce doit respecter les règles de votre agence et de votre organisme de réglementation.</p>
+<h3>L’IA peut-elle remplacer les avis formels que les locataires et les copropriétaires doivent recevoir?</h3>
+<p>Non. Elle peut aider à rédiger le message simple, mais les avis formels ont des exigences légales de contenu et de remise. Vérifiez-les auprès d’un conseiller qualifié ou de l’autorité concernée.</p>
+<h3>L’IA peut-elle aider avec les procès-verbaux du conseil d’administration d’un syndicat de copropriété?</h3>
+<p>Oui, comme format de première version. Partez d’un exemple fictif ou d’un modèle vierge plutôt que de vrais procès-verbaux ou de vraies notes, car retirer les noms ne rend pas automatiquement ces documents sûrs à saisir. L’IA rédige un procès-verbal dans votre format habituel avec les décisions et qui fait quoi. Vous le complétez, et le conseil d’administration le révise et le corrige avant qu’il soit final.</p>
+<h3>Que faut-il vérifier avant de publier une annonce rédigée avec l’IA?</h3>
+<p>Chaque énoncé de fait : superficie, rénovations, caractéristiques et détails du quartier. L’IA peut ajouter des détails qui ne sont pas vrais. L’annonce doit aussi respecter les règles de votre agence et de votre organisme de réglementation.</p>
+""",
+    faq=[("L’IA peut-elle rédiger mes descriptions d’annonces en français et en anglais?", "Oui, comme première version à partir des faits que vous lui donnez. Vous devez vérifier chaque énoncé, car l’IA peut ajouter des détails qui ne sont pas vrais, et une annonce doit respecter les règles de votre agence et de votre organisme de réglementation."),
+         ("L’IA peut-elle remplacer les avis formels que les locataires et les copropriétaires doivent recevoir?", "Non. Elle peut aider à rédiger le message simple, mais les avis formels ont des exigences légales de contenu et de remise. Vérifiez-les auprès d’un conseiller qualifié ou de l’autorité concernée."),
+         ("L’IA peut-elle aider avec les procès-verbaux du conseil d’administration d’un syndicat de copropriété?", "Oui, comme format de première version. Partez d’un exemple fictif ou d’un modèle vierge plutôt que de vrais procès-verbaux ou de vraies notes, car retirer les noms ne rend pas automatiquement ces documents sûrs à saisir. L’IA rédige un procès-verbal dans votre format habituel avec les décisions et qui fait quoi. Vous le complétez, et le conseil d’administration le révise et le corrige avant qu’il soit final."),
+         ("Que faut-il vérifier avant de publier une annonce rédigée avec l’IA?", "Chaque énoncé de fait : superficie, rénovations, caractéristiques et détails du quartier. L’IA peut ajouter des détails qui ne sont pas vrais. L’annonce doit aussi respecter les règles de votre agence et de votre organisme de réglementation.")],
+  ),
+ },
+ {
+  "id": "montreal", "kind": "article", "published": "2026-11-29", "related": ["clinics", "offices", "realestate", "law25", "feasibility", "subs"],
+  "en": dict(
+    slug="ai-for-small-business-montreal-guides",
+    title="AI for Small Business in Montréal: Guides by Industry and Where to Start",
+    desc="A short map of practical AI guides for Montréal small businesses: clinics, professional offices, real estate and condo managers, Law 25, and a free feasibility check.",
+    h1="AI for small business in Montréal: where to start",
+    intro="Most small businesses in Montréal already pay for an AI tool such as ChatGPT, Gemini or Copilot and use it mainly to polish emails. This page gathers the guides on this site so you can find the one that matches your business, in English or French.",
+    body="""
+[[GLANCE]]
+[[FLOW]]
+<h2>Start here</h2>
+<ul>
+<li><a href="/articles/free-ai-feasibility-check-small-business/">The free AI feasibility check</a>: find out what your current AI plan can and cannot do before you spend anything.</li>
+<li><a href="/articles/what-not-to-paste-into-ai-quebec-law-25/">What not to paste into AI</a>: a plain-language guide to Quebec's Law 25 for small businesses. General guidance, not legal advice.</li>
+</ul>
+<h2>Guides by industry</h2>
+<ul>
+<li><a href="/articles/ai-for-dental-physio-and-wellness-clinics-montreal/">Clinics</a>: dental, physiotherapy, optometry and wellness practices.</li>
+<li><a href="/articles/ai-for-accountants-notaries-and-professional-offices-montreal/">Professional offices</a>: accountants, bookkeepers, notaries, lawyers and advisors.</li>
+<li><a href="/articles/ai-for-real-estate-brokers-and-condo-managers-montreal/">Real estate and condo managers</a>: brokers, property managers and building administrators.</li>
+</ul>
+<h2>Choosing and using your tools</h2>
+<ul>
+<li><a href="/articles/chatgpt-vs-gemini-vs-copilot-small-business/">ChatGPT, Gemini or Copilot: which one for a small business?</a></li>
+<li><a href="/articles/get-more-from-your-ai-subscriptions/">Getting more from the AI subscriptions you already pay for</a></li>
+<li><a href="/articles/monthly-ai-briefing-small-canadian-businesses/">The monthly AI briefing for small Canadian businesses</a></li>
+</ul>
+<h2>Services</h2>
+<ul>
+<li><a href="/services/ai-consulting-small-business-montreal/">AI consulting for small businesses</a></li>
+<li><a href="/services/workflow-automation-small-business/">Workflow automation</a></li>
+<li><a href="/services/practical-ai-staff-training/">Practical AI training for your staff</a></li>
+</ul>
+<p>Starting prices are on the <a href="/">home page</a>. Your business buys its own AI subscription directly from the vendor, and everything offered here is limited to what that plan can do.</p>
+<h2>Frequently asked questions</h2>
+<h3>Where should a small business in Montréal start with AI?</h3>
+<p>Start with one repeated task, such as a client email, a quote or a notice, and test it on the AI plan you already pay for, using a fictional example rather than real client information. Start with a free feasibility check to find out whether your current plan can do the task before you spend anything.</p>
+""",
+    faq=[("Where should a small business in Montréal start with AI?", "Start with one repeated task, such as a client email, a quote or a notice, and test it on the AI plan you already pay for, using a fictional example rather than real client information. Start with a free feasibility check to find out whether your current plan can do the task before you spend anything.")],
+  ),
+  "fr": dict(
+    slug="ia-petites-entreprises-montreal-guides",
+    title="L’IA pour les petites entreprises de Montréal : guides par secteur et par où commencer",
+    desc="Plan des guides pratiques en IA pour les petites entreprises de Montréal : cliniques, bureaux professionnels, immobilier et copropriétés, Loi 25 et évaluation de faisabilité.",
+    h1="L’IA pour les petites entreprises de Montréal : par où commencer",
+    intro="La plupart des petites entreprises de Montréal paient déjà pour un outil d’IA comme ChatGPT, Gemini ou Copilot et s’en servent surtout pour peaufiner des courriels. Cette page rassemble les guides de ce site pour que vous trouviez celui qui correspond à votre entreprise, en français ou en anglais.",
+    body="""
+[[GLANCE]]
+[[FLOW]]
+<h2>Pour commencer</h2>
+<ul>
+<li><a href="/fr/articles/verification-faisabilite-ia-gratuite-petite-entreprise/">L’évaluation gratuite de faisabilité en IA</a> : découvrez ce que votre forfait actuel peut et ne peut pas faire avant de dépenser quoi que ce soit.</li>
+<li><a href="/fr/articles/quoi-ne-pas-coller-dans-ia-loi-25-quebec/">Quoi ne pas coller dans l’IA</a> : un guide simple de la Loi 25 pour les petites entreprises du Québec. Information générale, et non conseils juridiques.</li>
+</ul>
+<h2>Guides par secteur</h2>
+<ul>
+<li><a href="/fr/articles/ia-pour-cliniques-dentaires-physio-et-bien-etre-montreal/">Cliniques</a> : dentisterie, physiothérapie, optométrie et bien-être.</li>
+<li><a href="/fr/articles/ia-pour-comptables-notaires-et-bureaux-professionnels-montreal/">Bureaux professionnels</a> : comptables, teneurs de livres, notaires, avocats et conseillers.</li>
+<li><a href="/fr/articles/ia-pour-courtiers-immobiliers-et-gestionnaires-de-condos-montreal/">Immobilier et gestionnaires de copropriétés</a> : courtiers, gestionnaires d’immeubles et administrateurs.</li>
+</ul>
+<h2>Choisir et utiliser vos outils</h2>
+<ul>
+<li><a href="/fr/articles/chatgpt-gemini-copilot-petite-entreprise/">ChatGPT, Gemini ou Copilot : lequel pour une petite entreprise?</a></li>
+<li><a href="/fr/articles/tirer-plus-de-vos-abonnements-ia/">Tirer plus des abonnements d’IA que vous payez déjà</a></li>
+<li><a href="/fr/articles/breve-mensuelle-ia-petites-entreprises-canadiennes/">La brève mensuelle sur l’IA pour les petites entreprises canadiennes</a></li>
+</ul>
+<h2>Services</h2>
+<ul>
+<li><a href="/fr/services/conseil-ia-petite-entreprise-montreal/">Conseil en IA pour petites entreprises</a></li>
+<li><a href="/fr/services/automatisation-flux-de-travail-ia/">Automatisation des flux de travail</a></li>
+<li><a href="/fr/services/formation-pratique-ia-employes/">Formation pratique en IA pour votre personnel</a></li>
+</ul>
+<p>Les prix de départ sont sur la <a href="/fr/">page d’accueil</a>. Votre entreprise achète son propre abonnement d’IA directement auprès du fournisseur, et tout ce qui est offert ici se limite à ce que ce forfait peut faire.</p>
+<h2>Questions fréquentes</h2>
+<h3>Par où une petite entreprise de Montréal devrait-elle commencer avec l’IA?</h3>
+<p>Commencez par une tâche répétée, comme un courriel à un client, une soumission ou un avis, et mettez-la à l’essai avec le forfait d’IA que vous payez déjà, à l’aide d’un exemple fictif plutôt que de vrais renseignements sur des clients. Commencez par une évaluation gratuite de faisabilité pour savoir si votre forfait actuel peut faire la tâche avant de dépenser quoi que ce soit.</p>
+""",
+    faq=[("Par où une petite entreprise de Montréal devrait-elle commencer avec l’IA?", "Commencez par une tâche répétée, comme un courriel à un client, une soumission ou un avis, et mettez-la à l’essai avec le forfait d’IA que vous payez déjà, à l’aide d’un exemple fictif plutôt que de vrais renseignements sur des clients. Commencez par une évaluation gratuite de faisabilité pour savoir si votre forfait actuel peut faire la tâche avant de dépenser quoi que ce soit.")],
+  ),
+ },
+]
