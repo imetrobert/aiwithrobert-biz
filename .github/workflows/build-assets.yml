@@ -15,6 +15,8 @@ on:
       # service pages and guides are generated from these two
       - 'scripts/pages_data.py'
       - 'scripts/build_pages.py'
+      # the French builder itself (a change to it must regenerate fr/index.html)
+      - 'scripts/build_fr_page.py'
   workflow_dispatch:
 
 jobs:
