@@ -475,6 +475,19 @@ def drop_english_video(doc: str) -> str:
     return doc
 
 
+def french_briefing_month(doc: str) -> str:
+    """The Briefing date is written in English by scripts/sync_insights.py ("December 2026");
+    show it in French on /fr/ ("décembre 2026")."""
+    months = ["January", "February", "March", "April", "May", "June", "July", "August",
+              "September", "October", "November", "December"]
+    fr = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
+          "septembre", "octobre", "novembre", "décembre"]
+    def sub(m):
+        word, year = m.group(1), m.group(2)
+        return f'<span class="insights-date">{fr[months.index(word)]} {year}</span>' if word in months else m.group(0)
+    return re.sub(r'<span class="insights-date">([A-Z][a-z]+) (\d{4})</span>', sub, doc)
+
+
 def main() -> int:
     doc = INDEX_HTML.read_text(encoding="utf-8")
     i18n_src = I18N_JS.read_text(encoding="utf-8")
@@ -490,6 +503,7 @@ def main() -> int:
 
     doc = drop_english_video(doc)
     doc = swap_testimonials(doc)
+    doc = french_briefing_month(doc)
     doc = build_fr_faq_schema(doc, fr)
     doc, missing = apply_translations(doc, fr)
     doc = rewrite_head(doc)
