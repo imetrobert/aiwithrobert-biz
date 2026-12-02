@@ -18,7 +18,7 @@ BASE = "https://biz.aiwithrobert.com"
 PERSON = "https://www.imetrobert.com/#robert-simon"
 BIZ = BASE + "/#business"
 PUBLISHED = "2026-11-10"   # default first-publication date; a page can override it with "published" in pages_data.py (verified Toronto-local go-live date); never changes
-DATE = "2026-11-29"
+DATE = "2026-12-01"
 EMAIL = "biz@aiwithrobert.com"
 E = html.escape
 
