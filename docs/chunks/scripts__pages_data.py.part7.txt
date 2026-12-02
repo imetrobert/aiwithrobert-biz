@@ -154,5 +154,5 @@
   ),
   "fr": dict(
     slug="ia-pour-courtiers-immobiliers-et-gestionnaires-de-condos-montreal",
-    title="L’IA pour courtiers immobiliers et gestionnaires de copropriétés de Montréal",
+    title="IA pour courtiers et gestionnaires de copropriétés, Montréal",
     desc="Des usages pratiques de l’IA pour les courtiers et gestionnaires de copropriétés à Montréal : annonces, avis et comptes rendus.",

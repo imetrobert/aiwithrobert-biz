@@ -49,7 +49,7 @@
   "id": "montreal", "kind": "article", "published": "2026-11-29", "related": ["clinics", "offices", "realestate", "law25", "feasibility", "subs"],
   "en": dict(
     slug="ai-for-small-business-montreal-guides",
-    title="AI for Small Business in Montréal: Guides by Industry and Where to Start",
+    title="AI for Montréal Small Businesses: Guides by Industry",
     desc="A short map of practical AI guides for Montréal small businesses: clinics, professional offices, real estate and condo managers, Law 25, and a free feasibility check.",
     h1="AI for small business in Montréal: where to start",
     intro="Most small businesses in Montréal already pay for an AI tool such as ChatGPT, Gemini or Copilot and use it mainly to polish emails. This page gathers the guides on this site so you can find the one that matches your business, in English or French.",
@@ -88,7 +88,7 @@
   ),
   "fr": dict(
     slug="ia-petites-entreprises-montreal-guides",
-    title="L’IA pour les petites entreprises de Montréal : guides par secteur et par où commencer",
+    title="IA pour petites entreprises à Montréal : guides par secteur",
     desc="Plan des guides pratiques en IA pour les petites entreprises de Montréal : cliniques, bureaux professionnels, immobilier et copropriétés, Loi 25 et évaluation de faisabilité.",
     h1="L’IA pour les petites entreprises de Montréal : par où commencer",
     intro="La plupart des petites entreprises de Montréal paient déjà pour un outil d’IA comme ChatGPT, Gemini ou Copilot et s’en servent surtout pour peaufiner des courriels. Cette page rassemble les guides de ce site pour que vous trouviez celui qui correspond à votre entreprise, en français ou en anglais.",

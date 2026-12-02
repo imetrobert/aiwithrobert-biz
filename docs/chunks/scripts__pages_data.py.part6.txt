@@ -51,7 +51,7 @@
   ),
   "fr": dict(
     slug="quoi-ne-pas-coller-dans-ia-loi-25-quebec",
-    title="Quoi ne pas coller dans l’IA : guide de la Loi 25 pour les petites entreprises du Québec",
+    title="Ce qu’il ne faut pas coller dans l’IA : Loi 25 (Québec)",
     desc="Guide simple pour les petites entreprises du Québec : ce qu’on peut ou non coller dans ChatGPT, Gemini ou Copilot, et quatre habitudes qui respectent la Loi 25.",
     h1="Quoi ne pas coller dans l’IA : guide de la Loi 25 pour les petites entreprises",
     intro="La loi québécoise sur la protection des renseignements personnels dans le secteur privé, la Loi 25, s’applique aux entreprises de toute taille qui recueillent, utilisent ou conservent des renseignements personnels. Le personnel qui utilise ChatGPT, Gemini ou Copilot en manipule tous les jours. Il s’agit d’information générale, et non de conseils juridiques.",
