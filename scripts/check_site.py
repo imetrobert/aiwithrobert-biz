@@ -73,8 +73,9 @@ prices = set(re.findall(r"'(?:price\d-amt|pricing-also)':\s*'([^']*\$[\d,]+[^']*
 for pr in re.findall(r"\$\d[\d,]*\d", " ".join(prices)):
     if pr not in read("llms.txt"):
         bad.append(f"price {pr} is on the home page but not in llms.txt")
-if "$2,000" not in re.search(r"'ba-math-text':\s*'([^']*)'", en).group(1):
-    bad.append("ba-math-text no longer quotes the $2,000 Workflow Setup price: update it with the price")
+_wf = re.search(r"\$\d[\d,]*", re.search(r"'price2-amt':\s*'([^']*)'", en).group(1))
+if _wf and _wf.group(0) not in re.search(r"'ba-math-text':\s*'([^']*)'", en).group(1):
+    bad.append(f"ba-math-text no longer quotes the {_wf.group(0)} Workflow Setup price (price2-amt): update it with the price")
 
 # 7. placeholders
 for p in ["index.html", "js/i18n.js"]:
