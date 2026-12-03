@@ -27,3 +27,4 @@ Free Claude reads only full raw.githubusercontent.com links; add `?r=N` to bypas
 
 ## 2026-12-02: change-file robot
 - Fixes from free Claude now arrive as change files pasted into changes/ (guide: docs/CHANGE-FILES.md in aiwithrobert-root). .github/workflows/apply-changes.yml calls the shared robot, which runs this repo's checks and restarts its build/deploy workflows. Robert never hand-edits code on the iPhone.
+- 2026-12-03: new .github/workflows/red-log.yml: when any workflow here fails, the shared robot in aiwithrobert-root writes its error lines to docs/LAST-RED-RUN.md (free Claude reads that instead of Robert copying logs). Change files may use REPLACE ALL IN (same text in many files). The robot rebuilds the bundle, CSS and French page (scripts/build_bundles.sh) before its checks.
