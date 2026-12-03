@@ -1,4 +1,4 @@
-[scripts/pages_data.py lines 270-554; generated piece, edit scripts/pages_data.py itself]
+[scripts/pages_data.py lines 270-554; generated piece: copy FIND text from here; the change file names scripts/pages_data.py]
 <h2>Let’s make your AI subscriptions work harder.</h2>
 <p>You don’t need to know which platform is best or have a technical plan ready.</p>
 <p>Tell me what tools you use, what you would like to improve and where you’re getting stuck. We’ll explore what makes sense for your business.</p>

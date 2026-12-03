@@ -1,4 +1,4 @@
-[index.html lines 687-918; generated piece, edit index.html itself]
+[index.html lines 687-918; generated piece: copy FIND text from here; the change file names index.html]
                 
                     <p class="service-link" data-i18n="service2-link"><a href="/services/workflow-automation-small-business/">AI workflow automation for small businesses</a></p>
                 </div>

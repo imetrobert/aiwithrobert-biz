@@ -1,4 +1,4 @@
-[js/i18n.js lines 487-506; generated piece, edit js/i18n.js itself]
+[js/i18n.js lines 487-506; generated piece: copy FIND text from here; the change file names js/i18n.js]
     'faq-q-law25': 'Quel est le lien avec la Loi 25 du Québec?',
     'faq-a-law25': 'La Loi 25 encadre la gestion des renseignements personnels. Je vous aide à configurer vos outils d’IA et à rédiger des lignes directrices pour votre personnel en tenant compte de ces exigences. Il s’agit de conseils pratiques, pas de conseils juridiques — pour toute question juridique, consultez votre avocat.',
     'faq-q-technical': 'Avons-nous besoin de compétences techniques ou d’un spécialiste TI?',

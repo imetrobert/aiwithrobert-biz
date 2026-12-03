@@ -1,4 +1,4 @@
-[js/feascheck.js lines 1-190; generated piece, edit js/feascheck.js itself]
+[js/feascheck.js lines 1-190; generated piece: copy FIND text from here; the change file names js/feascheck.js]
 /* Free feasibility check for biz.aiwithrobert.com.
    A short form (plan, team size, up to 3 needs, personal information, contact) that shows an instant preliminary result:
    Yes / Partly / No per need for the visitor's own paid AI plan. No AI and no manual step: verdicts come from the capability

@@ -1,4 +1,4 @@
-[scripts/pages_data.py lines 1523-1679; generated piece, edit scripts/pages_data.py itself]
+[scripts/pages_data.py lines 1523-1679; generated piece: copy FIND text from here; the change file names scripts/pages_data.py]
          ("Combien coûte un essai de l’IA dans une petite clinique?", "Le prix des forfaits d’IA pour entreprises varie selon le fournisseur, la période de facturation, les fonctionnalités incluses et la nécessité de détenir déjà un abonnement professionnel ou de prendre un nombre minimal de licences. Vérifiez les conditions en vigueur et le coût total avant de choisir un forfait. Commencez par une tâche et un forfait, et ne le gardez que s’il fait gagner du temps à votre équipe.")],
   ),
  },

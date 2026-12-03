@@ -1,4 +1,4 @@
-[scripts/pages_data.py lines 835-1069; generated piece, edit scripts/pages_data.py itself]
+[scripts/pages_data.py lines 835-1069; generated piece: copy FIND text from here; the change file names scripts/pages_data.py]
 <p>Je privilégie les solutions qui répondent à de vrais besoins d’affaires, qui utilisent des outils adaptés et dont la complexité correspond à la taille de votre entreprise.</p>
 <p>Vous n’avez pas besoin d’investir dans un grand projet technologique. Nous pouvons commencer par évaluer une seule tâche pour déterminer si un agent IA en vaut la peine.</p>
 <p data-cap="hide"><a class="btn" href="/fr/#feas-check">Commencez par une évaluation gratuite de faisabilité</a></p>

@@ -1,4 +1,4 @@
-[scripts/build_fr_page.py lines 1-385; generated piece, edit scripts/build_fr_page.py itself]
+[scripts/build_fr_page.py lines 1-385; generated piece: copy FIND text from here; the change file names scripts/build_fr_page.py]
 #!/usr/bin/env python3
 """
 build_fr_page.py — generates fr/index.html from index.html + the `fr` table

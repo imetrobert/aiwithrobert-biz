@@ -1,4 +1,4 @@
-[scripts/pages_data.py lines 1-269; generated piece, edit scripts/pages_data.py itself]
+[scripts/pages_data.py lines 1-269; generated piece: copy FIND text from here; the change file names scripts/pages_data.py]
 # -*- coding: utf-8 -*-
 """Content for the business service pages and articles. Edit wording HERE, then run
 `python3 scripts/build_pages.py`. Rules: independent and platform-neutral, starting prices only as on the home page,
