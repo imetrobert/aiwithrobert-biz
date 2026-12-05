@@ -31,3 +31,4 @@ Free Claude reads only full raw.githubusercontent.com links; add `?r=N` to bypas
 - 2026-12-03: price recipe now uses REPLACE ALL IN blocks (EN $2,000 and FR 2 000 $ forms); check_site.py checks ba-math-text against the current price2-amt instead of a fixed $2,000 (rehearsed $2,000 to $2,500 on a copy: passed).
 - 2026-12-03: recipe "Fix how a page looks on a phone" added to docs/common-edits.md.
 - 2026-12-05: "Clean merged branches" now also runs by itself every Sunday (same file in every repo) and never deletes restore/* branches; before, it only ran when tapped, so about 30 merged branches had piled up across the repos.
+- 2026-12-05: first live change-file robot run in this repo (test from the final audit): applied, checked and committed by the robot.
