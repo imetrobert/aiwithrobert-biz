@@ -1,4 +1,6 @@
-[js/i18n.js lines 487-508; generated piece: copy FIND text from here; the change file names js/i18n.js]
+[js/i18n.js lines 499-522; generated piece: copy FIND text from here; the change file names js/i18n.js]
+    'faq-q-measure': 'Comment saurons-nous que ça fonctionne?',
+    'faq-a-measure': 'Nous convenons d’avance de ce qu’il faut mesurer — généralement le temps gagné, le travail manuel éliminé et la fluidité d’un processus — et nous examinons ces chiffres une fois le flux de travail en place.',
     'faq-q-data': 'Nos données d’entreprise seront-elles en sécurité?',
     'faq-a-data': 'La confidentialité des données est une priorité. Je vous montre comment configurer les outils pour que les renseignements confidentiels de votre entreprise et de vos clients restent privés, et je vous aide à rédiger des règles simples pour votre équipe.',
     'faq-q-law25': 'Quel est le lien avec la Loi 25 du Québec?',

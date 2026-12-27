@@ -1,4 +1,4 @@
-[js/i18n.js lines 1-259; generated piece: copy FIND text from here; the change file names js/i18n.js]
+[js/i18n.js lines 1-266; generated piece: copy FIND text from here; the change file names js/i18n.js]
 /**
  * i18n.js — All site translations (AI With Robert for Business)
  * ─────────────────────────────────────────────────────────────────────────────
@@ -140,6 +140,13 @@ const translations = {
     'price4-i2': 'One workflow set up and tested',
     'price4-i3': 'One training session for up to 10 people',
     'price4-i4': 'It starts with the assessment, so nothing is promised that your plan cannot do',
+    'price5-title': 'One-on-One AI Consult',
+    'price5-amt': '$175',
+    'price5-unit': 'Per hour. For a sole proprietor or the single owner of a small business, when you want targeted help instead of a full package.',
+    'price5-i1': 'A one-on-one session on your own tasks and tools',
+    'price5-i2': 'Direct answers you can use the same week',
+    'price5-i3': 'No package and no long commitment',
+    'price5-i4': 'Scope and price confirmed in writing before we start',
     'pricing-also': 'Also available: talks for business groups from $500, monthly support at $300 a month (about 2 hours), and extra help at $150 an hour. AI agents are quoted after an assessment, and only where your plan supports them.',
     'pricing-note': 'These are starting prices. Final scope and price are always confirmed in writing before any work begins.',
     'pricing-cta': 'Start with a free feasibility check',
