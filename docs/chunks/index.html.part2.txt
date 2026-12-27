@@ -165,7 +165,7 @@
             </div>
             <div class="value-callout">
                 <h3 data-i18n="ba-math-title">The arithmetic</h3>
-                <p data-i18n="ba-math-text">Two to three hours a week at $60 an hour is roughly $6,000 to $9,000 a year. Setting up one workflow starts at $2,000, paid once, on a subscription you already have.</p>
+                <p data-i18n="ba-math-text">Two to three hours a week at an assumed staff cost of $60 an hour, not a consulting fee, is roughly $6,000 to $9,000 a year. Setting up one workflow starts at $2,000, paid once, on a subscription you already have.</p>
                 <p class="value-caveat" data-i18n="ba-note">These are illustrations with round numbers, not client results. Use your own hours and your own rate. What is possible depends on your plan, which is what the free feasibility check tells you. It also asks whether your work involves clients’ personal information, because that changes which plans are suitable.</p>
                 <p style="margin-top:1.25rem;"><a href="#contact" class="cta-button" data-i18n="ba-cta">Check what your plan can do</a></p>
             </div>

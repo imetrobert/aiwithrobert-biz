@@ -1,4 +1,4 @@
-[js/i18n.js lines 259-486; generated piece: copy FIND text from here; the change file names js/i18n.js]
+[js/i18n.js lines 260-486; generated piece: copy FIND text from here; the change file names js/i18n.js]
 
   fr: {
     'brand-tagline': 'pour entreprises',
@@ -97,8 +97,9 @@
     'guides-item2': '<a href="/fr/articles/ia-pour-comptables-notaires-et-bureaux-professionnels-montreal/">L’IA pour comptables, notaires et bureaux professionnels</a>',
     'guides-item3': '<a href="/fr/articles/ia-pour-courtiers-immobiliers-et-gestionnaires-de-condos-montreal/">L’IA pour les professionnels de l’immobilier et les gestionnaires de copropriétés</a>',
     'nav-pricing': 'Tarifs',
-    'pricing-title': 'Des prix de départ clairs',
+    'pricing-title': 'Tarifs de départ pour les services-conseils en IA aux entreprises',
     'pricing-subtitle': 'Des tarifs fixes, confirmés par écrit avant le début du travail. Les prix sont en dollars canadiens, avant la TPS et la TVQ. Vous achetez votre propre abonnement d’IA directement auprès du fournisseur, et je confirme ce qu’il permet avant de commencer.',
+    'pricing-audience-note': 'Ce sont des tarifs de départ pour les entreprises : les tarifs de tutorat pour aînés ne s’appliquent pas. Le travail est défini et confirmé par écrit avant de commencer. Pour le tutorat en IA pour aînés, voir <a href="https://seniors.aiwithrobert.com/fr/" style="color:inherit;text-decoration:underline">AI with Robert pour aînés</a>.',
     'price1-title': 'Évaluation des occasions d’IA',
     'price1-amt': 'À partir de 900 $',
     'price1-unit': 'Jusqu’à 5 personnes. 1 800 $ pour 6 à 20 personnes.',
@@ -199,7 +200,7 @@
     'ba6-worth': 'Illustration : 15 demandes par semaine, 10 minutes gagnées sur chacune, soit 2,5 heures par semaine.',
     'ba6-more': '<a href="/fr/articles/ia-pour-courtiers-immobiliers-et-gestionnaires-de-condos-montreal/">Voir le guide pour les courtiers immobiliers et gestionnaires de copropriétés</a>',
     'ba-math-title': 'Le calcul',
-    'ba-math-text': 'Deux à trois heures par semaine à 60 $ l’heure, c’est environ 6 000 $ à 9 000 $ par année. La mise en place d’un flux de travail commence à 2 000 $, payés une seule fois, sur un abonnement que vous avez déjà.',
+    'ba-math-text': 'Deux à trois heures par semaine à un coût de main-d’œuvre présumé de 60 $ l’heure, et non des honoraires de consultation, c’est environ 6 000 $ à 9 000 $ par année. La mise en place d’un flux de travail commence à 2 000 $, payés une seule fois, sur un abonnement que vous avez déjà.',
     'ba-note': 'Ce sont des illustrations avec des chiffres ronds, et non des résultats de clients. Utilisez vos propres heures et votre propre taux. Ce qui est possible dépend de votre forfait, et c’est ce que l’évaluation gratuite de faisabilité vous indique. Elle demande aussi si votre travail touche aux renseignements personnels de vos clients, car cela change les forfaits qui conviennent.',
     'ba-cta': 'Vérifier ce que votre forfait peut faire',
     'feas-title': 'Évaluation gratuite de faisabilité',
@@ -225,5 +226,3 @@
     'faq-a-cost': 'Les prix de départ sont indiqués dans la section Tarifs. Chaque entreprise est différente : chaque projet est défini à l’avance et vous connaissez le coût final avant de commencer. Si ce que vous souhaitez dépasse ce que votre forfait d’IA permet, je vous le dis franchement et nous l’écartons ou envisageons un autre forfait. Nous discutons des options après votre évaluation gratuite de faisabilité, lors de l’appel gratuit de 15 minutes, facultatif. Les séances de suivi pour peaufiner ou élargir ce que nous avons mis en place sont définies de la même façon.',
     'faq-q-measure': 'Comment saurons-nous que ça fonctionne?',
     'faq-a-measure': 'Nous convenons d’avance de ce qu’il faut mesurer — généralement le temps gagné, le travail manuel éliminé et la fluidité d’un processus — et nous examinons ces chiffres une fois le flux de travail en place.',
-    'faq-q-data': 'Nos données d’entreprise seront-elles en sécurité?',
-    'faq-a-data': 'La confidentialité des données est une priorité. Je vous montre comment configurer les outils pour que les renseignements confidentiels de votre entreprise et de vos clients restent privés, et je vous aide à rédiger des règles simples pour votre équipe.',

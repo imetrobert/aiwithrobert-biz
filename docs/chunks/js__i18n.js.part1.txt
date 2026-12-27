@@ -1,4 +1,4 @@
-[js/i18n.js lines 1-258; generated piece: copy FIND text from here; the change file names js/i18n.js]
+[js/i18n.js lines 1-259; generated piece: copy FIND text from here; the change file names js/i18n.js]
 /**
  * i18n.js — All site translations (AI With Robert for Business)
  * ─────────────────────────────────────────────────────────────────────────────
@@ -109,8 +109,9 @@ const translations = {
     'guides-item2': '<a href="/articles/ai-for-accountants-notaries-and-professional-offices-montreal/">AI for accountants, notaries and professional offices</a>',
     'guides-item3': '<a href="/articles/ai-for-real-estate-brokers-and-condo-managers-montreal/">AI for real estate professionals and condominium managers</a>',
     'nav-pricing': 'Pricing',
-    'pricing-title': 'Clear Starting Prices',
+    'pricing-title': 'Small-business AI consulting starting prices',
     'pricing-subtitle': 'Fixed fees, confirmed in writing before any work begins. Prices are in Canadian dollars, before GST and QST. You buy your own AI subscription directly from the vendor, and I confirm what it can do before we start.',
+    'pricing-audience-note': 'These are Business starting prices: Seniors tutoring rates do not apply. Work is scoped and confirmed in writing before it starts. For AI tutoring for seniors, see <a href="https://seniors.aiwithrobert.com/" style="color:inherit;text-decoration:underline">AI with Robert for Seniors</a>.',
     'price1-title': 'AI Opportunity Assessment',
     'price1-amt': 'From $900',
     'price1-unit': 'Up to 5 people. $1,800 for 6 to 20 people.',
@@ -211,7 +212,7 @@ const translations = {
     'ba6-worth': 'Illustration: 15 requests a week, 10 minutes saved on each, is 2.5 hours a week.',
     'ba6-more': '<a href="/articles/ai-for-real-estate-brokers-and-condo-managers-montreal/">See the guide for real estate brokers and condo managers</a>',
     'ba-math-title': 'The arithmetic',
-    'ba-math-text': 'Two to three hours a week at $60 an hour is roughly $6,000 to $9,000 a year. Setting up one workflow starts at $2,000, paid once, on a subscription you already have.',
+    'ba-math-text': 'Two to three hours a week at an assumed staff cost of $60 an hour, not a consulting fee, is roughly $6,000 to $9,000 a year. Setting up one workflow starts at $2,000, paid once, on a subscription you already have.',
     'ba-note': 'These are illustrations with round numbers, not client results. Use your own hours and your own rate. What is possible depends on your plan, which is what the free feasibility check tells you. It also asks whether your work involves clients’ personal information, because that changes which plans are suitable.',
     'ba-cta': 'Check what your plan can do',
     'feas-title': 'Free Feasibility Check',
