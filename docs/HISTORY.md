@@ -32,3 +32,4 @@ Free Claude reads only full raw.githubusercontent.com links; add `?r=N` to bypas
 - 2026-12-03: recipe "Fix how a page looks on a phone" added to docs/common-edits.md.
 - 2026-12-05: "Clean merged branches" now also runs by itself every Sunday (same file in every repo) and never deletes restore/* branches; before, it only ran when tapped, so about 30 merged branches had piled up across the repos.
 - 2026-12-05: first live change-file robot run in this repo (test from the final audit): applied, checked and committed by the robot.
+- 2026-12-27: Business rates now have one labelled home (new heading and a note that Seniors tutoring rates do not apply); the ROI line says $60 an hour is an assumed staff cost, not a consulting fee; llms.txt heading says the same. No amount changed.
