@@ -1,0 +1,61 @@
+@@@ FILE: index.html
+@@@ FIND
+                    </ul>
+                </div>
+            </div>
+@@@ REPLACE
+                    </ul>
+                </div>
+                <div class="service-card price-card">
+                    <h3 data-i18n="price5-title">One-on-One AI Consult</h3>
+                    <p class="price-amt" data-i18n="price5-amt">$175</p>
+                    <p class="price-unit" data-i18n="price5-unit">Per hour. For a sole proprietor or the single owner of a small business, when you want targeted help instead of a full package.</p>
+                    <ul>
+                        <li data-i18n="price5-i1">A one-on-one session on your own tasks and tools</li>
+                        <li data-i18n="price5-i2">Direct answers you can use the same week</li>
+                        <li data-i18n="price5-i3">No package and no long commitment</li>
+                        <li data-i18n="price5-i4">Scope and price confirmed in writing before we start</li>
+                    </ul>
+                </div>
+            </div>
+@@@ END
+@@@ FILE: js/i18n.js
+@@@ FIND
+    'price4-i4': 'It starts with the assessment, so nothing is promised that your plan cannot do',
+    'pricing-also': 'Also available: talks for business groups from $500, monthly support at $300 a month (about 2 hours), and extra help at $150 an hour. AI agents are quoted after an assessment, and only where your plan supports them.',
+@@@ REPLACE
+    'price4-i4': 'It starts with the assessment, so nothing is promised that your plan cannot do',
+    'price5-title': 'One-on-One AI Consult',
+    'price5-amt': '$175',
+    'price5-unit': 'Per hour. For a sole proprietor or the single owner of a small business, when you want targeted help instead of a full package.',
+    'price5-i1': 'A one-on-one session on your own tasks and tools',
+    'price5-i2': 'Direct answers you can use the same week',
+    'price5-i3': 'No package and no long commitment',
+    'price5-i4': 'Scope and price confirmed in writing before we start',
+    'pricing-also': 'Also available: talks for business groups from $500, monthly support at $300 a month (about 2 hours), and extra help at $150 an hour. AI agents are quoted after an assessment, and only where your plan supports them.',
+@@@ END
+@@@ FIND
+    'price4-i4': 'Tout commence par l’évaluation : rien n’est promis que votre forfait ne puisse faire',
+    'pricing-also': 'Aussi offerts : conférences pour groupes d’affaires à partir de 500 $, soutien mensuel à 300 $ par mois (environ 2 heures) et aide ponctuelle à 150 $ l’heure. Les agents IA sont soumissionnés après une évaluation, et seulement si votre forfait les permet.',
+@@@ REPLACE
+    'price4-i4': 'Tout commence par l’évaluation : rien n’est promis que votre forfait ne puisse faire',
+    'price5-title': 'Consultation individuelle en IA',
+    'price5-amt': '175 $',
+    'price5-unit': 'Par heure. Pour un travailleur autonome ou le propriétaire unique d’une petite entreprise, qui veut une aide ciblée plutôt qu’un forfait complet.',
+    'price5-i1': 'Une séance individuelle sur vos propres tâches et vos propres outils',
+    'price5-i2': 'Des réponses concrètes, utilisables la même semaine',
+    'price5-i3': 'Aucun forfait et aucun engagement à long terme',
+    'price5-i4': 'La portée et le prix sont confirmés par écrit avant de commencer',
+    'pricing-also': 'Aussi offerts : conférences pour groupes d’affaires à partir de 500 $, soutien mensuel à 300 $ par mois (environ 2 heures) et aide ponctuelle à 150 $ l’heure. Les agents IA sont soumissionnés après une évaluation, et seulement si votre forfait les permet.',
+@@@ END
+@@@ FILE: llms.txt
+@@@ FIND
+Capabilities vary by plan, tool and integration; extra services or paid APIs are explained up front.
+Business starting prices (CAD, before GST and QST; final scope and price confirmed in writing; Seniors tutoring rates do not apply): AI Opportunity Assessment from $900 (up to 5 people; $1,800 for 6 to 20); AI Workflow Setup from $2,000 per workflow; Team Training Session $1,500 for up to 10 people (+$100 per extra person); Starter Bundle $3,950. Talks from $500; monthly support $300; extra help $150/hour. The client buys their own AI subscription directly from the vendor.
+@@@ REPLACE
+Capabilities vary by plan, tool and integration; extra services or paid APIs are explained up front.
+Business starting prices (CAD, before GST and QST; final scope and price confirmed in writing; Seniors tutoring rates do not apply): AI Opportunity Assessment from $900 (up to 5 people; $1,800 for 6 to 20); AI Workflow Setup from $2,000 per workflow; Team Training Session $1,500 for up to 10 people (+$100 per extra person); Starter Bundle $3,950; One-on-One AI Consult $175/hour (sole proprietors and single-owner businesses only, for targeted help instead of a full package). Talks from $500; monthly support $300; extra help $150/hour. The client buys their own AI subscription directly from the vendor.
+@@@ END
+@@@ APPEND: docs/HISTORY.md
+- 2026-12-27: added a fifth price card (price5-*), One-on-One AI Consult at $175 an hour for sole proprietors and single-owner businesses, and the same rate in llms.txt (approved by Robert). No other price changed.
+@@@ END
