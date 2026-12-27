@@ -1,0 +1,77 @@
+@@@ FILE: index.html
+@@@ FIND
+                <h3 data-i18n="ba-math-title">The arithmetic</h3>
+                <p data-i18n="ba-math-text">Two to three hours a week at $60 an hour is roughly $6,000 to $9,000 a year. Setting up one workflow starts at $2,000, paid once, on a subscription you already have.</p>
+@@@ REPLACE
+                <h3 data-i18n="ba-math-title">The arithmetic</h3>
+                <p data-i18n="ba-math-text">Two to three hours a week at an assumed staff cost of $60 an hour, not a consulting fee, is roughly $6,000 to $9,000 a year. Setting up one workflow starts at $2,000, paid once, on a subscription you already have.</p>
+@@@ END
+@@@ FIND
+            <div class="section-header">
+                <h2 data-i18n="pricing-title">Clear Starting Prices</h2>
+                <p class="section-subtitle" data-i18n="pricing-subtitle">Fixed fees, confirmed in writing before any work begins. Prices are in Canadian dollars, before GST and QST. You buy your own AI subscription directly from the vendor, and I confirm what it can do before we start.</p>
+            </div>
+@@@ REPLACE
+            <div class="section-header">
+                <h2 data-i18n="pricing-title">Small-business AI consulting starting prices</h2>
+                <p class="section-subtitle" data-i18n="pricing-subtitle">Fixed fees, confirmed in writing before any work begins. Prices are in Canadian dollars, before GST and QST. You buy your own AI subscription directly from the vendor, and I confirm what it can do before we start.</p>
+                <p class="section-subtitle" data-i18n="pricing-audience-note" style="margin-top:0.75rem;font-size:1.05rem">These are Business starting prices: Seniors tutoring rates do not apply. Work is scoped and confirmed in writing before it starts. For AI tutoring for seniors, see <a href="https://seniors.aiwithrobert.com/" style="color:inherit;text-decoration:underline">AI with Robert for Seniors</a>.</p>
+            </div>
+@@@ END
+@@@ FILE: js/i18n.js
+@@@ FIND
+    'nav-pricing': 'Pricing',
+    'pricing-title': 'Clear Starting Prices',
+    'pricing-subtitle': 'Fixed fees, confirmed in writing before any work begins. Prices are in Canadian dollars, before GST and QST. You buy your own AI subscription directly from the vendor, and I confirm what it can do before we start.',
+    'price1-title': 'AI Opportunity Assessment',
+@@@ REPLACE
+    'nav-pricing': 'Pricing',
+    'pricing-title': 'Small-business AI consulting starting prices',
+    'pricing-subtitle': 'Fixed fees, confirmed in writing before any work begins. Prices are in Canadian dollars, before GST and QST. You buy your own AI subscription directly from the vendor, and I confirm what it can do before we start.',
+    'pricing-audience-note': 'These are Business starting prices: Seniors tutoring rates do not apply. Work is scoped and confirmed in writing before it starts. For AI tutoring for seniors, see <a href="https://seniors.aiwithrobert.com/" style="color:inherit;text-decoration:underline">AI with Robert for Seniors</a>.',
+    'price1-title': 'AI Opportunity Assessment',
+@@@ END
+@@@ FIND
+    'ba-math-title': 'The arithmetic',
+    'ba-math-text': 'Two to three hours a week at $60 an hour is roughly $6,000 to $9,000 a year. Setting up one workflow starts at $2,000, paid once, on a subscription you already have.',
+@@@ REPLACE
+    'ba-math-title': 'The arithmetic',
+    'ba-math-text': 'Two to three hours a week at an assumed staff cost of $60 an hour, not a consulting fee, is roughly $6,000 to $9,000 a year. Setting up one workflow starts at $2,000, paid once, on a subscription you already have.',
+@@@ END
+@@@ FIND
+    'nav-pricing': 'Tarifs',
+    'pricing-title': 'Des prix de départ clairs',
+    'pricing-subtitle': 'Des tarifs fixes, confirmés par écrit avant le début du travail. Les prix sont en dollars canadiens, avant la TPS et la TVQ. Vous achetez votre propre abonnement d’IA directement auprès du fournisseur, et je confirme ce qu’il permet avant de commencer.',
+    'price1-title': 'Évaluation des occasions d’IA',
+@@@ REPLACE
+    'nav-pricing': 'Tarifs',
+    'pricing-title': 'Tarifs de départ pour les services-conseils en IA aux entreprises',
+    'pricing-subtitle': 'Des tarifs fixes, confirmés par écrit avant le début du travail. Les prix sont en dollars canadiens, avant la TPS et la TVQ. Vous achetez votre propre abonnement d’IA directement auprès du fournisseur, et je confirme ce qu’il permet avant de commencer.',
+    'pricing-audience-note': 'Ce sont des tarifs de départ pour les entreprises : les tarifs de tutorat pour aînés ne s’appliquent pas. Le travail est défini et confirmé par écrit avant de commencer. Pour le tutorat en IA pour aînés, voir <a href="https://seniors.aiwithrobert.com/fr/" style="color:inherit;text-decoration:underline">AI with Robert pour aînés</a>.',
+    'price1-title': 'Évaluation des occasions d’IA',
+@@@ END
+@@@ FIND
+    'ba-math-title': 'Le calcul',
+    'ba-math-text': 'Deux à trois heures par semaine à 60 $ l’heure, c’est environ 6 000 $ à 9 000 $ par année. La mise en place d’un flux de travail commence à 2 000 $, payés une seule fois, sur un abonnement que vous avez déjà.',
+@@@ REPLACE
+    'ba-math-title': 'Le calcul',
+    'ba-math-text': 'Deux à trois heures par semaine à un coût de main-d’œuvre présumé de 60 $ l’heure, et non des honoraires de consultation, c’est environ 6 000 $ à 9 000 $ par année. La mise en place d’un flux de travail commence à 2 000 $, payés une seule fois, sur un abonnement que vous avez déjà.',
+@@@ END
+@@@ FILE: llms.txt
+@@@ FIND
+# Plain-text summary for AI search engines (ChatGPT, Perplexity, Gemini, Claude).
+# Last updated: 2026-11-24
+@@@ REPLACE
+# Plain-text summary for AI search engines (ChatGPT, Perplexity, Gemini, Claude).
+# Last updated: 2026-12-27
+@@@ END
+@@@ FIND
+Capabilities vary by plan, tool and integration; extra services or paid APIs are explained up front.
+Pricing (CAD, before GST and QST; final scope and price confirmed in writing): AI Opportunity Assessment from $900 (up to 5 people; $1,800 for 6 to 20); AI Workflow Setup from $2,000 per workflow; Team Training Session $1,500 for up to 10 people (+$100 per extra person); Starter Bundle $3,950. Talks from $500; monthly support $300; extra help $150/hour. The client buys their own AI subscription directly from the vendor.
+@@@ REPLACE
+Capabilities vary by plan, tool and integration; extra services or paid APIs are explained up front.
+Business starting prices (CAD, before GST and QST; final scope and price confirmed in writing; Seniors tutoring rates do not apply): AI Opportunity Assessment from $900 (up to 5 people; $1,800 for 6 to 20); AI Workflow Setup from $2,000 per workflow; Team Training Session $1,500 for up to 10 people (+$100 per extra person); Starter Bundle $3,950. Talks from $500; monthly support $300; extra help $150/hour. The client buys their own AI subscription directly from the vendor.
+@@@ END
+@@@ APPEND: docs/HISTORY.md
+- 2026-12-27: Business rates now have one labelled home (new heading and a note that Seniors tutoring rates do not apply); the ROI line says $60 an hour is an assumed staff cost, not a consulting fee; llms.txt heading says the same. No amount changed.
+@@@ END
