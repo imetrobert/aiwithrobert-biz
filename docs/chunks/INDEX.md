@@ -26,8 +26,8 @@ Rebuilt automatically on every push (workflow "Chunks for free Claude").
 ## js/i18n.js (64 KB, 522 lines)
 
 - part 1: lines 1-266 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/js__i18n.js.part1.txt
-- part 2: lines 267-498 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/js__i18n.js.part2.txt
-- part 3: lines 499-522 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/js__i18n.js.part3.txt
+- part 2: lines 267-496 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/js__i18n.js.part2.txt
+- part 3: lines 497-522 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/js__i18n.js.part3.txt
 
 ## scripts/build_fr_page.py (32 KB, 544 lines)
 

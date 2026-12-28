@@ -1,4 +1,6 @@
-[js/i18n.js lines 499-522; generated piece: copy FIND text from here; the change file names js/i18n.js]
+[js/i18n.js lines 497-522; generated piece: copy FIND text from here; the change file names js/i18n.js]
+    'faq-q-cost': 'Combien cela coûte-t-il?',
+    'faq-a-cost': 'Les prix de départ sont indiqués dans la section Tarifs. Chaque entreprise est différente : chaque projet est défini à l’avance et vous connaissez le coût final avant de commencer. Si ce que vous souhaitez dépasse ce que votre forfait d’IA permet, je vous le dis franchement et nous l’écartons ou envisageons un autre forfait. Nous discutons des options après votre évaluation gratuite de faisabilité, lors de l’appel gratuit de 15 minutes, facultatif. Les séances de suivi pour peaufiner ou élargir ce que nous avons mis en place sont définies de la même façon.',
     'faq-q-measure': 'Comment saurons-nous que ça fonctionne?',
     'faq-a-measure': 'Nous convenons d’avance de ce qu’il faut mesurer — généralement le temps gagné, le travail manuel éliminé et la fluidité d’un processus — et nous examinons ces chiffres une fois le flux de travail en place.',
     'faq-q-data': 'Nos données d’entreprise seront-elles en sécurité?',

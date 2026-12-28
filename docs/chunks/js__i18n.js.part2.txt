@@ -1,4 +1,4 @@
-[js/i18n.js lines 267-498; generated piece: copy FIND text from here; the change file names js/i18n.js]
+[js/i18n.js lines 267-496; generated piece: copy FIND text from here; the change file names js/i18n.js]
 
   fr: {
     'brand-tagline': 'pour entreprises',
@@ -98,7 +98,7 @@
     'guides-item3': '<a href="/fr/articles/ia-pour-courtiers-immobiliers-et-gestionnaires-de-condos-montreal/">L’IA pour les professionnels de l’immobilier et les gestionnaires de copropriétés</a>',
     'nav-pricing': 'Tarifs',
     'pricing-title': 'Tarifs de départ pour les services-conseils en IA aux entreprises',
-    'pricing-subtitle': 'Des tarifs fixes, confirmés par écrit avant le début du travail. Les prix sont en dollars canadiens. Vous achetez votre propre abonnement d’IA directement auprès du fournisseur, et je confirme ce qu’il permet avant de commencer.',
+    'pricing-subtitle': 'Les forfaits sont à tarif fixe et la consultation individuelle est facturée à l’heure. Les deux sont confirmés par écrit avant le début du travail. Les prix sont en dollars canadiens. Vous achetez votre propre abonnement d’IA directement auprès du fournisseur, et je confirme ce qu’il permet avant de commencer.',
     'pricing-audience-note': 'Ce sont des tarifs de départ pour les entreprises : les tarifs de tutorat pour aînés ne s’appliquent pas. Le travail est défini et confirmé par écrit avant de commencer. Pour le tutorat en IA pour aînés, voir <a href="https://seniors.aiwithrobert.com/fr/" style="color:inherit;text-decoration:underline">AI with Robert pour aînés</a>.',
     'price1-title': 'Évaluation des occasions d’IA',
     'price1-amt': 'À partir de 900 $',
@@ -135,7 +135,7 @@
     'price5-i2': 'Des réponses concrètes, utilisables la même semaine',
     'price5-i3': 'Aucun forfait et aucun engagement à long terme',
     'price5-i4': 'La portée et le prix sont confirmés par écrit avant de commencer',
-    'pricing-also': 'Aussi offerts : conférences pour groupes d’affaires à partir de 500 $, soutien mensuel à 300 $ par mois (environ 2 heures) et aide ponctuelle à 150 $ l’heure. Les agents IA sont soumissionnés après une évaluation, et seulement si votre forfait les permet.',
+    'pricing-also': 'Aussi offerts : conférences pour groupes d’affaires à partir de 500 $, soutien mensuel à 300 $ par mois (environ 2 heures) et, pour les clients qui ont déjà un forfait, une aide de suivi à 150 $ l’heure. Pour un propriétaire unique sans forfait, la consultation individuelle est à 175 $ l’heure. Les agents IA sont soumissionnés après une évaluation, et seulement si votre forfait les permet.',
     'pricing-note': 'Ce sont des prix de départ. La portée et le prix final sont toujours confirmés par écrit avant le début du travail.',
     'pricing-cta': 'Commencez par une évaluation gratuite de faisabilité',
     'process-title': 'Comment ça fonctionne',
@@ -229,5 +229,3 @@
     'faq-a-who': 'Professionnels indépendants, propriétaires uniques et petites entreprises de 20 personnes ou moins — services professionnels, métiers spécialisés, commerce de détail, cabinets de santé et de bien-être, et plus encore. Nous partons de vos processus : les exemples de cette page illustrent des cas possibles, ils n’en marquent pas la limite. L’objectif est toujours le même : trouver où l’IA peut vous faire gagner le plus de temps, et la mettre en place pour que vous puissiez continuer à l’utiliser.',
     'faq-q-agents': 'Avons-nous besoin d’un agent IA?',
     'faq-a-agents': 'Pas nécessairement. Plusieurs entreprises réalisent l’essentiel de leurs économies avec des flux de travail plus simples. Je ne propose des agents ou de l’automatisation avancée que si les retombées justifient la complexité et le coût additionnels, et j’explique les compromis en langage clair.',
-    'faq-q-cost': 'Combien cela coûte-t-il?',
-    'faq-a-cost': 'Les prix de départ sont indiqués dans la section Tarifs. Chaque entreprise est différente : chaque projet est défini à l’avance et vous connaissez le coût final avant de commencer. Si ce que vous souhaitez dépasse ce que votre forfait d’IA permet, je vous le dis franchement et nous l’écartons ou envisageons un autre forfait. Nous discutons des options après votre évaluation gratuite de faisabilité, lors de l’appel gratuit de 15 minutes, facultatif. Les séances de suivi pour peaufiner ou élargir ce que nous avons mis en place sont définies de la même façon.',
