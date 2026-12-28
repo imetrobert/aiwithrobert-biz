@@ -1,4 +1,4 @@
-[index.html lines 1-528; generated piece: copy FIND text from here; the change file names index.html]
+[index.html lines 1-536; generated piece: copy FIND text from here; the change file names index.html]
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -324,6 +324,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "AI With Robert for Business is the consulting practice of Robert Simon, an independent AI consultant based in Montréal, Quebec. I help independent professionals, small businesses and professional practices of up to 20 people get more from the AI tools they already pay for (ChatGPT, Gemini, Copilot, Claude) through documented prompts, workflows and team training — in English or French, in person across Greater Montréal or online. It is not connected to other people or businesses that use a similar name, including aiwithrobert.live."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the free AI feasibility check?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is a free, short preliminary check of where AI can actually help your small business, looking at the AI subscriptions you already pay for and the tasks that repeat. It is the first step before any paid work, with no cost and no commitment, and you can start the check here. Afterwards, there is an optional free 15-minute call to go through your result."
           }
         },
         {

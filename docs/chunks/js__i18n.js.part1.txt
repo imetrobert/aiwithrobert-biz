@@ -1,4 +1,4 @@
-[js/i18n.js lines 1-270; generated piece: copy FIND text from here; the change file names js/i18n.js]
+[js/i18n.js lines 1-268; generated piece: copy FIND text from here; the change file names js/i18n.js]
 /**
  * i18n.js — All site translations (AI With Robert for Business)
  * ─────────────────────────────────────────────────────────────────────────────
@@ -233,6 +233,8 @@ const translations = {
     'video-channel': 'Watch on our YouTube channel',
     'faq-q-what': 'What is AI With Robert for Business?',
     'faq-a-what': 'AI With Robert for Business is the consulting practice of Robert Simon, an independent AI consultant based in Montréal, Quebec. I help independent professionals, small businesses and professional practices of up to 20 people get more from the AI tools they already pay for (ChatGPT, Gemini, Copilot, Claude) through documented prompts, workflows and team training — in English or French, in person across Greater Montréal or online. It is not connected to other people or businesses that use a similar name, including aiwithrobert.live.',
+    'faq-q-feascheck': 'What is the free AI feasibility check?',
+    'faq-a-feascheck': 'It is a free, short preliminary check of where AI can actually help your small business, looking at the AI subscriptions you already pay for and the tasks that repeat. It is the first step before any paid work, with no cost and no commitment, and you can <a href="#feas-check" style="color:inherit;text-decoration:underline">start the check here</a>. Afterwards, there is an optional free 15-minute call to go through your result.',
     'faq-q-different': 'How is this different from just buying more AI subscriptions?',
     'faq-a-different': 'You probably don’t need another one. Most businesses already pay for ChatGPT, Gemini, Copilot or Claude and use a fraction of what they offer. I help you turn what you already have into repeatable workflows, and I only suggest something extra when it clearly pays for itself. And if you don’t use AI yet, I help you choose a subscription that fits your needs and budget — and make sure it earns its keep.',
     'faq-q-platforms': 'Which AI platforms do you work with?',
@@ -265,7 +267,3 @@ const translations = {
     'footer-services': 'Opportunity assessments &bull; Workflow automation &bull; AI agents &bull; Practical training',
     'footer-serving': 'Serving Montréal’s West End and Greater Montréal — in English and French',
     'footer-pages': '<strong>Learn more:</strong> <a href="/articles/ai-for-small-business-montreal-guides/">All guides by industry</a> · <a href="/services/ai-consulting-small-business-montreal/">AI consulting</a> · <a href="/services/chatgpt-gemini-copilot-consulting/">ChatGPT, Gemini &amp; Copilot</a> · <a href="/services/workflow-automation-small-business/">Workflow automation</a> · <a href="/services/ai-agents-for-small-teams/">AI agents</a> · <a href="/services/practical-ai-staff-training/">Staff training</a> · <a href="/articles/chatgpt-vs-gemini-vs-copilot-small-business/">Which AI tool?</a> · <a href="/articles/get-more-from-your-ai-subscriptions/">Your AI subscriptions</a> · <a href="/articles/what-not-to-paste-into-ai-quebec-law-25/">Law 25 and AI</a> · <a href="/articles/ai-for-dental-physio-and-wellness-clinics-montreal/">For clinics</a> · <a href="/articles/ai-for-accountants-notaries-and-professional-offices-montreal/">For professional offices</a> · <a href="/articles/ai-for-real-estate-brokers-and-condo-managers-montreal/">For real estate and condos</a>',
-    'footer-seniors-link': 'Looking for AI help for seniors? Visit AI with Robert for Seniors',
-    'footer-rights': 'All rights reserved.',
-    'footer-hub-link': 'AI with Robert main site',
-  },
