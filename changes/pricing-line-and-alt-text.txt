@@ -1,0 +1,215 @@
+@@@ FILE: index.html
+@@@ FIND
+                    <h3 data-i18n="ba1-title">A quote after a site visit</h3>
+                    <img class="ba-img" src="/img/ba-quote.webp" alt="" width="800" height="537" loading="lazy" decoding="async">
+@@@ REPLACE
+                    <h3 data-i18n="ba1-title">A quote after a site visit</h3>
+                    <img class="ba-img" src="/img/ba-quote.webp" alt="A hard hat, handwritten site notes, a tape measure and a finished quote with a checkmark" width="800" height="537" loading="lazy" decoding="async">
+@@@ END
+@@@ FIND
+                    <h3 data-i18n="ba2-title">The Friday client updates</h3>
+                    <img class="ba-img" src="/img/ba-updates.webp" alt="" width="800" height="537" loading="lazy" decoding="async">
+@@@ REPLACE
+                    <h3 data-i18n="ba2-title">The Friday client updates</h3>
+                    <img class="ba-img" src="/img/ba-updates.webp" alt="A week highlighted in a calendar beside a checklist, with emails going out to clients" width="800" height="537" loading="lazy" decoding="async">
+@@@ END
+@@@ FIND
+                    <h3 data-i18n="ba3-title">Follow-up after a client call</h3>
+                    <img class="ba-img" src="/img/ba-followup.webp" alt="" width="800" height="537" loading="lazy" decoding="async">
+@@@ REPLACE
+                    <h3 data-i18n="ba3-title">Follow-up after a client call</h3>
+                    <img class="ba-img" src="/img/ba-followup.webp" alt="A phone call turned into a follow-up email and a completed to-do list" width="800" height="537" loading="lazy" decoding="async">
+@@@ END
+@@@ FIND
+                    <h3 data-i18n="ba4-title">A financial advisor’s client review meeting</h3>
+                    <img class="ba-img" src="/img/ba-advisor.webp" alt="" width="800" height="537" loading="lazy" decoding="async">
+@@@ REPLACE
+                    <h3 data-i18n="ba4-title">A financial advisor’s client review meeting</h3>
+                    <img class="ba-img" src="/img/ba-advisor.webp" alt="Notes, a bar chart and an open ledger turned into a one-page report" width="800" height="537" loading="lazy" decoding="async">
+@@@ END
+@@@ FIND
+                    <h3 data-i18n="ba5-title">An accountant’s missing-documents chase</h3>
+                    <img class="ba-img" src="/img/ba-documents.webp" alt="" width="800" height="537" loading="lazy" decoding="async">
+@@@ REPLACE
+                    <h3 data-i18n="ba5-title">An accountant’s missing-documents chase</h3>
+                    <img class="ba-img" src="/img/ba-documents.webp" alt="A magnifying glass over a stack of documents, with one document checked and sent" width="800" height="537" loading="lazy" decoding="async">
+@@@ END
+@@@ FIND
+                    <h3 data-i18n="ba6-title">A property manager’s maintenance requests</h3>
+                    <img class="ba-img" src="/img/ba-maintenance.webp" alt="" width="800" height="537" loading="lazy" decoding="async">
+@@@ REPLACE
+                    <h3 data-i18n="ba6-title">A property manager’s maintenance requests</h3>
+                    <img class="ba-img" src="/img/ba-maintenance.webp" alt="A building with one unit highlighted, notes coming in, and a maintenance checklist with a wrench" width="800" height="537" loading="lazy" decoding="async">
+@@@ END
+@@@ FIND
+                <h2 data-i18n="pricing-title">Small-business AI consulting starting prices</h2>
+                <p class="section-subtitle" data-i18n="pricing-subtitle">Fixed fees, confirmed in writing before any work begins. Prices are in Canadian dollars, before GST and QST. You buy your own AI subscription directly from the vendor, and I confirm what it can do before we start.</p>
+@@@ REPLACE
+                <h2 data-i18n="pricing-title">Small-business AI consulting starting prices</h2>
+                <p class="section-subtitle" data-i18n="pricing-subtitle">Fixed fees, confirmed in writing before any work begins. Prices are in Canadian dollars. You buy your own AI subscription directly from the vendor, and I confirm what it can do before we start.</p>
+@@@ END
+@@@ FILE: js/i18n.js
+@@@ FIND
+    'pricing-title': 'Small-business AI consulting starting prices',
+    'pricing-subtitle': 'Fixed fees, confirmed in writing before any work begins. Prices are in Canadian dollars, before GST and QST. You buy your own AI subscription directly from the vendor, and I confirm what it can do before we start.',
+@@@ REPLACE
+    'pricing-title': 'Small-business AI consulting starting prices',
+    'pricing-subtitle': 'Fixed fees, confirmed in writing before any work begins. Prices are in Canadian dollars. You buy your own AI subscription directly from the vendor, and I confirm what it can do before we start.',
+@@@ END
+@@@ FIND
+    'pricing-title': 'Tarifs de départ pour les services-conseils en IA aux entreprises',
+    'pricing-subtitle': 'Des tarifs fixes, confirmés par écrit avant le début du travail. Les prix sont en dollars canadiens, avant la TPS et la TVQ. Vous achetez votre propre abonnement d’IA directement auprès du fournisseur, et je confirme ce qu’il permet avant de commencer.',
+@@@ REPLACE
+    'pricing-title': 'Tarifs de départ pour les services-conseils en IA aux entreprises',
+    'pricing-subtitle': 'Des tarifs fixes, confirmés par écrit avant le début du travail. Les prix sont en dollars canadiens. Vous achetez votre propre abonnement d’IA directement auprès du fournisseur, et je confirme ce qu’il permet avant de commencer.',
+@@@ END
+@@@ FILE: llms.txt
+@@@ FIND
+Capabilities vary by plan, tool and integration; extra services or paid APIs are explained up front.
+Business starting prices (CAD, before GST and QST; final scope and price confirmed in writing; Seniors tutoring rates do not apply): AI Opportunity Assessment from $900 (up to 5 people; $1,800 for 6 to 20); AI Workflow Setup from $2,000 per workflow; Team Training Session $1,500 for up to 10 people (+$100 per extra person); Starter Bundle $3,950; One-on-One AI Consult $175/hour (sole proprietors and single-owner businesses only, for targeted help instead of a full package). Talks from $500; monthly support $300; extra help $150/hour. The client buys their own AI subscription directly from the vendor.
+@@@ REPLACE
+Capabilities vary by plan, tool and integration; extra services or paid APIs are explained up front.
+Business starting prices (CAD; final scope and price confirmed in writing; Seniors tutoring rates do not apply): AI Opportunity Assessment from $900 (up to 5 people; $1,800 for 6 to 20); AI Workflow Setup from $2,000 per workflow; Team Training Session $1,500 for up to 10 people (+$100 per extra person); Starter Bundle $3,950; One-on-One AI Consult $175/hour (sole proprietors and single-owner businesses only, for targeted help instead of a full package). Talks from $500; monthly support $300; extra help $150/hour. The client buys their own AI subscription directly from the vendor.
+@@@ END
+@@@ FILE: scripts/build_fr_page.py
+@@@ FIND
+FR_SUBS = [
+    ('<a href="#home" class="skip-link">Skip to main content</a>', '<a href="#home" class="skip-link">Passer au contenu principal</a>'),
+@@@ REPLACE
+FR_SUBS = [
+    ('src="/img/ba-quote.webp" alt="A hard hat, handwritten site notes, a tape measure and a finished quote with a checkmark"', 'src="/img/ba-quote.webp" alt="Un casque de chantier, des notes manuscrites prises sur place, un ruban à mesurer et une soumission terminée avec une coche"'),
+    ('src="/img/ba-updates.webp" alt="A week highlighted in a calendar beside a checklist, with emails going out to clients"', 'src="/img/ba-updates.webp" alt="Une semaine mise en évidence dans un calendrier, à côté d’une liste de tâches, et des courriels envoyés aux clients"'),
+    ('src="/img/ba-followup.webp" alt="A phone call turned into a follow-up email and a completed to-do list"', 'src="/img/ba-followup.webp" alt="Un appel téléphonique transformé en courriel de suivi et en liste de tâches complétée"'),
+    ('src="/img/ba-advisor.webp" alt="Notes, a bar chart and an open ledger turned into a one-page report"', 'src="/img/ba-advisor.webp" alt="Des notes, un graphique à barres et un registre ouvert réunis en un rapport d’une page"'),
+    ('src="/img/ba-documents.webp" alt="A magnifying glass over a stack of documents, with one document checked and sent"', 'src="/img/ba-documents.webp" alt="Une loupe au-dessus d’une pile de documents, dont un est vérifié et envoyé"'),
+    ('src="/img/ba-maintenance.webp" alt="A building with one unit highlighted, notes coming in, and a maintenance checklist with a wrench"', 'src="/img/ba-maintenance.webp" alt="Un immeuble dont une unité est mise en évidence, des notes entrantes et une liste d’entretien avec une clé à molette"'),
+    ('<a href="#home" class="skip-link">Skip to main content</a>', '<a href="#home" class="skip-link">Passer au contenu principal</a>'),
+@@@ END
+@@@ FILE: scripts/pages_data.py
+@@@ FIND
+<p>There is no shortage of AI tools, platforms and advice. But figuring out what actually makes sense for your business is another matter.</p>
+<figure style="margin:1.4rem 0"><img src="/img/svc-consulting.webp" width="800" height="537" alt="" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+@@@ REPLACE
+<p>There is no shortage of AI tools, platforms and advice. But figuring out what actually makes sense for your business is another matter.</p>
+<figure style="margin:1.4rem 0"><img src="/img/svc-consulting.webp" width="800" height="537" alt="A checklist with every item ticked, reviewed under a magnifying glass" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+@@@ END
+@@@ FIND
+<p>Les outils d’IA, les plateformes et les conseils ne manquent pas. Mais savoir ce qui est réellement pertinent pour votre entreprise, c’est une autre histoire.</p>
+<figure style="margin:1.4rem 0"><img src="/img/svc-consulting.webp" width="800" height="537" alt="" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+@@@ REPLACE
+<p>Les outils d’IA, les plateformes et les conseils ne manquent pas. Mais savoir ce qui est réellement pertinent pour votre entreprise, c’est une autre histoire.</p>
+<figure style="margin:1.4rem 0"><img src="/img/svc-consulting.webp" width="800" height="537" alt="Une liste de vérification dont chaque point est coché, examinée à la loupe" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+@@@ END
+@@@ FIND
+<p>ChatGPT, Google Gemini, Microsoft Copilot and Claude can all help with everyday business tasks. But which one makes sense for your business? Are you using the tools you already pay for effectively? And are you getting the right value from your subscriptions?</p>
+<figure style="margin:1.4rem 0"><img src="/img/svc-platforms.webp" width="800" height="537" alt="" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+@@@ REPLACE
+<p>ChatGPT, Google Gemini, Microsoft Copilot and Claude can all help with everyday business tasks. But which one makes sense for your business? Are you using the tools you already pay for effectively? And are you getting the right value from your subscriptions?</p>
+<figure style="margin:1.4rem 0"><img src="/img/svc-platforms.webp" width="800" height="537" alt="Three chat bubbles converging into one shared checklist" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+@@@ END
+@@@ FIND
+<p>ChatGPT, Google Gemini, Microsoft Copilot et Claude peuvent tous vous aider dans vos tâches professionnelles. Mais lequel convient à votre entreprise? Utilisez-vous efficacement les outils pour lesquels vous payez déjà? Et vos abonnements vous offrent-ils réellement la valeur recherchée?</p>
+<figure style="margin:1.4rem 0"><img src="/img/svc-platforms.webp" width="800" height="537" alt="" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+@@@ REPLACE
+<p>ChatGPT, Google Gemini, Microsoft Copilot et Claude peuvent tous vous aider dans vos tâches professionnelles. Mais lequel convient à votre entreprise? Utilisez-vous efficacement les outils pour lesquels vous payez déjà? Et vos abonnements vous offrent-ils réellement la valeur recherchée?</p>
+<figure style="margin:1.4rem 0"><img src="/img/svc-platforms.webp" width="800" height="537" alt="Trois bulles de conversation qui convergent vers une seule liste partagée" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+@@@ END
+@@@ FIND
+<p>Do you find yourself answering the same customer questions, preparing similar emails, chasing documents or updating spreadsheets over and over?</p>
+<figure style="margin:1.4rem 0"><img src="/img/svc-automation.webp" width="800" height="537" alt="" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+@@@ REPLACE
+<p>Do you find yourself answering the same customer questions, preparing similar emails, chasing documents or updating spreadsheets over and over?</p>
+<figure style="margin:1.4rem 0"><img src="/img/svc-automation.webp" width="800" height="537" alt="A document becoming a completed checklist that sends an email" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+@@@ END
+@@@ FIND
+<p>Vous répondez souvent aux mêmes questions de clients? Vous préparez des courriels semblables, faites des suivis, rassemblez des documents ou mettez à jour des feuilles de calcul encore et encore?</p>
+<figure style="margin:1.4rem 0"><img src="/img/svc-automation.webp" width="800" height="537" alt="" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+@@@ REPLACE
+<p>Vous répondez souvent aux mêmes questions de clients? Vous préparez des courriels semblables, faites des suivis, rassemblez des documents ou mettez à jour des feuilles de calcul encore et encore?</p>
+<figure style="margin:1.4rem 0"><img src="/img/svc-automation.webp" width="800" height="537" alt="Un document qui devient une liste de vérification complétée et qui envoie un courriel" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+@@@ END
+@@@ FIND
+<p>AI can do more than answer questions or help write an email. With the right setup, an AI agent can work through a series of steps, use information you provide, and help complete a defined business task.</p>
+<figure style="margin:1.4rem 0"><img src="/img/svc-agents.webp" width="800" height="537" alt="" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+@@@ REPLACE
+<p>AI can do more than answer questions or help write an email. With the right setup, an AI agent can work through a series of steps, use information you provide, and help complete a defined business task.</p>
+<figure style="margin:1.4rem 0"><img src="/img/svc-agents.webp" width="800" height="537" alt="A document moving through a list and a check to a person who takes the task" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+@@@ END
+@@@ FIND
+<p>L’IA peut faire plus que répondre à des questions ou vous aider à rédiger un courriel. Avec une configuration adaptée, un agent IA peut suivre plusieurs étapes, utiliser les renseignements que vous lui fournissez et contribuer à accomplir une tâche précise dans votre entreprise.</p>
+<figure style="margin:1.4rem 0"><img src="/img/svc-agents.webp" width="800" height="537" alt="" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+@@@ REPLACE
+<p>L’IA peut faire plus que répondre à des questions ou vous aider à rédiger un courriel. Avec une configuration adaptée, un agent IA peut suivre plusieurs étapes, utiliser les renseignements que vous lui fournissez et contribuer à accomplir une tâche précise dans votre entreprise.</p>
+<figure style="margin:1.4rem 0"><img src="/img/svc-agents.webp" width="800" height="537" alt="Un document qui passe par une liste et une validation avant d’être remis à une personne" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+@@@ END
+@@@ FIND
+<p>Your business may already have access to ChatGPT, Google Gemini, Microsoft Copilot or Claude. But having access to AI doesn’t automatically mean your team knows how to use it effectively.</p>
+<figure style="margin:1.4rem 0"><img src="/img/svc-training.webp" width="800" height="537" alt="" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+@@@ REPLACE
+<p>Your business may already have access to ChatGPT, Google Gemini, Microsoft Copilot or Claude. But having access to AI doesn’t automatically mean your team knows how to use it effectively.</p>
+<figure style="margin:1.4rem 0"><img src="/img/svc-training.webp" width="800" height="537" alt="An open workbook, a slide and a laptop from a hands-on training session" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+@@@ END
+@@@ FIND
+<p>Votre entreprise a peut-être déjà accès à ChatGPT, Google Gemini, Microsoft Copilot ou Claude. Mais avoir accès à l’IA ne signifie pas automatiquement que votre équipe sait l’utiliser efficacement.</p>
+<figure style="margin:1.4rem 0"><img src="/img/svc-training.webp" width="800" height="537" alt="" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+@@@ REPLACE
+<p>Votre entreprise a peut-être déjà accès à ChatGPT, Google Gemini, Microsoft Copilot ou Claude. Mais avoir accès à l’IA ne signifie pas automatiquement que votre équipe sait l’utiliser efficacement.</p>
+<figure style="margin:1.4rem 0"><img src="/img/svc-training.webp" width="800" height="537" alt="Un cahier d’exercices ouvert, une diapositive et un portable, le matériel d’une formation pratique" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+@@@ END
+@@@ FIND
+[[GLANCE]]
+<figure style="margin:1.4rem 0"><img src="/img/guide-clinics.webp" width="800" height="537" alt="" loading="lazy" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<h2>Who this is for</h2>
+@@@ REPLACE
+[[GLANCE]]
+<figure style="margin:1.4rem 0"><img src="/img/guide-clinics.webp" width="800" height="537" alt="A calendar with one day highlighted, leading to a confirmed reminder and a short note" loading="lazy" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<h2>Who this is for</h2>
+@@@ END
+@@@ FIND
+[[GLANCE]]
+<figure style="margin:1.4rem 0"><img src="/img/guide-clinics.webp" width="800" height="537" alt="" loading="lazy" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<h2>À qui s’adresse ce guide</h2>
+@@@ REPLACE
+[[GLANCE]]
+<figure style="margin:1.4rem 0"><img src="/img/guide-clinics.webp" width="800" height="537" alt="Un calendrier dont une journée est mise en évidence, menant à un rappel confirmé et à une courte note" loading="lazy" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<h2>À qui s’adresse ce guide</h2>
+@@@ END
+@@@ FIND
+[[GLANCE]]
+<figure style="margin:1.4rem 0"><img src="/img/ba-documents.webp" width="800" height="537" alt="" loading="lazy" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<h2>Who this is for</h2>
+@@@ REPLACE
+[[GLANCE]]
+<figure style="margin:1.4rem 0"><img src="/img/ba-documents.webp" width="800" height="537" alt="A magnifying glass over a stack of documents, with one document checked and sent" loading="lazy" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<h2>Who this is for</h2>
+@@@ END
+@@@ FIND
+[[GLANCE]]
+<figure style="margin:1.4rem 0"><img src="/img/ba-documents.webp" width="800" height="537" alt="" loading="lazy" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<h2>À qui s’adresse ce guide</h2>
+@@@ REPLACE
+[[GLANCE]]
+<figure style="margin:1.4rem 0"><img src="/img/ba-documents.webp" width="800" height="537" alt="Une loupe au-dessus d’une pile de documents, dont un est vérifié et envoyé" loading="lazy" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<h2>À qui s’adresse ce guide</h2>
+@@@ END
+@@@ FIND
+[[GLANCE]]
+<figure style="margin:1.4rem 0"><img src="/img/ba-maintenance.webp" width="800" height="537" alt="" loading="lazy" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<h2>Who this is for</h2>
+@@@ REPLACE
+[[GLANCE]]
+<figure style="margin:1.4rem 0"><img src="/img/ba-maintenance.webp" width="800" height="537" alt="A building with one unit highlighted, notes coming in, and a maintenance checklist with a wrench" loading="lazy" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<h2>Who this is for</h2>
+@@@ END
+@@@ FIND
+[[GLANCE]]
+<figure style="margin:1.4rem 0"><img src="/img/ba-maintenance.webp" width="800" height="537" alt="" loading="lazy" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<h2>À qui s’adresse ce guide</h2>
+@@@ REPLACE
+[[GLANCE]]
+<figure style="margin:1.4rem 0"><img src="/img/ba-maintenance.webp" width="800" height="537" alt="Un immeuble dont une unité est mise en évidence, des notes entrantes et une liste d’entretien avec une clé à molette" loading="lazy" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<h2>À qui s’adresse ce guide</h2>
+@@@ END
+@@@ APPEND: docs/HISTORY.md
+- 2026-12-27: removed the GST/QST clause from the pricing subtitle (EN, FR) and llms.txt; gave the twelve content images real alt text in English and French (header logo and hub badge stay alt="" as decoration).
+@@@ END
