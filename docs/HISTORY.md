@@ -34,3 +34,4 @@ Free Claude reads only full raw.githubusercontent.com links; add `?r=N` to bypas
 - 2026-12-05: first live change-file robot run in this repo (test from the final audit): applied, checked and committed by the robot.
 - 2026-12-27: Business rates now have one labelled home (new heading and a note that Seniors tutoring rates do not apply); the ROI line says $60 an hour is an assumed staff cost, not a consulting fee; llms.txt heading says the same. No amount changed.
 - 2026-12-27: added a fifth price card (price5-*), One-on-One AI Consult at $175 an hour for sole proprietors and single-owner businesses, and the same rate in llms.txt (approved by Robert). No other price changed.
+- 2026-12-27: removed the GST/QST clause from the pricing subtitle (EN, FR) and llms.txt; gave the twelve content images real alt text in English and French (header logo and hub badge stay alt="" as decoration).

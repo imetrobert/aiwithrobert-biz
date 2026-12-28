@@ -66,6 +66,12 @@ FR_OG_DESC = ("Consultation en IA et automatisation des flux de travail pour les
 # JSON-LD). Each (english_as_it_appears_in_index.html, french) pair must match
 # exactly once or more — the build fails loudly if index.html drifts.
 FR_SUBS = [
+    ('src="/img/ba-quote.webp" alt="A hard hat, handwritten site notes, a tape measure and a finished quote with a checkmark"', 'src="/img/ba-quote.webp" alt="Un casque de chantier, des notes manuscrites prises sur place, un ruban à mesurer et une soumission terminée avec une coche"'),
+    ('src="/img/ba-updates.webp" alt="A week highlighted in a calendar beside a checklist, with emails going out to clients"', 'src="/img/ba-updates.webp" alt="Une semaine mise en évidence dans un calendrier, à côté d’une liste de tâches, et des courriels envoyés aux clients"'),
+    ('src="/img/ba-followup.webp" alt="A phone call turned into a follow-up email and a completed to-do list"', 'src="/img/ba-followup.webp" alt="Un appel téléphonique transformé en courriel de suivi et en liste de tâches complétée"'),
+    ('src="/img/ba-advisor.webp" alt="Notes, a bar chart and an open ledger turned into a one-page report"', 'src="/img/ba-advisor.webp" alt="Des notes, un graphique à barres et un registre ouvert réunis en un rapport d’une page"'),
+    ('src="/img/ba-documents.webp" alt="A magnifying glass over a stack of documents, with one document checked and sent"', 'src="/img/ba-documents.webp" alt="Une loupe au-dessus d’une pile de documents, dont un est vérifié et envoyé"'),
+    ('src="/img/ba-maintenance.webp" alt="A building with one unit highlighted, notes coming in, and a maintenance checklist with a wrench"', 'src="/img/ba-maintenance.webp" alt="Un immeuble dont une unité est mise en évidence, des notes entrantes et une liste d’entretien avec une clé à molette"'),
     ('<a href="#home" class="skip-link">Skip to main content</a>', '<a href="#home" class="skip-link">Passer au contenu principal</a>'),
     ('aria-label="AI With Robert for Business — back to top"', 'aria-label="AI With Robert pour entreprises — retour en haut de la page"'),
     ('aria-label="Language"', 'aria-label="Langue"'),

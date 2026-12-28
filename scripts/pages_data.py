@@ -15,7 +15,7 @@ PAGES = [
     intro="Practical AI consulting for independent professionals and small businesses.",
     body="""
 <p>There is no shortage of AI tools, platforms and advice. But figuring out what actually makes sense for your business is another matter.</p>
-<figure style="margin:1.4rem 0"><img src="/img/svc-consulting.webp" width="800" height="537" alt="" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<figure style="margin:1.4rem 0"><img src="/img/svc-consulting.webp" width="800" height="537" alt="A checklist with every item ticked, reviewed under a magnifying glass" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
 <p>You might be wondering whether ChatGPT, Gemini, Microsoft Copilot or Claude could help your business. Perhaps you’re already paying for one or more AI subscriptions but aren’t getting much value from them. Or you have recurring tasks that take too much time and wonder whether AI could make them easier.</p>
 <p>I help independent professionals and small businesses understand where AI can make a practical difference, which tools are worth considering and what to do next.</p>
 <p>The goal isn’t to introduce AI for its own sake. It’s to find useful improvements that make sense for your business, your budget and the way you work.</p>
@@ -108,7 +108,7 @@ PAGES = [
     intro="Des conseils pratiques en intelligence artificielle pour les professionnels autonomes et les petites entreprises.",
     body="""
 <p>Les outils d’IA, les plateformes et les conseils ne manquent pas. Mais savoir ce qui est réellement pertinent pour votre entreprise, c’est une autre histoire.</p>
-<figure style="margin:1.4rem 0"><img src="/img/svc-consulting.webp" width="800" height="537" alt="" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<figure style="margin:1.4rem 0"><img src="/img/svc-consulting.webp" width="800" height="537" alt="Une liste de vérification dont chaque point est coché, examinée à la loupe" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
 <p>Vous vous demandez peut-être si ChatGPT, Gemini, Microsoft Copilot ou Claude pourrait vous aider. Vous payez peut-être déjà un ou plusieurs abonnements à des outils d’IA sans en tirer pleinement profit. Ou encore, certaines tâches répétitives vous prennent trop de temps et vous aimeriez savoir si l’IA pourrait vous simplifier la vie.</p>
 <p>Je vous aide à déterminer où l’IA peut apporter une réelle valeur à votre entreprise, quels outils méritent votre attention et quelles étapes envisager.</p>
 <p>L’objectif n’est pas d’intégrer l’IA simplement pour suivre la tendance. Il s’agit de trouver des améliorations utiles qui correspondent à votre réalité, à votre budget et à votre façon de travailler.</p>
@@ -204,7 +204,7 @@ PAGES = [
     intro="Practical advice to help your business choose and use the right AI tools.",
     body="""
 <p>ChatGPT, Google Gemini, Microsoft Copilot and Claude can all help with everyday business tasks. But which one makes sense for your business? Are you using the tools you already pay for effectively? And are you getting the right value from your subscriptions?</p>
-<figure style="margin:1.4rem 0"><img src="/img/svc-platforms.webp" width="800" height="537" alt="" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<figure style="margin:1.4rem 0"><img src="/img/svc-platforms.webp" width="800" height="537" alt="Three chat bubbles converging into one shared checklist" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
 <p>You don’t need to subscribe to every platform or become an AI expert to benefit from these tools.</p>
 <p>I help independent professionals and small businesses understand their options, choose suitable AI platforms and get more practical value from the tools they already use.</p>
 <p>The focus is on your day-to-day work, not on promoting a particular product.</p>
@@ -310,7 +310,7 @@ PAGES = [
     intro="Des conseils pratiques pour choisir et utiliser les bons outils d’IA dans votre entreprise.",
     body="""
 <p>ChatGPT, Google Gemini, Microsoft Copilot et Claude peuvent tous vous aider dans vos tâches professionnelles. Mais lequel convient à votre entreprise? Utilisez-vous efficacement les outils pour lesquels vous payez déjà? Et vos abonnements vous offrent-ils réellement la valeur recherchée?</p>
-<figure style="margin:1.4rem 0"><img src="/img/svc-platforms.webp" width="800" height="537" alt="" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<figure style="margin:1.4rem 0"><img src="/img/svc-platforms.webp" width="800" height="537" alt="Trois bulles de conversation qui convergent vers une seule liste partagée" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
 <p>Vous n’avez pas besoin de vous abonner à toutes les plateformes ni de devenir spécialiste de l’IA pour en profiter.</p>
 <p>J’aide les professionnels autonomes et les petites entreprises à comprendre leurs options, à choisir les plateformes d’IA qui leur conviennent et à tirer davantage profit des outils qu’ils utilisent déjà.</p>
 <p>L’objectif est de répondre à vos besoins quotidiens, pas de promouvoir un produit en particulier.</p>
@@ -419,7 +419,7 @@ PAGES = [
     intro="Turn everyday tasks into practical AI-assisted workflows.",
     body="""
 <p>Do you find yourself answering the same customer questions, preparing similar emails, chasing documents or updating spreadsheets over and over?</p>
-<figure style="margin:1.4rem 0"><img src="/img/svc-automation.webp" width="800" height="537" alt="" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<figure style="margin:1.4rem 0"><img src="/img/svc-automation.webp" width="800" height="537" alt="A document becoming a completed checklist that sends an email" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
 <p>These tasks may seem small individually, but they take time away from running your business.</p>
 <p>I help independent professionals and small businesses identify repetitive work and turn it into practical, documented workflows using AI and automation.</p>
 <p>The goal isn’t to automate everything. It’s to make the right tasks easier, faster and more consistent.</p>
@@ -548,7 +548,7 @@ PAGES = [
     intro="Transformez vos tâches répétitives en processus pratiques avec l’aide de l’IA.",
     body="""
 <p>Vous répondez souvent aux mêmes questions de clients? Vous préparez des courriels semblables, faites des suivis, rassemblez des documents ou mettez à jour des feuilles de calcul encore et encore?</p>
-<figure style="margin:1.4rem 0"><img src="/img/svc-automation.webp" width="800" height="537" alt="" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<figure style="margin:1.4rem 0"><img src="/img/svc-automation.webp" width="800" height="537" alt="Un document qui devient une liste de vérification complétée et qui envoie un courriel" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
 <p>Ces petites tâches peuvent finir par prendre beaucoup de temps, au détriment des activités importantes de votre entreprise.</p>
 <p>J’aide les professionnels autonomes et les petites entreprises à repérer les tâches répétitives et à les transformer en processus pratiques et documentés, avec l’aide de l’IA et de l’automatisation.</p>
 <p>Le but n’est pas de tout automatiser. C’est de simplifier les bonnes tâches et de rendre le travail plus efficace et plus constant.</p>
@@ -680,7 +680,7 @@ PAGES = [
     intro="Practical AI agents that help handle multi-step business tasks, with people staying in control.",
     body="""
 <p>AI can do more than answer questions or help write an email. With the right setup, an AI agent can work through a series of steps, use information you provide, and help complete a defined business task.</p>
-<figure style="margin:1.4rem 0"><img src="/img/svc-agents.webp" width="800" height="537" alt="" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<figure style="margin:1.4rem 0"><img src="/img/svc-agents.webp" width="800" height="537" alt="A document moving through a list and a check to a person who takes the task" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
 <p>For an independent professional or small business, that might mean organizing incoming customer requests, preparing information for a quote, reviewing documents, or helping manage recurring administrative work.</p>
 <p>You don’t need a complicated AI system to get started. The important thing is finding a task where an agent can make a useful difference.</p>
 <p data-cap="hide"><a class="btn" href="/#feas-check">Start with a free feasibility check</a></p>
@@ -777,7 +777,7 @@ PAGES = [
     intro="Des agents IA pratiques pour accomplir des tâches en plusieurs étapes, tout en gardant le contrôle.",
     body="""
 <p>L’IA peut faire plus que répondre à des questions ou vous aider à rédiger un courriel. Avec une configuration adaptée, un agent IA peut suivre plusieurs étapes, utiliser les renseignements que vous lui fournissez et contribuer à accomplir une tâche précise dans votre entreprise.</p>
-<figure style="margin:1.4rem 0"><img src="/img/svc-agents.webp" width="800" height="537" alt="" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<figure style="margin:1.4rem 0"><img src="/img/svc-agents.webp" width="800" height="537" alt="Un document qui passe par une liste et une validation avant d’être remis à une personne" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
 <p>Pour un professionnel autonome ou une petite entreprise, cela pourrait vouloir dire organiser les demandes de clients, préparer les renseignements nécessaires à une soumission, examiner des documents ou faciliter certaines tâches administratives récurrentes.</p>
 <p>Vous n’avez pas besoin d’un système d’IA compliqué pour commencer. L’essentiel est de trouver une tâche pour laquelle un agent pourrait réellement vous être utile.</p>
 <p data-cap="hide"><a class="btn" href="/fr/#feas-check">Commencez par une évaluation gratuite de faisabilité</a></p>
@@ -878,7 +878,7 @@ PAGES = [
     intro="Practical, hands-on AI training built around the tools and tasks your business actually uses.",
     body="""
 <p>Your business may already have access to ChatGPT, Google Gemini, Microsoft Copilot or Claude. But having access to AI doesn’t automatically mean your team knows how to use it effectively.</p>
-<figure style="margin:1.4rem 0"><img src="/img/svc-training.webp" width="800" height="537" alt="" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<figure style="margin:1.4rem 0"><img src="/img/svc-training.webp" width="800" height="537" alt="An open workbook, a slide and a laptop from a hands-on training session" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
 <p>People may be experimenting with prompts, using AI to rewrite emails or trying to summarize documents, without knowing what else is possible or how to get consistent results.</p>
 <p>I provide practical AI training for independent professionals and small businesses. We work with the tools you already use and explore how AI can help with everyday tasks, communication and administration.</p>
 <p>The goal is simple: help people feel more confident using AI and apply what they learn to their actual work.</p>
@@ -978,7 +978,7 @@ PAGES = [
     intro="Une formation pratique en IA adaptée aux outils et aux tâches que votre entreprise utilise réellement.",
     body="""
 <p>Votre entreprise a peut-être déjà accès à ChatGPT, Google Gemini, Microsoft Copilot ou Claude. Mais avoir accès à l’IA ne signifie pas automatiquement que votre équipe sait l’utiliser efficacement.</p>
-<figure style="margin:1.4rem 0"><img src="/img/svc-training.webp" width="800" height="537" alt="" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<figure style="margin:1.4rem 0"><img src="/img/svc-training.webp" width="800" height="537" alt="Un cahier d’exercices ouvert, une diapositive et un portable, le matériel d’une formation pratique" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
 <p>Certaines personnes expérimentent avec des consignes, utilisent l’IA pour reformuler des courriels ou essaient de résumer des documents, sans savoir ce qu’elles pourraient faire de plus ni comment obtenir des résultats constants.</p>
 <p>J’offre de la formation pratique en IA aux professionnels autonomes et aux petites entreprises. Nous travaillons avec les outils que vous utilisez déjà et explorons comment l’IA peut vous aider dans vos tâches quotidiennes, vos communications et votre travail administratif.</p>
 <p>L’objectif est simple : aider les gens à utiliser l’IA avec plus d’assurance et à appliquer ce qu’ils apprennent dans leur travail.</p>
@@ -1435,7 +1435,7 @@ PAGES = [
     body="""
 <p><strong>Short answer:</strong> A small clinic can use an affordable AI plan to draft repetitive, non-clinical front-desk writing, such as appointment reminders, new-patient information sheets, closure notices and replies to common questions. Staff review every message, and patient information stays out of general AI tools.</p>
 [[GLANCE]]
-<figure style="margin:1.4rem 0"><img src="/img/guide-clinics.webp" width="800" height="537" alt="" loading="lazy" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<figure style="margin:1.4rem 0"><img src="/img/guide-clinics.webp" width="800" height="537" alt="A calendar with one day highlighted, leading to a confirmed reminder and a short note" loading="lazy" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
 <h2>Who this is for</h2>
 <p>This guide is for independent dental, physiotherapy, optometry and wellness clinics with up to 20 people, including clinic owners, administrators and front-desk staff. It focuses on everyday administrative and communication tasks, not clinical decisions or patient care. The guidance applies to clinics across Montréal and Greater Montréal.</p>
 <p>AI With Robert for Business is an independent Montréal practice helping independent professionals and small businesses of up to 20 people get more value from affordable AI subscriptions. Its primary service area is Montréal’s West End, including Côte-Saint-Luc, Hampstead, Westmount, Montréal-Ouest and communities west to Pointe-Claire, with services also available across Greater Montréal.</p>
@@ -1483,7 +1483,7 @@ PAGES = [
     body="""
 <p><strong>En bref :</strong> Une petite clinique peut utiliser un forfait d’IA abordable pour préparer les textes répétitifs et non cliniques de l’accueil, comme les rappels de rendez-vous, les fiches pour les nouveaux patients, les avis de fermeture et les réponses aux questions courantes. Le personnel relit chaque message et les renseignements sur les patients restent à l’écart des outils d’IA généralistes.</p>
 [[GLANCE]]
-<figure style="margin:1.4rem 0"><img src="/img/guide-clinics.webp" width="800" height="537" alt="" loading="lazy" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<figure style="margin:1.4rem 0"><img src="/img/guide-clinics.webp" width="800" height="537" alt="Un calendrier dont une journée est mise en évidence, menant à un rappel confirmé et à une courte note" loading="lazy" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
 <h2>À qui s’adresse ce guide</h2>
 <p>Ce guide s’adresse aux cliniques indépendantes de dentisterie, de physiothérapie, d’optométrie et de bien-être qui comptent jusqu’à 20 personnes, notamment aux propriétaires, aux gestionnaires et au personnel d’accueil. Il porte sur les tâches administratives et les communications courantes, et non sur les décisions cliniques ou les soins aux patients. Ces repères s’appliquent aux cliniques de Montréal et du Grand Montréal.</p>
 <p>AI With Robert pour entreprises est une pratique indépendante de Montréal qui aide les professionnels autonomes et les petites entreprises de 20 personnes ou moins à tirer davantage de valeur des forfaits d’IA abordables. Son territoire de service principal couvre l’ouest de Montréal, notamment Côte-Saint-Luc, Hampstead, Westmount, Montréal-Ouest et les municipalités jusqu’à Pointe-Claire. Des services sont également offerts dans le Grand Montréal.</p>
@@ -1534,7 +1534,7 @@ PAGES = [
     body="""
 <p><strong>Short answer:</strong> Small accounting, notary, legal and advisory offices can use an affordable AI plan to prepare routine administrative drafts, such as document requests, meeting summaries and plain-language explanations of public information. AI can help with drafting and organization, but it should not replace professional judgment, prepare or approve tax returns, or produce legal documents without appropriate professional review.</p>
 [[GLANCE]]
-<figure style="margin:1.4rem 0"><img src="/img/ba-documents.webp" width="800" height="537" alt="" loading="lazy" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<figure style="margin:1.4rem 0"><img src="/img/ba-documents.webp" width="800" height="537" alt="A magnifying glass over a stack of documents, with one document checked and sent" loading="lazy" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
 <h2>Who this is for</h2>
 <p>This guide is for independent accounting, notary, legal and advisory offices with up to 20 people, including owners, professionals and administrative staff. It focuses on routine communication, document organization and administrative work, not professional advice or decisions that require a qualified practitioner’s judgment. The guidance applies to offices across Montréal and Greater Montréal.</p>
 <p>AI With Robert for Business is an independent Montréal practice helping independent professionals and small businesses of up to 20 people get more value from affordable AI subscriptions. Its primary service area is Montréal’s West End, including Côte-Saint-Luc, Hampstead, Westmount, Montréal-Ouest and communities west to Pointe-Claire, with services also available across Greater Montréal.</p>
@@ -1582,7 +1582,7 @@ PAGES = [
     body="""
 <p><strong>En bref :</strong> Les petits bureaux de comptables, de notaires, d’avocats et de conseillers peuvent utiliser un forfait d’IA abordable pour préparer des ébauches administratives courantes, comme des demandes de documents, des comptes rendus de réunion et des explications en langage clair de renseignements publics. L’IA peut aider à rédiger et à organiser l’information, mais elle ne remplace pas le jugement professionnel et ne devrait pas servir à préparer ou à approuver des déclarations de revenus ni à produire des documents juridiques sans une révision professionnelle appropriée.</p>
 [[GLANCE]]
-<figure style="margin:1.4rem 0"><img src="/img/ba-documents.webp" width="800" height="537" alt="" loading="lazy" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<figure style="margin:1.4rem 0"><img src="/img/ba-documents.webp" width="800" height="537" alt="Une loupe au-dessus d’une pile de documents, dont un est vérifié et envoyé" loading="lazy" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
 <h2>À qui s’adresse ce guide</h2>
 <p>Ce guide s’adresse aux bureaux indépendants de comptabilité, de notariat, de services juridiques et de conseil qui comptent jusqu’à 20 personnes, notamment aux propriétaires, aux professionnels et au personnel administratif. Il porte sur les communications courantes, l’organisation des documents et les tâches administratives, et non sur les conseils professionnels ou les décisions qui exigent le jugement d’un spécialiste qualifié. Ces repères s’appliquent aux bureaux de Montréal et du Grand Montréal.</p>
 <p>AI With Robert pour entreprises est une pratique indépendante de Montréal qui aide les professionnels autonomes et les petites entreprises de 20 personnes ou moins à tirer davantage de valeur des forfaits d’IA abordables. Son territoire de service principal couvre l’ouest de Montréal, notamment Côte-Saint-Luc, Hampstead, Westmount, Montréal-Ouest et les municipalités jusqu’à Pointe-Claire. Des services sont également offerts dans le Grand Montréal.</p>
@@ -1633,7 +1633,7 @@ PAGES = [
     body="""
 <p><strong>Short answer:</strong> Real estate brokers and condo managers can use an affordable AI plan to prepare first drafts of property listings, bilingual notices, responses to routine enquiries and meeting minutes. A person must check every draft for accuracy, confidentiality and suitability before it is shared. AI should not make property claims, legal decisions or commitments on behalf of a broker, manager or co-ownership board.</p>
 [[GLANCE]]
-<figure style="margin:1.4rem 0"><img src="/img/ba-maintenance.webp" width="800" height="537" alt="" loading="lazy" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<figure style="margin:1.4rem 0"><img src="/img/ba-maintenance.webp" width="800" height="537" alt="A building with one unit highlighted, notes coming in, and a maintenance checklist with a wrench" loading="lazy" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
 <h2>Who this is for</h2>
 <p>This guide is for independent real estate brokers and small property or condo-management businesses with up to 20 people, including brokers, property managers and administrative staff. It focuses on routine communications, listing drafts, notices and meeting administration, not property valuations, legal advice or decisions that require professional judgment. The guidance applies to professionals across Montréal and Greater Montréal.</p>
 <p>AI With Robert for Business is an independent Montréal practice helping independent professionals and small businesses of up to 20 people get more value from affordable AI subscriptions. Its primary service area is Montréal’s West End, including Côte-Saint-Luc, Hampstead, Westmount, Montréal-Ouest and communities west to Pointe-Claire, with services also available across Greater Montréal.</p>
@@ -1682,7 +1682,7 @@ PAGES = [
     body="""
 <p><strong>En bref :</strong> Les courtiers immobiliers et les gestionnaires de copropriétés peuvent utiliser un forfait d’IA abordable pour préparer des premières ébauches d’annonces immobilières, d’avis bilingues, de réponses aux demandes courantes et de comptes rendus de réunion. Une personne doit vérifier chaque texte pour en confirmer l’exactitude, la confidentialité et la pertinence avant de le diffuser. L’IA ne devrait pas prendre de décisions juridiques, formuler des affirmations sur une propriété ni prendre d’engagement au nom d’un courtier, d’un gestionnaire de copropriété ou du conseil d’administration du syndicat de copropriété.</p>
 [[GLANCE]]
-<figure style="margin:1.4rem 0"><img src="/img/ba-maintenance.webp" width="800" height="537" alt="" loading="lazy" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<figure style="margin:1.4rem 0"><img src="/img/ba-maintenance.webp" width="800" height="537" alt="Un immeuble dont une unité est mise en évidence, des notes entrantes et une liste d’entretien avec une clé à molette" loading="lazy" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
 <h2>À qui s’adresse ce guide</h2>
 <p>Ce guide s’adresse aux courtiers immobiliers autonomes et aux petites entreprises de gestion immobilière ou de copropriétés qui comptent jusqu’à 20 personnes, notamment aux courtiers, aux gestionnaires immobiliers et au personnel administratif. Il porte sur les communications courantes, les ébauches d’annonces, les avis et l’administration des réunions, et non sur l’évaluation immobilière, les conseils juridiques ou les décisions qui exigent un jugement professionnel. Ces repères s’appliquent aux professionnels de Montréal et du Grand Montréal.</p>
 <p>AI With Robert pour entreprises est une pratique indépendante de Montréal qui aide les professionnels autonomes et les petites entreprises de 20 personnes ou moins à tirer davantage de valeur des forfaits d’IA abordables. Son territoire de service principal couvre l’ouest de Montréal, notamment Côte-Saint-Luc, Hampstead, Westmount, Montréal-Ouest et les municipalités jusqu’à Pointe-Claire. Des services sont également offerts dans le Grand Montréal.</p>
