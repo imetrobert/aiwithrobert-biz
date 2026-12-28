@@ -1,0 +1,65 @@
+@@@ FILE: index.html
+@@@ FIND
+                <div class="faq-qa" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><button class="faq-question" aria-expanded="false" onclick="toggleFaq(this)"><span itemprop="name" data-i18n="faq-q-inperson">Do you work in person or online?</span><span class="faq-chevron" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span></button><div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text" data-i18n="faq-a-inperson">Both. I run in-person workshops and meetings across Greater Montréal, as well as virtual sessions.</p></div></div>
+@@@ REPLACE
+                <div class="faq-qa" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><button class="faq-question" aria-expanded="false" onclick="toggleFaq(this)"><span itemprop="name" data-i18n="faq-q-inperson">Do you work in person or online?</span><span class="faq-chevron" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span></button><div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text" data-i18n="faq-a-inperson">Both. I run in-person workshops and meetings across Greater Montréal, as well as virtual sessions.</p></div></div>
+                <div class="faq-qa" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><button class="faq-question" aria-expanded="false" onclick="toggleFaq(this)"><span itemprop="name" data-i18n="faq-q-csl">Do you offer AI consulting in Côte-Saint-Luc?</span><span class="faq-chevron" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span></button><div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text" data-i18n="faq-a-csl">Yes. I offer practical AI consulting for small businesses in Côte-Saint-Luc and in Montréal’s West End, from Côte-Saint-Luc to Pointe-Claire, in person or online. The rest of Greater Montréal is also served, as a secondary area.</p></div></div>
+                <div class="faq-qa" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><button class="faq-question" aria-expanded="false" onclick="toggleFaq(this)"><span itemprop="name" data-i18n="faq-q-westend">Where can small businesses in Montreal’s West End get AI training for their employees?</span><span class="faq-chevron" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span></button><div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text" data-i18n="faq-a-westend">AI With Robert runs hands-on AI training for employees of small businesses across the West End, from Côte-Saint-Luc to Pointe-Claire, in person at your location or online, and across Greater Montréal.</p></div></div>
+@@@ END
+
+@@@ FILE: index.html
+@@@ FIND
+          "name": "Do you work in person or online?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Both. I run in-person workshops and meetings across Greater Montréal, as well as virtual sessions."
+          }
+@@@ REPLACE
+          "name": "Do you work in person or online?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Both. I run in-person workshops and meetings across Greater Montréal, as well as virtual sessions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you offer AI consulting in Côte-Saint-Luc?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. I offer practical AI consulting for small businesses in Côte-Saint-Luc and in Montréal’s West End, from Côte-Saint-Luc to Pointe-Claire, in person or online. The rest of Greater Montréal is also served, as a secondary area."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can small businesses in Montreal’s West End get AI training for their employees?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AI With Robert runs hands-on AI training for employees of small businesses across the West End, from Côte-Saint-Luc to Pointe-Claire, in person at your location or online, and across Greater Montréal."
+          }
+@@@ END
+
+@@@ FILE: js/i18n.js
+@@@ FIND
+    'faq-a-inperson': 'Both. I run in-person workshops and meetings across Greater Montréal, as well as virtual sessions.',
+@@@ REPLACE
+    'faq-a-inperson': 'Both. I run in-person workshops and meetings across Greater Montréal, as well as virtual sessions.',
+    'faq-q-csl': 'Do you offer AI consulting in Côte-Saint-Luc?',
+    'faq-a-csl': 'Yes. I offer practical AI consulting for small businesses in Côte-Saint-Luc and in Montréal’s West End, from Côte-Saint-Luc to Pointe-Claire, in person or online. The rest of Greater Montréal is also served, as a secondary area.',
+    'faq-q-westend': 'Where can small businesses in Montreal’s West End get AI training for their employees?',
+    'faq-a-westend': 'AI With Robert runs hands-on AI training for employees of small businesses across the West End, from Côte-Saint-Luc to Pointe-Claire, in person at your location or online, and across Greater Montréal.',
+@@@ END
+
+@@@ FILE: js/i18n.js
+@@@ FIND
+    'faq-a-inperson': 'Les deux. J’anime des ateliers et des rencontres en personne dans le Grand Montréal, ainsi que des séances virtuelles.',
+@@@ REPLACE
+    'faq-a-inperson': 'Les deux. J’anime des ateliers et des rencontres en personne dans le Grand Montréal, ainsi que des séances virtuelles.',
+    'faq-q-csl': 'Offrez-vous de la consultation en IA à Côte-Saint-Luc?',
+    'faq-a-csl': 'Oui. J’offre une consultation pratique en IA aux petites entreprises de Côte-Saint-Luc et de l’ouest de Montréal, de Côte-Saint-Luc à Pointe-Claire, en personne ou en ligne. Le reste du Grand Montréal est aussi desservi, comme secteur secondaire.',
+    'faq-q-westend': 'Où les petites entreprises de l’ouest de Montréal peuvent-elles obtenir une formation en IA pour leurs employés?',
+    'faq-a-westend': 'AI With Robert pour entreprises offre une formation pratique en IA aux employés des petites entreprises partout dans l’ouest de Montréal, de Côte-Saint-Luc à Pointe-Claire, en personne dans vos locaux ou en ligne, ainsi que dans le Grand Montréal.',
+@@@ END
+
+@@@ APPEND: docs/HISTORY.md
+- 2026-12-28: added two local FAQ questions (Côte-Saint-Luc consulting, West End employee training) in English and French, with matching FAQPage data.
+@@@ END
