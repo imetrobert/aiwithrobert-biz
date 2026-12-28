@@ -37,3 +37,4 @@ Free Claude reads only full raw.githubusercontent.com links; add `?r=N` to bypas
 - 2026-12-27: removed the GST/QST clause from the pricing subtitle (EN, FR) and llms.txt; gave the twelve content images real alt text in English and French (header logo and hub badge stay alt="" as decoration).
 - 2026-12-28: pricing subtitle now says packages are fixed-fee and the one-on-one consult is hourly; the "Also available" line says the $150 help is follow-up for package clients; fifth price card centred on desktop.
 - 2026-12-28: every published price is now in the home page's LocalBusiness offers (ten offers, plus priceRange), with French versions in FR_SUBS; llms.txt says follow-up help is for clients with a package.
+- 2026-12-28: added two local FAQ questions (Côte-Saint-Luc consulting, West End employee training) in English and French, with matching FAQPage data.
