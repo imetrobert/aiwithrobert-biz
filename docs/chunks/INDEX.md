@@ -5,15 +5,15 @@ then open ONLY that piece's link. Each piece is about 25 KB. To change code, cop
 text from the piece into a change file (FIND) for the REAL file named below, never docs/chunks/.
 Rebuilt automatically on every push (workflow "Chunks for free Claude").
 
-## index.html (93 KB, 1045 lines)
+## index.html (96 KB, 1063 lines)
 
-- part 1: lines 1-512 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/index.html.part1.txt
+- part 1: lines 1-528 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/index.html.part1.txt
   gtag
-- part 2: lines 513-748 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/index.html.part2.txt
+- part 2: lines 529-764 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/index.html.part2.txt
   opportunity, examples, keep, services
-- part 3: lines 749-977 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/index.html.part3.txt
+- part 3: lines 765-993 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/index.html.part3.txt
   process, pricing, speaking, testimonials, video, insights, about
-- part 4: lines 978-1045 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/index.html.part4.txt
+- part 4: lines 994-1063 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/index.html.part4.txt
   contact, faq
 
 ## js/feascheck.js (34 KB, 305 lines)
@@ -23,11 +23,11 @@ Rebuilt automatically on every push (workflow "Chunks for free Claude").
 - part 2: lines 191-305 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/js__feascheck.js.part2.txt
   bad, run, finish, save, summary, show, align, stop
 
-## js/i18n.js (64 KB, 522 lines)
+## js/i18n.js (65 KB, 530 lines)
 
-- part 1: lines 1-266 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/js__i18n.js.part1.txt
-- part 2: lines 267-496 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/js__i18n.js.part2.txt
-- part 3: lines 497-522 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/js__i18n.js.part3.txt
+- part 1: lines 1-270 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/js__i18n.js.part1.txt
+- part 2: lines 271-500 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/js__i18n.js.part2.txt
+- part 3: lines 501-530 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/js__i18n.js.part3.txt
 
 ## scripts/build_fr_page.py (34 KB, 557 lines)
 

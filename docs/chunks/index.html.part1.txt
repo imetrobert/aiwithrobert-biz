@@ -1,4 +1,4 @@
-[index.html lines 1-512; generated piece: copy FIND text from here; the change file names index.html]
+[index.html lines 1-528; generated piece: copy FIND text from here; the change file names index.html]
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -404,6 +404,22 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Both. I run in-person workshops and meetings across Greater Montréal, as well as virtual sessions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you offer AI consulting in Côte-Saint-Luc?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. I offer practical AI consulting for small businesses in Côte-Saint-Luc and in Montréal’s West End, from Côte-Saint-Luc to Pointe-Claire, in person or online. The rest of Greater Montréal is also served, as a secondary area."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can small businesses in Montreal’s West End get AI training for their employees?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AI With Robert runs hands-on AI training for employees of small businesses across the West End, from Côte-Saint-Luc to Pointe-Claire, in person at your location or online, and across Greater Montréal."
           }
         },
         {

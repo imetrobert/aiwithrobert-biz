@@ -1,4 +1,4 @@
-[js/i18n.js lines 1-266; generated piece: copy FIND text from here; the change file names js/i18n.js]
+[js/i18n.js lines 1-270; generated piece: copy FIND text from here; the change file names js/i18n.js]
 /**
  * i18n.js — All site translations (AI With Robert for Business)
  * ─────────────────────────────────────────────────────────────────────────────
@@ -253,6 +253,10 @@ const translations = {
     'faq-a-technical': 'No. I work with non-technical owners and staff. If you can use email and a web browser, you can use these solutions.',
     'faq-q-inperson': 'Do you work in person or online?',
     'faq-a-inperson': 'Both. I run in-person workshops and meetings across Greater Montréal, as well as virtual sessions.',
+    'faq-q-csl': 'Do you offer AI consulting in Côte-Saint-Luc?',
+    'faq-a-csl': 'Yes. I offer practical AI consulting for small businesses in Côte-Saint-Luc and in Montréal’s West End, from Côte-Saint-Luc to Pointe-Claire, in person or online. The rest of Greater Montréal is also served, as a secondary area.',
+    'faq-q-westend': 'Where can small businesses in Montreal’s West End get AI training for their employees?',
+    'faq-a-westend': 'AI With Robert runs hands-on AI training for employees of small businesses across the West End, from Côte-Saint-Luc to Pointe-Claire, in person at your location or online, and across Greater Montréal.',
     'faq-q-results': 'How quickly will we see results?',
     'faq-a-results': 'Training gives your team skills they can use the next day. Workflow projects typically start saving time within a few weeks, depending on scope.',
     'faq-q-french': 'Are services available in French?',

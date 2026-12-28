@@ -1,4 +1,4 @@
-[js/i18n.js lines 497-522; generated piece: copy FIND text from here; the change file names js/i18n.js]
+[js/i18n.js lines 501-530; generated piece: copy FIND text from here; the change file names js/i18n.js]
     'faq-q-cost': 'Combien cela coûte-t-il?',
     'faq-a-cost': 'Les prix de départ sont indiqués dans la section Tarifs. Chaque entreprise est différente : chaque projet est défini à l’avance et vous connaissez le coût final avant de commencer. Si ce que vous souhaitez dépasse ce que votre forfait d’IA permet, je vous le dis franchement et nous l’écartons ou envisageons un autre forfait. Nous discutons des options après votre évaluation gratuite de faisabilité, lors de l’appel gratuit de 15 minutes, facultatif. Les séances de suivi pour peaufiner ou élargir ce que nous avons mis en place sont définies de la même façon.',
     'faq-q-measure': 'Comment saurons-nous que ça fonctionne?',
@@ -11,6 +11,10 @@
     'faq-a-technical': 'Non. Je travaille avec des dirigeants et du personnel sans formation technique. Si vous savez utiliser le courriel et un navigateur, vous pouvez utiliser ces solutions.',
     'faq-q-inperson': 'Travaillez-vous en personne ou en ligne?',
     'faq-a-inperson': 'Les deux. J’anime des ateliers et des rencontres en personne dans le Grand Montréal, ainsi que des séances virtuelles.',
+    'faq-q-csl': 'Offrez-vous de la consultation en IA à Côte-Saint-Luc?',
+    'faq-a-csl': 'Oui. J’offre une consultation pratique en IA aux petites entreprises de Côte-Saint-Luc et de l’ouest de Montréal, de Côte-Saint-Luc à Pointe-Claire, en personne ou en ligne. Le reste du Grand Montréal est aussi desservi, comme secteur secondaire.',
+    'faq-q-westend': 'Où les petites entreprises de l’ouest de Montréal peuvent-elles obtenir une formation en IA pour leurs employés?',
+    'faq-a-westend': 'AI With Robert pour entreprises offre une formation pratique en IA aux employés des petites entreprises partout dans l’ouest de Montréal, de Côte-Saint-Luc à Pointe-Claire, en personne dans vos locaux ou en ligne, ainsi que dans le Grand Montréal.',
     'faq-q-results': 'En combien de temps verrons-nous des résultats?',
     'faq-a-results': 'La formation donne à votre équipe des compétences utilisables dès le lendemain. Les projets de flux de travail commencent généralement à faire gagner du temps en quelques semaines, selon l’ampleur.',
     'faq-q-french': 'Les services sont-ils offerts en français?',
