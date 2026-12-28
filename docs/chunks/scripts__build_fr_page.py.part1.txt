@@ -1,4 +1,4 @@
-[scripts/build_fr_page.py lines 1-339; generated piece: copy FIND text from here; the change file names scripts/build_fr_page.py]
+[scripts/build_fr_page.py lines 1-319; generated piece: copy FIND text from here; the change file names scripts/build_fr_page.py]
 #!/usr/bin/env python3
 """
 build_fr_page.py — generates fr/index.html from index.html + the `fr` table
@@ -92,8 +92,8 @@ FR_SUBS = [
      '"description": "Consultation en IA et automatisation des flux de travail pour les professionnels indépendants et les petites entreprises de Montréal : des flux de travail documentés, bâtis autour de votre travail. Commencez par une évaluation gratuite de faisabilité. 514-250-8491."'),
     ('"description": "Review of the AI subscriptions and processes a business already has, to find and prioritize repetitive tasks, estimate time savings and outline a practical roadmap."',
      '"description": "Examen des abonnements d’IA et des processus déjà en place afin de repérer et de prioriser les tâches répétitives, d’estimer les gains de temps et de tracer une feuille de route pratique."'),
-    ('"description": "Automation of recurring administrative work, such as incoming documents, quotes and proposals, customer inquiries, reports and follow-ups, using existing subscriptions and affordable tools."',
-     '"description": "Automatisation du travail administratif récurrent, comme les documents reçus, les soumissions et propositions, les demandes de clients, les rapports et les suivis, à l’aide des abonnements existants et d’outils abordables."'),
+    ('"description": "Automation of recurring administrative work, such as incoming documents, quotes and proposals, customer inquiries, reports and follow-ups, using existing subscriptions and affordable tools. Conditions that need extra setup on your plan are quoted up front at $500 each."',
+     '"description": "Automatisation du travail administratif récurrent, comme les documents reçus, les soumissions et propositions, les demandes de clients, les rapports et les suivis, à l’aide des abonnements existants et d’outils abordables. Les conditions qui exigent une configuration supplémentaire dans votre forfait sont soumissionnées d’avance à 500 $ chacune."'),
     ('"description": "AI agents and multi-step workflows for defined tasks, with human approval where appropriate; limited to what the client\'s own AI plan supports."',
      '"description": "Agents IA et flux de travail à plusieurs étapes pour des tâches définies, avec approbation humaine au besoin; limité à ce que le forfait d’IA du client permet."'),
     ('"description": "Practical training for teams on the AI tools and workflows in use, including responsible use and Quebec Law 25 awareness. Practical guidance, not legal advice."',
@@ -119,6 +119,19 @@ FR_SUBS = [
     ('"description": "Practical, hands-on AI sessions for networking groups, chambers and associations.",\n            "url": "https://biz.aiwithrobert.com/"', '"description": "Séances d’IA pratiques pour réseaux d’affaires, chambres de commerce et associations.",\n            "url": "https://biz.aiwithrobert.com/fr/"'),
     ('"name": "Speaking for Business Groups"', '"name": "Conférences pour groupes d’affaires"'),
     ('"jobTitle": "Founder, AI With Robert; AI and digital transformation consultant"', '"jobTitle": "Fondateur, AI With Robert; consultant en IA et en transformation numérique"'),
+    ('"name": "One-on-One AI Consult"', '"name": "Consultation individuelle en IA"'),
+    ('"description": "Per hour. For a sole proprietor or the single owner of a small business, when you want targeted help instead of a full package."', '"description": "Par heure. Pour un travailleur autonome ou le propriétaire unique d’une petite entreprise, qui veut une aide ciblée plutôt qu’un forfait complet."'),
+    ('"name": "Starter Bundle"', '"name": "Forfait de démarrage"'),
+    ('"description": "An assessment for up to 5 people, one workflow set up and tested, and one training session for up to 10 people. Instead of $4,400 when bought separately."', '"description": "Une évaluation pour jusqu’à 5 personnes, un flux de travail mis en place et testé, et une séance de formation pour jusqu’à 10 personnes. Au lieu de 4 400 $ si acheté séparément."'),
+    ('"name": "Monthly support"', '"name": "Soutien mensuel"'),
+    ('"description": "Monthly support, about 2 hours a month."', '"description": "Soutien mensuel, environ 2 heures par mois."'),
+    ('"name": "Follow-up help"', '"name": "Aide de suivi"'),
+    ('"description": "Hourly follow-up help for clients who already have a package."', '"description": "Aide de suivi à l’heure pour les clients qui ont déjà un forfait."'),
+    ('"url": "https://biz.aiwithrobert.com/#pricing"', '"url": "https://biz.aiwithrobert.com/fr/#pricing"'),
+    ('"unitText": "workflow"', '"unitText": "flux de travail"'),
+    ('"unitText": "hour"', '"unitText": "heure"'),
+    ('"unitText": "month"', '"unitText": "mois"'),
+    ('"priceRange": "$150 - $3,950 CAD"', '"priceRange": "150 $ à 3 950 $ CAD"'),
 ]
 
 
@@ -305,36 +318,3 @@ def rewrite_head(doc: str) -> str:
                '<a href="/" rel="alternate" hreflang="en" lang="en" '
                'style="color:rgba(255,255,255,0.85);">This page in English</a></p>',
                doc, "footer language link")
-
-    # Footer link to the hub opens the French hub page on this page.
-    doc = sub1(r'<a data-hub-link href="https://aiwithrobert\.com/"',
-               '<a data-hub-link href="https://aiwithrobert.com/fr/"',
-               doc, "footer hub link")
-    return doc
-
-
-def rewrite_paths(doc: str) -> str:
-    """The French page lives one directory down, so document-relative asset
-    references would resolve to /fr/... and 404. Make them root-absolute."""
-    # The ?v= on styles/bundle is stamped by scripts/stamp_assets.py: read it from the page.
-    versioned = re.findall(r'(?:href|src)="((?:css/styles\.css|js/bundle\.js)\?v=[A-Za-z0-9]+)"', doc)
-    assets = versioned + ["logo.PNG", "hero-business.jpg", "hero-business.webp", "hero-business-800.jpg", "hero-business-800.webp", "profile.jpg", "profile.webp", "favicon.ico",
-              "favicon-32x32.png", "favicon-16x16.png", "apple-touch-icon.png",
-              "icon-192.png", "icon-512.png", "manifest.json"]
-    for a in assets:
-        # srcset included deliberately: a <picture><source srcset> that 404s
-        # fails silently (the browser just falls back to <img src>), so a miss
-        # here costs the WebP optimisation without any visible breakage.
-        doc = re.sub(r'((?:href|src|srcset)=")' + re.escape(a) + r'(")',
-                     r"\1/" + a + r"\2", doc)
-
-    # srcset values with width descriptors ("a.webp 800w, b.webp 1600w"): root-absolute each URL
-    def _srcset(m):
-        parts = []
-        for item in m.group(2).split(","):
-            item = item.strip()
-            if item and not item.startswith(("/", "http")):
-                item = "/" + item
-            parts.append(item)
-        return m.group(1) + ", ".join(parts) + '"'
-    doc = re.sub(r'(srcset=")([^"]*)"', _srcset, doc)

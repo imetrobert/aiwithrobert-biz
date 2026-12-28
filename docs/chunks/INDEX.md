@@ -5,15 +5,15 @@ then open ONLY that piece's link. Each piece is about 25 KB. To change code, cop
 text from the piece into a change file (FIND) for the REAL file named below, never docs/chunks/.
 Rebuilt automatically on every push (workflow "Chunks for free Claude").
 
-## index.html (90 KB, 983 lines)
+## index.html (93 KB, 1045 lines)
 
-- part 1: lines 1-450 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/index.html.part1.txt
+- part 1: lines 1-512 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/index.html.part1.txt
   gtag
-- part 2: lines 451-686 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/index.html.part2.txt
+- part 2: lines 513-748 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/index.html.part2.txt
   opportunity, examples, keep, services
-- part 3: lines 687-915 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/index.html.part3.txt
+- part 3: lines 749-977 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/index.html.part3.txt
   process, pricing, speaking, testimonials, video, insights, about
-- part 4: lines 916-983 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/index.html.part4.txt
+- part 4: lines 978-1045 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/index.html.part4.txt
   contact, faq
 
 ## js/feascheck.js (34 KB, 305 lines)
@@ -29,12 +29,12 @@ Rebuilt automatically on every push (workflow "Chunks for free Claude").
 - part 2: lines 267-496 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/js__i18n.js.part2.txt
 - part 3: lines 497-522 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/js__i18n.js.part3.txt
 
-## scripts/build_fr_page.py (32 KB, 544 lines)
+## scripts/build_fr_page.py (34 KB, 557 lines)
 
-- part 1: lines 1-339 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/scripts__build_fr_page.py.part1.txt
-  tag_end, matching_close, open_tag_start, parse_fr_table, apply_translations, rewrite_head, sub1, rewrite_paths, _srcset
-- part 2: lines 340-544 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/scripts__build_fr_page.py.part2.txt
-  build_fr_faq_schema, plain, insert_hreflang_and_banner, check_metadata_agrees, swap_testimonials, drop_english_video, french_briefing_month, sub, main
+- part 1: lines 1-319 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/scripts__build_fr_page.py.part1.txt
+  tag_end, matching_close, open_tag_start, parse_fr_table, apply_translations, rewrite_head, sub1
+- part 2: lines 320-557 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/scripts__build_fr_page.py.part2.txt
+  rewrite_paths, _srcset, build_fr_faq_schema, plain, insert_hreflang_and_banner, check_metadata_agrees, swap_testimonials, drop_english_video, french_briefing_month, sub, main
 
 ## scripts/pages_data.py (229 KB, 1807 lines)
 

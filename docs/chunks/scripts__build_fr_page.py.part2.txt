@@ -1,4 +1,37 @@
-[scripts/build_fr_page.py lines 340-544; generated piece: copy FIND text from here; the change file names scripts/build_fr_page.py]
+[scripts/build_fr_page.py lines 320-557; generated piece: copy FIND text from here; the change file names scripts/build_fr_page.py]
+
+    # Footer link to the hub opens the French hub page on this page.
+    doc = sub1(r'<a data-hub-link href="https://aiwithrobert\.com/"',
+               '<a data-hub-link href="https://aiwithrobert.com/fr/"',
+               doc, "footer hub link")
+    return doc
+
+
+def rewrite_paths(doc: str) -> str:
+    """The French page lives one directory down, so document-relative asset
+    references would resolve to /fr/... and 404. Make them root-absolute."""
+    # The ?v= on styles/bundle is stamped by scripts/stamp_assets.py: read it from the page.
+    versioned = re.findall(r'(?:href|src)="((?:css/styles\.css|js/bundle\.js)\?v=[A-Za-z0-9]+)"', doc)
+    assets = versioned + ["logo.PNG", "hero-business.jpg", "hero-business.webp", "hero-business-800.jpg", "hero-business-800.webp", "profile.jpg", "profile.webp", "favicon.ico",
+              "favicon-32x32.png", "favicon-16x16.png", "apple-touch-icon.png",
+              "icon-192.png", "icon-512.png", "manifest.json"]
+    for a in assets:
+        # srcset included deliberately: a <picture><source srcset> that 404s
+        # fails silently (the browser just falls back to <img src>), so a miss
+        # here costs the WebP optimisation without any visible breakage.
+        doc = re.sub(r'((?:href|src|srcset)=")' + re.escape(a) + r'(")',
+                     r"\1/" + a + r"\2", doc)
+
+    # srcset values with width descriptors ("a.webp 800w, b.webp 1600w"): root-absolute each URL
+    def _srcset(m):
+        parts = []
+        for item in m.group(2).split(","):
+            item = item.strip()
+            if item and not item.startswith(("/", "http")):
+                item = "/" + item
+            parts.append(item)
+        return m.group(1) + ", ".join(parts) + '"'
+    doc = re.sub(r'(srcset=")([^"]*)"', _srcset, doc)
 
     leftover = set(re.findall(r'(?:href|src|srcset)="((?!https?:|/|#|tel:|mailto:|data:)[^"]+)"', doc))
     if leftover:
