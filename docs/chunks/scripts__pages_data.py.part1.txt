@@ -1,4 +1,4 @@
-[scripts/pages_data.py lines 1-269; generated piece: copy FIND text from here; the change file names scripts/pages_data.py]
+[scripts/pages_data.py lines 1-268; generated piece: copy FIND text from here; the change file names scripts/pages_data.py]
 # -*- coding: utf-8 -*-
 """Content for the business service pages and articles. Edit wording HERE, then run
 `python3 scripts/build_pages.py`. Rules: independent and platform-neutral, starting prices only as on the home page,
@@ -16,7 +16,7 @@ PAGES = [
     intro="Practical AI consulting for independent professionals and small businesses.",
     body="""
 <p>There is no shortage of AI tools, platforms and advice. But figuring out what actually makes sense for your business is another matter.</p>
-<figure style="margin:1.4rem 0"><img src="/img/svc-consulting.webp" width="800" height="537" alt="" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<figure style="margin:1.4rem 0"><img src="/img/svc-consulting.webp" width="800" height="537" alt="A checklist with every item ticked, reviewed under a magnifying glass" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
 <p>You might be wondering whether ChatGPT, Gemini, Microsoft Copilot or Claude could help your business. Perhaps you’re already paying for one or more AI subscriptions but aren’t getting much value from them. Or you have recurring tasks that take too much time and wonder whether AI could make them easier.</p>
 <p>I help independent professionals and small businesses understand where AI can make a practical difference, which tools are worth considering and what to do next.</p>
 <p>The goal isn’t to introduce AI for its own sake. It’s to find useful improvements that make sense for your business, your budget and the way you work.</p>
@@ -109,7 +109,7 @@ PAGES = [
     intro="Des conseils pratiques en intelligence artificielle pour les professionnels autonomes et les petites entreprises.",
     body="""
 <p>Les outils d’IA, les plateformes et les conseils ne manquent pas. Mais savoir ce qui est réellement pertinent pour votre entreprise, c’est une autre histoire.</p>
-<figure style="margin:1.4rem 0"><img src="/img/svc-consulting.webp" width="800" height="537" alt="" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<figure style="margin:1.4rem 0"><img src="/img/svc-consulting.webp" width="800" height="537" alt="Une liste de vérification dont chaque point est coché, examinée à la loupe" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
 <p>Vous vous demandez peut-être si ChatGPT, Gemini, Microsoft Copilot ou Claude pourrait vous aider. Vous payez peut-être déjà un ou plusieurs abonnements à des outils d’IA sans en tirer pleinement profit. Ou encore, certaines tâches répétitives vous prennent trop de temps et vous aimeriez savoir si l’IA pourrait vous simplifier la vie.</p>
 <p>Je vous aide à déterminer où l’IA peut apporter une réelle valeur à votre entreprise, quels outils méritent votre attention et quelles étapes envisager.</p>
 <p>L’objectif n’est pas d’intégrer l’IA simplement pour suivre la tendance. Il s’agit de trouver des améliorations utiles qui correspondent à votre réalité, à votre budget et à votre façon de travailler.</p>
@@ -205,7 +205,7 @@ PAGES = [
     intro="Practical advice to help your business choose and use the right AI tools.",
     body="""
 <p>ChatGPT, Google Gemini, Microsoft Copilot and Claude can all help with everyday business tasks. But which one makes sense for your business? Are you using the tools you already pay for effectively? And are you getting the right value from your subscriptions?</p>
-<figure style="margin:1.4rem 0"><img src="/img/svc-platforms.webp" width="800" height="537" alt="" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<figure style="margin:1.4rem 0"><img src="/img/svc-platforms.webp" width="800" height="537" alt="Three chat bubbles converging into one shared checklist" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
 <p>You don’t need to subscribe to every platform or become an AI expert to benefit from these tools.</p>
 <p>I help independent professionals and small businesses understand their options, choose suitable AI platforms and get more practical value from the tools they already use.</p>
 <p>The focus is on your day-to-day work, not on promoting a particular product.</p>
@@ -267,4 +267,3 @@ PAGES = [
 <p>I’m Robert Simon, an independent AI consultant serving Montréal’s West End, from Côte-Saint-Luc to Pointe-Claire, and Greater Montréal.</p>
 <p>I bring more than 25 years of technology experience, including experience at Bell Canada. I combine that background with a practical understanding of how AI tools can be used to improve everyday business work.</p>
 <p>I work directly with you to understand what you need, explain your options and help you get more from the tools you choose.</p>
-<p>Whether you’re starting with your first AI subscription or trying to get more value from tools you already use, the advice is tailored to your business.</p>

@@ -76,7 +76,7 @@
         <div class="services-container">
             <div class="section-header">
                 <h2 data-i18n="pricing-title">Small-business AI consulting starting prices</h2>
-                <p class="section-subtitle" data-i18n="pricing-subtitle">Fixed fees, confirmed in writing before any work begins. Prices are in Canadian dollars, before GST and QST. You buy your own AI subscription directly from the vendor, and I confirm what it can do before we start.</p>
+                <p class="section-subtitle" data-i18n="pricing-subtitle">Fixed fees, confirmed in writing before any work begins. Prices are in Canadian dollars. You buy your own AI subscription directly from the vendor, and I confirm what it can do before we start.</p>
                 <p class="section-subtitle" data-i18n="pricing-audience-note" style="margin-top:0.75rem;font-size:1.05rem">These are Business starting prices: Seniors tutoring rates do not apply. Work is scoped and confirmed in writing before it starts. For AI tutoring for seniors, see <a href="https://seniors.aiwithrobert.com/" style="color:inherit;text-decoration:underline">AI with Robert for Seniors</a>.</p>
             </div>
             <div class="services-grid">

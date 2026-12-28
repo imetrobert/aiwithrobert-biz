@@ -98,7 +98,7 @@
     'guides-item3': '<a href="/fr/articles/ia-pour-courtiers-immobiliers-et-gestionnaires-de-condos-montreal/">L’IA pour les professionnels de l’immobilier et les gestionnaires de copropriétés</a>',
     'nav-pricing': 'Tarifs',
     'pricing-title': 'Tarifs de départ pour les services-conseils en IA aux entreprises',
-    'pricing-subtitle': 'Des tarifs fixes, confirmés par écrit avant le début du travail. Les prix sont en dollars canadiens, avant la TPS et la TVQ. Vous achetez votre propre abonnement d’IA directement auprès du fournisseur, et je confirme ce qu’il permet avant de commencer.',
+    'pricing-subtitle': 'Des tarifs fixes, confirmés par écrit avant le début du travail. Les prix sont en dollars canadiens. Vous achetez votre propre abonnement d’IA directement auprès du fournisseur, et je confirme ce qu’il permet avant de commencer.',
     'pricing-audience-note': 'Ce sont des tarifs de départ pour les entreprises : les tarifs de tutorat pour aînés ne s’appliquent pas. Le travail est défini et confirmé par écrit avant de commencer. Pour le tutorat en IA pour aînés, voir <a href="https://seniors.aiwithrobert.com/fr/" style="color:inherit;text-decoration:underline">AI with Robert pour aînés</a>.',
     'price1-title': 'Évaluation des occasions d’IA',
     'price1-amt': 'À partir de 900 $',

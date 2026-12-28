@@ -1,4 +1,6 @@
-[scripts/pages_data.py lines 555-834; generated piece: copy FIND text from here; the change file names scripts/pages_data.py]
+[scripts/pages_data.py lines 553-831; generated piece: copy FIND text from here; the change file names scripts/pages_data.py]
+<p>J’aide les professionnels autonomes et les petites entreprises à repérer les tâches répétitives et à les transformer en processus pratiques et documentés, avec l’aide de l’IA et de l’automatisation.</p>
+<p>Le but n’est pas de tout automatiser. C’est de simplifier les bonnes tâches et de rendre le travail plus efficace et plus constant.</p>
 <p>Voyons quelles tâches votre entreprise pourrait simplifier.</p>
 <p data-cap="hide"><a class="btn" href="/fr/#feas-check">Commencez par une évaluation gratuite de faisabilité</a></p>
 <h2>Quelles tâches pourriez-vous automatiser?</h2>
@@ -127,7 +129,7 @@
     intro="Practical AI agents that help handle multi-step business tasks, with people staying in control.",
     body="""
 <p>AI can do more than answer questions or help write an email. With the right setup, an AI agent can work through a series of steps, use information you provide, and help complete a defined business task.</p>
-<figure style="margin:1.4rem 0"><img src="/img/svc-agents.webp" width="800" height="537" alt="" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<figure style="margin:1.4rem 0"><img src="/img/svc-agents.webp" width="800" height="537" alt="A document moving through a list and a check to a person who takes the task" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
 <p>For an independent professional or small business, that might mean organizing incoming customer requests, preparing information for a quote, reviewing documents, or helping manage recurring administrative work.</p>
 <p>You don’t need a complicated AI system to get started. The important thing is finding a task where an agent can make a useful difference.</p>
 <p data-cap="hide"><a class="btn" href="/#feas-check">Start with a free feasibility check</a></p>
@@ -224,7 +226,7 @@
     intro="Des agents IA pratiques pour accomplir des tâches en plusieurs étapes, tout en gardant le contrôle.",
     body="""
 <p>L’IA peut faire plus que répondre à des questions ou vous aider à rédiger un courriel. Avec une configuration adaptée, un agent IA peut suivre plusieurs étapes, utiliser les renseignements que vous lui fournissez et contribuer à accomplir une tâche précise dans votre entreprise.</p>
-<figure style="margin:1.4rem 0"><img src="/img/svc-agents.webp" width="800" height="537" alt="" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<figure style="margin:1.4rem 0"><img src="/img/svc-agents.webp" width="800" height="537" alt="Un document qui passe par une liste et une validation avant d’être remis à une personne" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
 <p>Pour un professionnel autonome ou une petite entreprise, cela pourrait vouloir dire organiser les demandes de clients, préparer les renseignements nécessaires à une soumission, examiner des documents ou faciliter certaines tâches administratives récurrentes.</p>
 <p>Vous n’avez pas besoin d’un système d’IA compliqué pour commencer. L’essentiel est de trouver une tâche pour laquelle un agent pourrait réellement vous être utile.</p>
 <p data-cap="hide"><a class="btn" href="/fr/#feas-check">Commencez par une évaluation gratuite de faisabilité</a></p>
@@ -276,6 +278,3 @@
 <li>La façon de repérer et de corriger les erreurs.</li>
 </ul>
 <p>Pour les communications importantes avec les clients, les renseignements financiers ou les modifications aux dossiers de l’entreprise, une vérification humaine peut être appropriée. Les accès et la protection des renseignements dépendent des outils, de la configuration et de l’abonnement utilisés.</p>
-<p>L’objectif n’est pas de vous retirer du processus. C’est de réduire le travail répétitif tout en gardant les décisions et la responsabilité entre les bonnes mains.</p>
-<h2>Pourquoi travailler avec AI With Robert?</h2>
-<p>Je suis consultant indépendant en IA et j’accompagne les professionnels autonomes et les petites entreprises de l’ouest de Montréal, de Côte-Saint-Luc à Pointe-Claire, et du Grand Montréal. J’apporte plus de 25 ans d’expérience en technologie, notamment chez Bell Canada, à des projets d’IA pratiques.</p>

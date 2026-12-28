@@ -1,4 +1,56 @@
-[scripts/build_fr_page.py lines 386-538; generated piece: copy FIND text from here; the change file names scripts/build_fr_page.py]
+[scripts/build_fr_page.py lines 340-544; generated piece: copy FIND text from here; the change file names scripts/build_fr_page.py]
+
+    leftover = set(re.findall(r'(?:href|src|srcset)="((?!https?:|/|#|tel:|mailto:|data:)[^"]+)"', doc))
+    if leftover:
+        raise ValueError(
+            "relative asset path(s) would 404 from /fr/ — add to the assets "
+            f"list in rewrite_paths(): {sorted(leftover)}")
+    return doc
+
+
+def build_fr_faq_schema(doc: str, fr: dict) -> str:
+    """Rebuild the FAQPage block in French, using the same question order the
+    page itself uses so the markup matches the visible content (a Google
+    requirement for FAQ structured data)."""
+    order = []
+    for m in re.finditer(r'data-i18n="faq-q-([a-z0-9-]+)"', doc):
+        if m.group(1) not in order:
+            order.append(m.group(1))
+    if not order:
+        raise ValueError("no faq-q-* keys found in page")
+
+    def plain(s: str) -> str:
+        s = re.sub(r"<[^>]+>", "", s)
+        return html.unescape(s).replace('"', "'").strip()
+
+    items = []
+    for slug in order:
+        q, a = fr.get(f"faq-q-{slug}"), fr.get(f"faq-a-{slug}")
+        if not q or not a:
+            continue
+        items.append(
+            '        {\n'
+            '          "@type": "Question",\n'
+            f'          "name": "{plain(q)}",\n'
+            '          "acceptedAnswer": {\n'
+            '            "@type": "Answer",\n'
+            f'            "text": "{plain(a)}"\n'
+            '          }\n'
+            '        }'
+        )
+
+    block = (
+        '    <script type="application/ld+json">\n'
+        '    {\n'
+        '      "@context": "https://schema.org",\n'
+        '      "@type": "FAQPage",\n'
+        '      "inLanguage": "fr",\n'
+        '      "mainEntity": [\n'
+        + ",\n".join(items) + "\n"
+        '      ]\n'
+        '    }\n'
+        '    </script>'
+    )
 
     pattern = re.compile(
         r'<script type="application/ld\+json">\s*\{\s*"@context": "https://schema\.org",'

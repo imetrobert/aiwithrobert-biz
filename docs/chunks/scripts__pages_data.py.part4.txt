@@ -1,4 +1,7 @@
-[scripts/pages_data.py lines 835-1069; generated piece: copy FIND text from here; the change file names scripts/pages_data.py]
+[scripts/pages_data.py lines 832-1066; generated piece: copy FIND text from here; the change file names scripts/pages_data.py]
+<p>L’objectif n’est pas de vous retirer du processus. C’est de réduire le travail répétitif tout en gardant les décisions et la responsabilité entre les bonnes mains.</p>
+<h2>Pourquoi travailler avec AI With Robert?</h2>
+<p>Je suis consultant indépendant en IA et j’accompagne les professionnels autonomes et les petites entreprises de l’ouest de Montréal, de Côte-Saint-Luc à Pointe-Claire, et du Grand Montréal. J’apporte plus de 25 ans d’expérience en technologie, notamment chez Bell Canada, à des projets d’IA pratiques.</p>
 <p>Je privilégie les solutions qui répondent à de vrais besoins d’affaires, qui utilisent des outils adaptés et dont la complexité correspond à la taille de votre entreprise.</p>
 <p>Vous n’avez pas besoin d’investir dans un grand projet technologique. Nous pouvons commencer par évaluer une seule tâche pour déterminer si un agent IA en vaut la peine.</p>
 <p data-cap="hide"><a class="btn" href="/fr/#feas-check">Commencez par une évaluation gratuite de faisabilité</a></p>
@@ -45,7 +48,7 @@
     intro="Practical, hands-on AI training built around the tools and tasks your business actually uses.",
     body="""
 <p>Your business may already have access to ChatGPT, Google Gemini, Microsoft Copilot or Claude. But having access to AI doesn’t automatically mean your team knows how to use it effectively.</p>
-<figure style="margin:1.4rem 0"><img src="/img/svc-training.webp" width="800" height="537" alt="" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<figure style="margin:1.4rem 0"><img src="/img/svc-training.webp" width="800" height="537" alt="An open workbook, a slide and a laptop from a hands-on training session" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
 <p>People may be experimenting with prompts, using AI to rewrite emails or trying to summarize documents, without knowing what else is possible or how to get consistent results.</p>
 <p>I provide practical AI training for independent professionals and small businesses. We work with the tools you already use and explore how AI can help with everyday tasks, communication and administration.</p>
 <p>The goal is simple: help people feel more confident using AI and apply what they learn to their actual work.</p>
@@ -145,7 +148,7 @@
     intro="Une formation pratique en IA adaptée aux outils et aux tâches que votre entreprise utilise réellement.",
     body="""
 <p>Votre entreprise a peut-être déjà accès à ChatGPT, Google Gemini, Microsoft Copilot ou Claude. Mais avoir accès à l’IA ne signifie pas automatiquement que votre équipe sait l’utiliser efficacement.</p>
-<figure style="margin:1.4rem 0"><img src="/img/svc-training.webp" width="800" height="537" alt="" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<figure style="margin:1.4rem 0"><img src="/img/svc-training.webp" width="800" height="537" alt="Un cahier d’exercices ouvert, une diapositive et un portable, le matériel d’une formation pratique" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
 <p>Certaines personnes expérimentent avec des consignes, utilisent l’IA pour reformuler des courriels ou essaient de résumer des documents, sans savoir ce qu’elles pourraient faire de plus ni comment obtenir des résultats constants.</p>
 <p>J’offre de la formation pratique en IA aux professionnels autonomes et aux petites entreprises. Nous travaillons avec les outils que vous utilisez déjà et explorons comment l’IA peut vous aider dans vos tâches quotidiennes, vos communications et votre travail administratif.</p>
 <p>L’objectif est simple : aider les gens à utiliser l’IA avec plus d’assurance et à appliquer ce qu’ils apprennent dans leur travail.</p>
@@ -231,6 +234,3 @@
          ("Les participants doivent-ils déjà savoir utiliser l’IA?", "Non. La formation peut commencer par les notions de base ou approfondir des connaissances existantes. Le contenu est adapté aux participants et à leur expérience de l’IA."),
          ("La formation comprend-elle des exercices pratiques?", "Oui. L’accent est mis sur des démonstrations, des exemples concrets et des exercices liés aux tâches quotidiennes de l’entreprise. Le format exact dépend de la portée de la formation convenue."),
          ("Pouvez-vous adapter la formation à notre secteur ou à notre entreprise?", "Oui. Nous pouvons utiliser des exemples liés à vos services, à vos clients et à vos tâches récurrentes, tout en respectant la confidentialité et en évitant l’utilisation inappropriée de renseignements sensibles."),
-         ("Combien de personnes peuvent participer?", "La formation s’adresse aux professionnels autonomes et aux petites équipes. Le nombre de participants et le format appropriés dépendent des sujets abordés, des participants et du niveau d’interaction souhaité."),
-         ("Avons-nous besoin d’abonnements payants aux outils d’IA?", "Pas nécessairement. Nous commençons par examiner les outils et les abonnements que vous possédez déjà. Certaines démonstrations ou fonctions peuvent nécessiter un forfait particulier. Nous le préciserons avant la séance."),
-         ("Combien coûte une formation pratique en IA?", "Le coût dépend du nombre de participants, de la préparation, des sujets, du format et de la durée. Nous discutons de vos besoins et convenons de la portée et du prix avant de réserver une formation payante.")],

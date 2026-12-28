@@ -110,7 +110,7 @@ const translations = {
     'guides-item3': '<a href="/articles/ai-for-real-estate-brokers-and-condo-managers-montreal/">AI for real estate professionals and condominium managers</a>',
     'nav-pricing': 'Pricing',
     'pricing-title': 'Small-business AI consulting starting prices',
-    'pricing-subtitle': 'Fixed fees, confirmed in writing before any work begins. Prices are in Canadian dollars, before GST and QST. You buy your own AI subscription directly from the vendor, and I confirm what it can do before we start.',
+    'pricing-subtitle': 'Fixed fees, confirmed in writing before any work begins. Prices are in Canadian dollars. You buy your own AI subscription directly from the vendor, and I confirm what it can do before we start.',
     'pricing-audience-note': 'These are Business starting prices: Seniors tutoring rates do not apply. Work is scoped and confirmed in writing before it starts. For AI tutoring for seniors, see <a href="https://seniors.aiwithrobert.com/" style="color:inherit;text-decoration:underline">AI with Robert for Seniors</a>.',
     'price1-title': 'AI Opportunity Assessment',
     'price1-amt': 'From $900',

@@ -29,21 +29,21 @@ Rebuilt automatically on every push (workflow "Chunks for free Claude").
 - part 2: lines 267-498 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/js__i18n.js.part2.txt
 - part 3: lines 499-522 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/js__i18n.js.part3.txt
 
-## scripts/build_fr_page.py (31 KB, 538 lines)
+## scripts/build_fr_page.py (32 KB, 544 lines)
 
-- part 1: lines 1-385 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/scripts__build_fr_page.py.part1.txt
-  tag_end, matching_close, open_tag_start, parse_fr_table, apply_translations, rewrite_head, sub1, rewrite_paths, _srcset, build_fr_faq_schema, plain
-- part 2: lines 386-538 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/scripts__build_fr_page.py.part2.txt
-  insert_hreflang_and_banner, check_metadata_agrees, swap_testimonials, drop_english_video, french_briefing_month, sub, main
+- part 1: lines 1-339 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/scripts__build_fr_page.py.part1.txt
+  tag_end, matching_close, open_tag_start, parse_fr_table, apply_translations, rewrite_head, sub1, rewrite_paths, _srcset
+- part 2: lines 340-544 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/scripts__build_fr_page.py.part2.txt
+  build_fr_faq_schema, plain, insert_hreflang_and_banner, check_metadata_agrees, swap_testimonials, drop_english_video, french_briefing_month, sub, main
 
-## scripts/pages_data.py (228 KB, 1807 lines)
+## scripts/pages_data.py (229 KB, 1807 lines)
 
-- part 1: lines 1-269 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/scripts__pages_data.py.part1.txt
-- part 2: lines 270-554 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/scripts__pages_data.py.part2.txt
-- part 3: lines 555-834 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/scripts__pages_data.py.part3.txt
-- part 4: lines 835-1069 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/scripts__pages_data.py.part4.txt
-- part 5: lines 1070-1328 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/scripts__pages_data.py.part5.txt
+- part 1: lines 1-268 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/scripts__pages_data.py.part1.txt
+- part 2: lines 269-552 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/scripts__pages_data.py.part2.txt
+- part 3: lines 553-831 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/scripts__pages_data.py.part3.txt
+- part 4: lines 832-1066 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/scripts__pages_data.py.part4.txt
+- part 5: lines 1067-1328 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/scripts__pages_data.py.part5.txt
 - part 6: lines 1329-1522 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/scripts__pages_data.py.part6.txt
-- part 7: lines 1523-1679 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/scripts__pages_data.py.part7.txt
-- part 8: lines 1680-1807 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/scripts__pages_data.py.part8.txt
+- part 7: lines 1523-1674 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/scripts__pages_data.py.part7.txt
+- part 8: lines 1675-1807 https://raw.githubusercontent.com/imetrobert/aiwithrobert-biz/main/docs/chunks/scripts__pages_data.py.part8.txt
 

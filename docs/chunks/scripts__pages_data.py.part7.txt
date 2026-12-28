@@ -1,4 +1,4 @@
-[scripts/pages_data.py lines 1523-1679; generated piece: copy FIND text from here; the change file names scripts/pages_data.py]
+[scripts/pages_data.py lines 1523-1674; generated piece: copy FIND text from here; the change file names scripts/pages_data.py]
          ("Combien coûte un essai de l’IA dans une petite clinique?", "Le prix des forfaits d’IA pour entreprises varie selon le fournisseur, la période de facturation, les fonctionnalités incluses et la nécessité de détenir déjà un abonnement professionnel ou de prendre un nombre minimal de licences. Vérifiez les conditions en vigueur et le coût total avant de choisir un forfait. Commencez par une tâche et un forfait, et ne le gardez que s’il fait gagner du temps à votre équipe.")],
   ),
  },
@@ -13,7 +13,7 @@
     body="""
 <p><strong>Short answer:</strong> Small accounting, notary, legal and advisory offices can use an affordable AI plan to prepare routine administrative drafts, such as document requests, meeting summaries and plain-language explanations of public information. AI can help with drafting and organization, but it should not replace professional judgment, prepare or approve tax returns, or produce legal documents without appropriate professional review.</p>
 [[GLANCE]]
-<figure style="margin:1.4rem 0"><img src="/img/ba-documents.webp" width="800" height="537" alt="" loading="lazy" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<figure style="margin:1.4rem 0"><img src="/img/ba-documents.webp" width="800" height="537" alt="A magnifying glass over a stack of documents, with one document checked and sent" loading="lazy" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
 <h2>Who this is for</h2>
 <p>This guide is for independent accounting, notary, legal and advisory offices with up to 20 people, including owners, professionals and administrative staff. It focuses on routine communication, document organization and administrative work, not professional advice or decisions that require a qualified practitioner’s judgment. The guidance applies to offices across Montréal and Greater Montréal.</p>
 <p>AI With Robert for Business is an independent Montréal practice helping independent professionals and small businesses of up to 20 people get more value from affordable AI subscriptions. Its primary service area is Montréal’s West End, including Côte-Saint-Luc, Hampstead, Westmount, Montréal-Ouest and communities west to Pointe-Claire, with services also available across Greater Montréal.</p>
@@ -61,7 +61,7 @@
     body="""
 <p><strong>En bref :</strong> Les petits bureaux de comptables, de notaires, d’avocats et de conseillers peuvent utiliser un forfait d’IA abordable pour préparer des ébauches administratives courantes, comme des demandes de documents, des comptes rendus de réunion et des explications en langage clair de renseignements publics. L’IA peut aider à rédiger et à organiser l’information, mais elle ne remplace pas le jugement professionnel et ne devrait pas servir à préparer ou à approuver des déclarations de revenus ni à produire des documents juridiques sans une révision professionnelle appropriée.</p>
 [[GLANCE]]
-<figure style="margin:1.4rem 0"><img src="/img/ba-documents.webp" width="800" height="537" alt="" loading="lazy" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<figure style="margin:1.4rem 0"><img src="/img/ba-documents.webp" width="800" height="537" alt="Une loupe au-dessus d’une pile de documents, dont un est vérifié et envoyé" loading="lazy" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
 <h2>À qui s’adresse ce guide</h2>
 <p>Ce guide s’adresse aux bureaux indépendants de comptabilité, de notariat, de services juridiques et de conseil qui comptent jusqu’à 20 personnes, notamment aux propriétaires, aux professionnels et au personnel administratif. Il porte sur les communications courantes, l’organisation des documents et les tâches administratives, et non sur les conseils professionnels ou les décisions qui exigent le jugement d’un spécialiste qualifié. Ces repères s’appliquent aux bureaux de Montréal et du Grand Montréal.</p>
 <p>AI With Robert pour entreprises est une pratique indépendante de Montréal qui aide les professionnels autonomes et les petites entreprises de 20 personnes ou moins à tirer davantage de valeur des forfaits d’IA abordables. Son territoire de service principal couvre l’ouest de Montréal, notamment Côte-Saint-Luc, Hampstead, Westmount, Montréal-Ouest et les municipalités jusqu’à Pointe-Claire. Des services sont également offerts dans le Grand Montréal.</p>
@@ -112,7 +112,7 @@
     body="""
 <p><strong>Short answer:</strong> Real estate brokers and condo managers can use an affordable AI plan to prepare first drafts of property listings, bilingual notices, responses to routine enquiries and meeting minutes. A person must check every draft for accuracy, confidentiality and suitability before it is shared. AI should not make property claims, legal decisions or commitments on behalf of a broker, manager or co-ownership board.</p>
 [[GLANCE]]
-<figure style="margin:1.4rem 0"><img src="/img/ba-maintenance.webp" width="800" height="537" alt="" loading="lazy" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<figure style="margin:1.4rem 0"><img src="/img/ba-maintenance.webp" width="800" height="537" alt="A building with one unit highlighted, notes coming in, and a maintenance checklist with a wrench" loading="lazy" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
 <h2>Who this is for</h2>
 <p>This guide is for independent real estate brokers and small property or condo-management businesses with up to 20 people, including brokers, property managers and administrative staff. It focuses on routine communications, listing drafts, notices and meeting administration, not property valuations, legal advice or decisions that require professional judgment. The guidance applies to professionals across Montréal and Greater Montréal.</p>
 <p>AI With Robert for Business is an independent Montréal practice helping independent professionals and small businesses of up to 20 people get more value from affordable AI subscriptions. Its primary service area is Montréal’s West End, including Côte-Saint-Luc, Hampstead, Westmount, Montréal-Ouest and communities west to Pointe-Claire, with services also available across Greater Montréal.</p>
@@ -151,8 +151,3 @@
          ("Can AI replace the formal notices that tenants and co-owners must receive?", "No. It can help draft the plain message, but formal notices have legal requirements for content and delivery. Check those with a qualified advisor or the relevant authority."),
          ("Can AI help with condo board meeting minutes?", "Yes, as a format for a first draft. Start from a fictional example or a blank template rather than actual board minutes or notes, because removing names does not automatically make them safe to enter. The AI drafts minutes in your usual format with the decisions and who does what. You complete them, and the board reviews and corrects them before they are final."),
          ("What should I check before publishing an AI-written listing?", "Every statement of fact: size, renovations, features and location details. AI can add details that are not true. The listing must also follow your brokerage's and your regulator's rules.")],
-  ),
-  "fr": dict(
-    slug="ia-pour-courtiers-immobiliers-et-gestionnaires-de-condos-montreal",
-    title="IA pour courtiers et gestionnaires de copropriétés, Montréal",
-    desc="Des usages pratiques de l’IA pour les courtiers et gestionnaires de copropriétés à Montréal : annonces, avis et comptes rendus.",

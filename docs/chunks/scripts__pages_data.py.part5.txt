@@ -1,4 +1,7 @@
-[scripts/pages_data.py lines 1070-1328; generated piece: copy FIND text from here; the change file names scripts/pages_data.py]
+[scripts/pages_data.py lines 1067-1328; generated piece: copy FIND text from here; the change file names scripts/pages_data.py]
+         ("Combien de personnes peuvent participer?", "La formation s’adresse aux professionnels autonomes et aux petites équipes. Le nombre de participants et le format appropriés dépendent des sujets abordés, des participants et du niveau d’interaction souhaité."),
+         ("Avons-nous besoin d’abonnements payants aux outils d’IA?", "Pas nécessairement. Nous commençons par examiner les outils et les abonnements que vous possédez déjà. Certaines démonstrations ou fonctions peuvent nécessiter un forfait particulier. Nous le préciserons avant la séance."),
+         ("Combien coûte une formation pratique en IA?", "Le coût dépend du nombre de participants, de la préparation, des sujets, du format et de la durée. Nous discutons de vos besoins et convenons de la portée et du prix avant de réserver une formation payante.")],
   ),
  },
  {

@@ -1,4 +1,5 @@
-[scripts/pages_data.py lines 270-554; generated piece: copy FIND text from here; the change file names scripts/pages_data.py]
+[scripts/pages_data.py lines 269-552; generated piece: copy FIND text from here; the change file names scripts/pages_data.py]
+<p>Whether you’re starting with your first AI subscription or trying to get more value from tools you already use, the advice is tailored to your business.</p>
 <h2>Let’s make your AI subscriptions work harder.</h2>
 <p>You don’t need to know which platform is best or have a technical plan ready.</p>
 <p>Tell me what tools you use, what you would like to improve and where you’re getting stuck. We’ll explore what makes sense for your business.</p>
@@ -42,7 +43,7 @@
     intro="Des conseils pratiques pour choisir et utiliser les bons outils d’IA dans votre entreprise.",
     body="""
 <p>ChatGPT, Google Gemini, Microsoft Copilot et Claude peuvent tous vous aider dans vos tâches professionnelles. Mais lequel convient à votre entreprise? Utilisez-vous efficacement les outils pour lesquels vous payez déjà? Et vos abonnements vous offrent-ils réellement la valeur recherchée?</p>
-<figure style="margin:1.4rem 0"><img src="/img/svc-platforms.webp" width="800" height="537" alt="" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<figure style="margin:1.4rem 0"><img src="/img/svc-platforms.webp" width="800" height="537" alt="Trois bulles de conversation qui convergent vers une seule liste partagée" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
 <p>Vous n’avez pas besoin de vous abonner à toutes les plateformes ni de devenir spécialiste de l’IA pour en profiter.</p>
 <p>J’aide les professionnels autonomes et les petites entreprises à comprendre leurs options, à choisir les plateformes d’IA qui leur conviennent et à tirer davantage profit des outils qu’ils utilisent déjà.</p>
 <p>L’objectif est de répondre à vos besoins quotidiens, pas de promouvoir un produit en particulier.</p>
@@ -151,7 +152,7 @@
     intro="Turn everyday tasks into practical AI-assisted workflows.",
     body="""
 <p>Do you find yourself answering the same customer questions, preparing similar emails, chasing documents or updating spreadsheets over and over?</p>
-<figure style="margin:1.4rem 0"><img src="/img/svc-automation.webp" width="800" height="537" alt="" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<figure style="margin:1.4rem 0"><img src="/img/svc-automation.webp" width="800" height="537" alt="A document becoming a completed checklist that sends an email" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
 <p>These tasks may seem small individually, but they take time away from running your business.</p>
 <p>I help independent professionals and small businesses identify repetitive work and turn it into practical, documented workflows using AI and automation.</p>
 <p>The goal isn’t to automate everything. It’s to make the right tasks easier, faster and more consistent.</p>
@@ -280,7 +281,5 @@
     intro="Transformez vos tâches répétitives en processus pratiques avec l’aide de l’IA.",
     body="""
 <p>Vous répondez souvent aux mêmes questions de clients? Vous préparez des courriels semblables, faites des suivis, rassemblez des documents ou mettez à jour des feuilles de calcul encore et encore?</p>
-<figure style="margin:1.4rem 0"><img src="/img/svc-automation.webp" width="800" height="537" alt="" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
+<figure style="margin:1.4rem 0"><img src="/img/svc-automation.webp" width="800" height="537" alt="Un document qui devient une liste de vérification complétée et qui envoie un courriel" decoding="async" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto"></figure>
 <p>Ces petites tâches peuvent finir par prendre beaucoup de temps, au détriment des activités importantes de votre entreprise.</p>
-<p>J’aide les professionnels autonomes et les petites entreprises à repérer les tâches répétitives et à les transformer en processus pratiques et documentés, avec l’aide de l’IA et de l’automatisation.</p>
-<p>Le but n’est pas de tout automatiser. C’est de simplifier les bonnes tâches et de rendre le travail plus efficace et plus constant.</p>

@@ -1,4 +1,4 @@
-[scripts/build_fr_page.py lines 1-385; generated piece: copy FIND text from here; the change file names scripts/build_fr_page.py]
+[scripts/build_fr_page.py lines 1-339; generated piece: copy FIND text from here; the change file names scripts/build_fr_page.py]
 #!/usr/bin/env python3
 """
 build_fr_page.py — generates fr/index.html from index.html + the `fr` table
@@ -67,6 +67,12 @@ FR_OG_DESC = ("Consultation en IA et automatisation des flux de travail pour les
 # JSON-LD). Each (english_as_it_appears_in_index.html, french) pair must match
 # exactly once or more — the build fails loudly if index.html drifts.
 FR_SUBS = [
+    ('src="/img/ba-quote.webp" alt="A hard hat, handwritten site notes, a tape measure and a finished quote with a checkmark"', 'src="/img/ba-quote.webp" alt="Un casque de chantier, des notes manuscrites prises sur place, un ruban à mesurer et une soumission terminée avec une coche"'),
+    ('src="/img/ba-updates.webp" alt="A week highlighted in a calendar beside a checklist, with emails going out to clients"', 'src="/img/ba-updates.webp" alt="Une semaine mise en évidence dans un calendrier, à côté d’une liste de tâches, et des courriels envoyés aux clients"'),
+    ('src="/img/ba-followup.webp" alt="A phone call turned into a follow-up email and a completed to-do list"', 'src="/img/ba-followup.webp" alt="Un appel téléphonique transformé en courriel de suivi et en liste de tâches complétée"'),
+    ('src="/img/ba-advisor.webp" alt="Notes, a bar chart and an open ledger turned into a one-page report"', 'src="/img/ba-advisor.webp" alt="Des notes, un graphique à barres et un registre ouvert réunis en un rapport d’une page"'),
+    ('src="/img/ba-documents.webp" alt="A magnifying glass over a stack of documents, with one document checked and sent"', 'src="/img/ba-documents.webp" alt="Une loupe au-dessus d’une pile de documents, dont un est vérifié et envoyé"'),
+    ('src="/img/ba-maintenance.webp" alt="A building with one unit highlighted, notes coming in, and a maintenance checklist with a wrench"', 'src="/img/ba-maintenance.webp" alt="Un immeuble dont une unité est mise en évidence, des notes entrantes et une liste d’entretien avec une clé à molette"'),
     ('<a href="#home" class="skip-link">Skip to main content</a>', '<a href="#home" class="skip-link">Passer au contenu principal</a>'),
     ('aria-label="AI With Robert for Business — back to top"', 'aria-label="AI With Robert pour entreprises — retour en haut de la page"'),
     ('aria-label="Language"', 'aria-label="Langue"'),
@@ -332,55 +338,3 @@ def rewrite_paths(doc: str) -> str:
             parts.append(item)
         return m.group(1) + ", ".join(parts) + '"'
     doc = re.sub(r'(srcset=")([^"]*)"', _srcset, doc)
-
-    leftover = set(re.findall(r'(?:href|src|srcset)="((?!https?:|/|#|tel:|mailto:|data:)[^"]+)"', doc))
-    if leftover:
-        raise ValueError(
-            "relative asset path(s) would 404 from /fr/ — add to the assets "
-            f"list in rewrite_paths(): {sorted(leftover)}")
-    return doc
-
-
-def build_fr_faq_schema(doc: str, fr: dict) -> str:
-    """Rebuild the FAQPage block in French, using the same question order the
-    page itself uses so the markup matches the visible content (a Google
-    requirement for FAQ structured data)."""
-    order = []
-    for m in re.finditer(r'data-i18n="faq-q-([a-z0-9-]+)"', doc):
-        if m.group(1) not in order:
-            order.append(m.group(1))
-    if not order:
-        raise ValueError("no faq-q-* keys found in page")
-
-    def plain(s: str) -> str:
-        s = re.sub(r"<[^>]+>", "", s)
-        return html.unescape(s).replace('"', "'").strip()
-
-    items = []
-    for slug in order:
-        q, a = fr.get(f"faq-q-{slug}"), fr.get(f"faq-a-{slug}")
-        if not q or not a:
-            continue
-        items.append(
-            '        {\n'
-            '          "@type": "Question",\n'
-            f'          "name": "{plain(q)}",\n'
-            '          "acceptedAnswer": {\n'
-            '            "@type": "Answer",\n'
-            f'            "text": "{plain(a)}"\n'
-            '          }\n'
-            '        }'
-        )
-
-    block = (
-        '    <script type="application/ld+json">\n'
-        '    {\n'
-        '      "@context": "https://schema.org",\n'
-        '      "@type": "FAQPage",\n'
-        '      "inLanguage": "fr",\n'
-        '      "mainEntity": [\n'
-        + ",\n".join(items) + "\n"
-        '      ]\n'
-        '    }\n'
-        '    </script>'
-    )
